@@ -21,6 +21,7 @@ const lotusKoru2Page = (arabic: boolean) => projectPage('lotus-koru-2', arabic);
 const marmaraHavenPage = (arabic: boolean) => projectPage('marmara-haven-villa', arabic);
 const lotusSisliPage = (arabic: boolean) => projectPage('lotus-sisli', arabic);
 const seaPearlPage = (arabic: boolean) => projectPage('sea-pearl-atakoy', arabic);
+const buyukyaliPage = (arabic: boolean) => projectPage('buyukyali', arabic);
 const credit = {
   hadara: {
     en: 'Photograph: HADARA Real Estate.',
@@ -36,6 +37,11 @@ const credit = {
     en: 'Images: Kuzu İnşaat.',
     ar: 'الصور: Kuzu İnşaat.',
     tr: 'Görseller: Kuzu İnşaat.',
+  },
+  buyukyali: {
+    en: 'Images: Özak GYO, Ziylan and Yenigün.',
+    ar: 'الصور: أوزاك وزيلان ويني غون.',
+    tr: 'Görseller: Özak GYO, Ziylan ve Yenigün.',
   },
   mh: {
     en: 'Architectural visualisation: MH Grup İnşaat.',
@@ -966,6 +972,146 @@ export const realEstate: Article[] = [
           text: 'Satılık daireler, planlar ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: seaPearlPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'buyukyali-zeytinburnu',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-11-30',
+    company: 'real-estate',
+    related: ['buyukyali', 'sea-pearl-atakoy', 'referans-besiktas'],
+    translations: {
+      en: {
+        title: 'Büyükyalı: a sea district on the Kazlıçeşme coast in Zeytinburnu',
+        seoTitle: 'Büyükyalı, Zeytinburnu: seafront homes',
+        description:
+          'Büyükyalı in Zeytinburnu: 1,540 homes in 15 blocks on a 111,000 m² seafront site, lofts in the historic Fişekhane, a FENDI Casa block and a bridge to the shore.',
+        body: [
+          'Büyükyalı rises on the Kazlıçeşme coast in Zeytinburnu, at the entrance to the Bosphorus, where Istanbul’s historic city walls open onto the sea. It was built by a partnership of Özak GYO, Ziylan Gayrimenkul and Yenigün İnşaat with the assurance of Emlak Konut GYO, and conceived as a new sea district rather than a single building; the developer presents it as Istanbul’s new sea district on the Kazlıçeşme coast. HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'The master plan, by the international architects Chapman Taylor, keeps traffic below ground and leaves the surface to pedestrian squares, courtyards and gardens, so residents move through the district on foot, away from cars. Monumental trees more than 100 years old were preserved in place. Residents have been living in Büyükyalı since 2019.',
+          '## Homes turned towards the sea',
+          'The 111,000 m² site holds 1,540 homes in 15 blocks of 17 to 23 floors, from 1+1 to 5+1, along with penthouses and lofts. The blocks are U-shaped, so the homes turn towards the Marmara Sea and the Historic Peninsula, and the apartments come with smart-home systems.',
+          'Homes are offered in three concepts. Limited covers the project’s luxury apartments. Loft brings together 23 two-storey lofts inside the 180-metre historic Fişekhane cartridge factory, restored with its original walls and suited to family life or a home office. FENDI Casa is a block furnished by the Italian brand in its first Istanbul project after Miami and Dubai, with a rooftop infinity pool reserved for its residents; its apartments are offered as 2+1 and 4+1 homes.',
+          '## A district with its own shore and culture',
+          'A residents-only bridge leads to the coast road, so the pier is a minute’s walk from home. Büyükyalı Club offers outdoor and indoor pools, a hamam, a sauna and a steam room, with tennis and swimming lessons with coaches. The Fişekhane culture centre brings two theatres, six cinemas, exhibitions, concerts, restaurants and an organic market open around the clock, alongside 59 shops and a 24/7 concierge.',
+          'According to the developer, the blocks were designed above the legally required level of seismic safety, based on detailed soil studies. Marmaray’s Zeytinburnu station is about 500 m away, and the Eurasia Tunnel, the TEM and E-5 highways, the Yenikapı ferry pier, the Historic Peninsula and the Grand Bazaar are all close by, while the Fişekhane culture centre and its restaurants are inside the project itself.',
+          '## Buying at Büyükyalı',
+          'The project is complete and lived in, with apartments available in several concepts. The developer offers a payment plan with a 50% down payment and the rest in 12 monthly instalments, and the project may be eligible for Turkish citizenship under the programme’s conditions. Buyers abroad can begin with a private video tour with HADARA Real Estate to compare the concepts, then visit Istanbul to see the apartments, the lofts and the shore in person. Because residents have lived here since 2019, buyers see a working neighbourhood rather than a plan.',
+          'Current availability, layouts and viewing requests for Büyükyalı are on the HADARA Real Estate website.',
+        ],
+        image: image('buyukyali-pool-sea'),
+        imageAlt: 'Büyükyalı gardens and outdoor pool between the blocks and the Marmara Sea',
+        imageCredit: credit.buyukyali.en,
+        facts: [
+          ['1,540', 'Homes in 15 blocks of 17 to 23 floors'],
+          ['111,000 m²', 'Seafront site on the Kazlıçeşme coast'],
+          ['23 lofts', 'In the restored historic Fişekhane'],
+        ],
+        gallery: [
+          {
+            src: image('buyukyali-fisekhane-square'),
+            alt: 'Pedestrian square in front of the restored Fişekhane at Büyükyalı',
+          },
+          {
+            src: image('buyukyali-loft-living'),
+            alt: 'Living room of a two-storey loft inside the historic Fişekhane',
+          },
+        ],
+        cta: {
+          title: 'Discover Büyükyalı',
+          text: 'Current availability, layouts and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: buyukyaliPage(false),
+        },
+      },
+      ar: {
+        title: 'بيوك يالي: حيّ بحري على ساحل قازلي تشيشمه في زيتون بورنو',
+        seoTitle: 'بيوك يالي في زيتون بورنو بإسطنبول',
+        description:
+          'بيوك يالي في زيتون بورنو: 1,540 مسكناً في 15 مبنى على أرض ساحلية مساحتها 111,000 م²، وشقق لوفت في مبنى فيشكهانه التاريخي، ومبنى FENDI Casa، وجسر إلى الشاطئ.',
+        body: [
+          'يرتفع بيوك يالي (Büyükyalı) على ساحل قازلي تشيشمه في زيتون بورنو، عند مدخل البوسفور حيث تنفتح أسوار إسطنبول التاريخية على البحر. نفّذته شراكة بين شركات أوزاك وزيلان ويني غون بضمان إملاك كونوت، وصُمّم ليكون حيّاً بحرياً جديداً لا مبنى واحداً، ويقدّمه المطوّر بوصفه الحيّ البحري الجديد لإسطنبول على ساحل قازلي تشيشمه. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'وضع المخطط العام المكتب المعماري العالمي تشابمان تايلور، فنُقلت حركة السيارات إلى ما تحت الأرض، وتُركت المساحة فوقها للساحات المخصّصة للمشاة والأفنية والحدائق، فيتنقّل السكان في الحيّ سيراً بعيداً عن السيارات، مع الحفاظ في أماكنها على أشجار معمّرة يزيد عمرها على 100 عام. ويقيم السكان في بيوك يالي منذ عام 2019.',
+          '## مساكن تتجه نحو البحر',
+          'تضم الأرض البالغة مساحتها 111,000 م² ما مجموعه 1,540 مسكناً في 15 مبنى يتراوح ارتفاعها بين 17 و23 طابقاً، من 1+1 إلى 5+1، إضافة إلى شقق بنتهاوس ولوفت. وقد صُمّمت المباني على شكل حرف U لتطل المساكن على بحر مرمرة وشبه الجزيرة التاريخية، وتُجهَّز الشقق بأنظمة المنزل الذكي.',
+          'وتُقدَّم المساكن وفق ثلاثة مفاهيم. «Limited» وهي الشقق الفاخرة في المشروع. و«Loft» وتضم 23 شقة لوفت من طابقين داخل مبنى فيشكهانه التاريخي، مصنع الذخيرة الذي يمتد 180 متراً، وقد رُمّم مع الحفاظ على جدرانه الأصلية، وتناسب حياة العائلة أو العمل من المنزل، و«FENDI Casa» وهو مبنى تؤثّثه العلامة الإيطالية في أول مشروع لها في إسطنبول بعد ميامي ودبي، وعلى سطحه مسبح لا متناهٍ مخصّص لسكانه، وتُقدَّم شققه بنمطَي 2+1 و4+1.',
+          '## حيّ له شاطئه وثقافته',
+          'يصل جسر خاص بالسكان إلى الطريق الساحلي، فلا يبعد الرصيف البحري عن المنزل سوى دقيقة واحدة سيراً. ويضم نادي Büyükyalı Club مسابح خارجية وداخلية وحمّاماً تركياً وساونا وغرفة بخار، إلى جانب دروس التنس والسباحة بإشراف مدرّبين. ويقدّم مركز فيشكهانه الثقافي مسرحين وست قاعات سينما ومعارض وحفلات موسيقية ومطاعم وسوقاً للمنتجات العضوية تعمل على مدار الساعة، فضلاً عن 59 محلاً تجارياً وخدمة كونسيرج على مدار الساعة.',
+          'ويفيد المطوّر بأن المباني صُمّمت بمستوى أمان زلزالي أعلى مما يفرضه القانون، استناداً إلى دراسات مفصّلة للتربة. وتبعد محطة مرمراي في زيتون بورنو نحو 500 م، ويقترب المشروع من نفق أوراسيا وطريقَي TEM وE-5 ورصيف العبّارات في يني كابي وشبه الجزيرة التاريخية والبازار الكبير، فيما يقع مركز فيشكهانه الثقافي ومطاعمه داخل المشروع نفسه.',
+          '## الشراء في بيوك يالي',
+          'المشروع مكتمل ومأهول، وفيه شقق متاحة في عدة مفاهيم. ويقدّم المطوّر خطة سداد بدفعة أولى بنسبة ⁦50%⁩ والباقي على 12 قسطاً شهرياً، وقد يكون المشروع مؤهلاً للحصول على الجنسية التركية وفق شروط البرنامج. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية للمقارنة بين المفاهيم، ثم زيارة إسطنبول لمعاينة الشقق واللوفت والشاطئ على أرض الواقع. ولأن السكان يقيمون فيه منذ عام 2019، يرى المشتري حيّاً نابضاً بالحياة لا مخططاً على الورق.',
+          'الوحدات المتاحة حالياً والمخططات وطلبات المعاينة الخاصة ببيوك يالي على موقع حضارة العقارية.',
+        ],
+        image: image('buyukyali-pool-sea'),
+        imageAlt: 'حدائق بيوك يالي ومسبحه الخارجي بين المباني وبحر مرمرة',
+        imageCredit: credit.buyukyali.ar,
+        facts: [
+          ['1,540', 'مسكناً في 15 مبنى من 17 إلى 23 طابقاً'],
+          ['111,000 م²', 'أرض ساحلية على شاطئ قازلي تشيشمه'],
+          ['23 لوفت', 'داخل مبنى فيشكهانه التاريخي المرمَّم'],
+        ],
+        gallery: [
+          {
+            src: image('buyukyali-fisekhane-square'),
+            alt: 'ساحة المشاة أمام مبنى فيشكهانه المرمَّم في بيوك يالي',
+          },
+          {
+            src: image('buyukyali-loft-living'),
+            alt: 'صالون شقة لوفت من طابقين داخل مبنى فيشكهانه التاريخي',
+          },
+        ],
+        cta: {
+          title: 'اكتشف بيوك يالي',
+          text: 'الوحدات المتاحة والمخططات وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: buyukyaliPage(true),
+        },
+      },
+      tr: {
+        title: 'Büyükyalı: Kazlıçeşme sahilinde yeni bir deniz mahallesi',
+        seoTitle: 'Büyükyalı Zeytinburnu konutları',
+        description:
+          'Zeytinburnu’nda Büyükyalı: 111.000 m² sahil arazisinde 15 blokta 1.540 konut, tarihi Fişekhane’de loftlar, FENDI Casa bloğu ve sahile uzanan sakinlere özel köprü.',
+        body: [
+          'Büyükyalı, Zeytinburnu’nda Kazlıçeşme sahilinde, İstanbul’un tarihi surlarının denize açıldığı Boğaz girişinde yükseliyor. Emlak Konut GYO güvencesiyle Özak GYO, Ziylan Gayrimenkul ve Yenigün İnşaat ortaklığı tarafından inşa edilen proje, tek bir yapı olarak değil, yeni bir deniz mahallesi olarak tasarlandı; geliştirici onu Kazlıçeşme sahilinde İstanbul’un yeni deniz mahallesi olarak tanımlıyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
+          'Uluslararası mimarlık ofisi Chapman Taylor’ın imzasını taşıyan vaziyet planı trafiği yerin altına alıyor ve yüzeyi yaya meydanlarına, avlulara ve bahçelere bırakıyor; böylece sakinler mahallede arabalardan uzak, yürüyerek dolaşıyor. 100 yaşını aşkın anıt ağaçlar yerlerinde korundu. Büyükyalı’da 2019’dan bu yana yaşanıyor.',
+          '## Denize dönük konutlar',
+          '111.000 m²’lik arazide 17 ila 23 katlı 15 blokta, 1+1’den 5+1’e 1.540 konut ile çatı katı daireleri ve loftlar bulunuyor. U biçimli bloklar konutları Marmara Denizi’ne ve Tarihi Yarımada’ya çeviriyor; daireler akıllı ev sistemleriyle donatılmış.',
+          'Konutlar üç konseptte sunuluyor. Limited, projenin lüks daireleridir. Loft, 180 metrelik tarihi Fişekhane binasında, özgün duvarları korunarak restore edilen, aile yaşamına ya da ev-ofise uygun 23 dubleks lofttan oluşuyor. FENDI Casa ise İtalyan markanın Miami ve Dubai’den sonra İstanbul’daki ilk projesi olarak döşediği, çatısında sakinlerine özel sonsuzluk havuzu bulunan bir blok; daireleri 2+1 ve 4+1 olarak sunuluyor.',
+          '## Kendi sahili ve kültürüyle bir mahalle',
+          'Sakinlere özel bir köprü sahil yoluna ulaşıyor; iskele evden bir dakikalık yürüme mesafesinde. Büyükyalı Club açık ve kapalı havuzlar, hamam, sauna ve buhar odası ile eğitmen eşliğinde tenis ve yüzme dersleri sunuyor. Fişekhane kültür merkezi iki tiyatro, altı sinema, sergiler, konserler, restoranlar ve 7/24 açık organik pazarı bir araya getiriyor; bunlara 59 dükkân ve 7/24 konsiyerj eşlik ediyor.',
+          'Geliştiriciye göre bloklar, ayrıntılı zemin etütlerine dayanarak yasal zorunluluğun üzerinde deprem güvenliğiyle tasarlandı. Marmaray Zeytinburnu istasyonu yaklaşık 500 m uzaklıkta; Avrasya Tüneli, TEM ve E-5 karayolları, Yenikapı iskelesi, Tarihi Yarımada ve Kapalıçarşı yakın mesafede; Fişekhane kültür merkezi ve restoranları ise projenin içinde.',
+          '## Büyükyalı’dan konut almak',
+          'Proje tamamlandı ve yaşanıyor; farklı konseptlerde satılık daireler bulunuyor. Geliştirici %50 peşinat ve kalanı 12 aylık taksitle ödenen bir ödeme planı sunuyor; proje, program koşulları çerçevesinde Türk vatandaşlığına uygun olabilir. Yurt dışındaki alıcılar konseptleri karşılaştırmak için HADARA Real Estate ile özel bir video turla başlayabilir, ardından daireleri, loftları ve sahili yerinde görmek için İstanbul’a gelebilir. 2019’dan beri yaşanan bir proje olduğu için alıcılar bir plan değil, yaşayan bir mahalle görüyor.',
+          'Büyükyalı’nın güncel satılık birimleri, planları ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('buyukyali-pool-sea'),
+        imageAlt: 'Bloklar ile Marmara Denizi arasında Büyükyalı bahçeleri ve açık havuzu',
+        imageCredit: credit.buyukyali.tr,
+        facts: [
+          ['1.540', '17 ila 23 katlı 15 blokta konut'],
+          ['111.000 m²', 'Kazlıçeşme sahilinde arazi'],
+          ['23 loft', 'Restore edilen tarihi Fişekhane’de'],
+        ],
+        gallery: [
+          {
+            src: image('buyukyali-fisekhane-square'),
+            alt: 'Büyükyalı’da restore edilen Fişekhane önündeki yaya meydanı',
+          },
+          {
+            src: image('buyukyali-loft-living'),
+            alt: 'Tarihi Fişekhane’deki dubleks bir loftun salonu',
+          },
+        ],
+        cta: {
+          title: 'Büyükyalı’yı keşfedin',
+          text: 'Güncel satılık birimler, planlar ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: buyukyaliPage(false),
         },
       },
     },
