@@ -87,12 +87,15 @@ Re-encoded as progressive JPEG q80.
 
 Guest room amenities guide (2026-11-24), unmodified copies from the HADARA Hospitality repository (commit `c80708f`), checked at full size: no third-party branding.
 
-| Local asset                  | Source                                                                                                                              | Credit shown                                            |
-| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
-| `hotel-amenity-tray.jpg`     | `public/assets/photos/3510f9_fd456c76b4e44f8689e5b09877a749f1.jpg` (the amenities collection image)                                 | Illustrative: HADARA Hospitality                        |
-| `hotel-shoe-shine-kit.jpg`   | `public/assets/products/guest-shoe-shine-kit/1.jpg`                                                                                 | Illustrative: HADARA Hospitality                        |
-| `hotel-robe-hooks.jpg`       | `public/assets/products/bathrobe-towel-hanger-set/1.jpg`                                                                            | Illustrative: HADARA Hospitality                        |
-| `curtain-fabric-texture.jpg` | `public/assets/products/hotel-blackout-curtains/5.jpg` (commit `7cf6513`; one of the owner's fabric selection photos of 2026-10-19) | Not credited separately (gallery of the curtains guide) |
+| Local asset                  | Source                                                                                                                                                             | Credit shown                                            |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------- |
+| `hotel-amenity-tray.jpg`     | `public/assets/photos/3510f9_fd456c76b4e44f8689e5b09877a749f1.jpg` (the amenities collection image)                                                                | Illustrative: HADARA Hospitality                        |
+| `hotel-shoe-shine-kit.jpg`   | `public/assets/products/guest-shoe-shine-kit/1.jpg`                                                                                                                | Illustrative: HADARA Hospitality                        |
+| `hotel-robe-hooks.jpg`       | `public/assets/products/bathrobe-towel-hanger-set/1.jpg`                                                                                                           | Illustrative: HADARA Hospitality                        |
+| `curtain-fabric-texture.jpg` | `public/assets/products/hotel-blackout-curtains/5.jpg` (commit `7cf6513`; one of the owner's fabric selection photos of 2026-10-19)                                | Not credited separately (gallery of the curtains guide) |
+| `hotel-white-bed-linen.jpg`  | `public/assets/photos/3510f9_4928cbc2283e42138f3bcf999e3c4faf.jpg` (commit `bbd0672`, 2026-12-01; from the former Wix site's photos)                               | Illustrative: HADARA Hospitality                        |
+| `hotel-towels-vanity.jpg`    | `public/assets/photos/3510f9_64e4d5bf01d347bba5b26b2e14db43c0.jpg` (the towels collection image) (commit `bbd0672`, 2026-12-01; from the former Wix site's photos) | Illustrative: HADARA Hospitality                        |
+| `white-cotton-sheets.jpg`    | `public/assets/photos/3510f9_3323b58ffec74a19b29be890fbf9b061.jpg` (commit `bbd0672`, 2026-12-01; from the former Wix site's photos)                               | Illustrative: HADARA Hospitality                        |
 
 The curtains guide (2026-11-26) uses `hospitality/blackout-curtains.jpg` (the same Unsplash photo as that guide's hero, credited Unsplash) and reuses `insights/hotel-guest-room.jpg`. Its inline photo `how-we-work/selection-1.jpg` was not used: the sample books show third-party fabric brand names. The guide's own hero on that site (`3510f9_8adcef9e….jpg`) was not used: it shows an approximate HADARA logo on the products, not the official monogram.
 

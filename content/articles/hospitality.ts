@@ -148,6 +148,23 @@ const curtains: Record<Locale, Cta> = {
     label: 'Perdeleri inceleyin',
   },
 };
+const gulf: Record<Locale, Cta> = {
+  en: {
+    title: 'Hotel textiles for the Gulf',
+    text: 'HADARA Hospitality’s page for Gulf hotels: bed linen, towels and curtains, with quotations.',
+    label: 'Open the Gulf page',
+  },
+  ar: {
+    title: 'منسوجات فندقية للخليج',
+    text: 'صفحة حضارة للضيافة لفنادق الخليج: مفروشات الأسرّة والمناشف والستائر، مع عروض الأسعار.',
+    label: 'افتح صفحة الخليج',
+  },
+  tr: {
+    title: 'Körfez için otel tekstili',
+    text: 'HADARA Hospitality’nin Körfez otelleri sayfası: nevresim, havlu ve perdeler; tekliflerle.',
+    label: 'Körfez sayfasını açın',
+  },
+};
 const quote: Record<Locale, Cta> = {
   en: {
     title: 'Request a quotation',
@@ -1053,6 +1070,131 @@ export const hospitality: Article[] = [
           },
         ],
         cta: page('tr', '/collections/curtains', curtains),
+      },
+    },
+  },
+  {
+    slug: 'hotel-textile-procurement-gulf',
+    category: 'gcc',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-01',
+    company: 'hospitality',
+    related: ['hotel-fitted-sheet', 'hotel-bath-towel', 'hotel-blackout-curtains'],
+    translations: {
+      en: {
+        title: 'Hotel textile procurement in the Gulf: a buyer’s guide',
+        seoTitle: 'Hotel textile procurement in the Gulf',
+        description:
+          'Gulf hotels run bright, busy, high-laundry operations. How to specify curtains, bed linen and towels for the region, align properties and plan imports and timing.',
+        body: [
+          'Hotels in the Gulf ask more of their textiles than most. Strong sunlight, constant air conditioning, high occupancy in peak periods and heavy laundry cycles all shape how curtains, bed linen and towels perform. A specification that works in another climate or at another tempo may not hold up here, so a sound purchase starts from how the property actually operates.',
+          '## Light, laundry and consistency',
+          'In bright daylight, room darkening is a practical requirement rather than a comfort feature. Curtains and linings should be specified for the level of light control each room needs, in fabric that does not fade quickly in strong sun. Before approving a full order, ask to see a sample hung in a bright window.',
+          'Busy properties, and the large laundries that serve them, wash textiles often. Bed linen and towels are best chosen by how they perform over many commercial cycles rather than by the figure on the label. Put a sample through your own laundry programme and check shrinkage, colour and the condition of seams and borders. Confirm that the fabric and weave suit your wash temperature and chemicals, check that white linen stays white after repeated washing, and ask for the size and weight per piece so quotations can be compared like for like.',
+          'Groups with several hotels need the same product to look and feel the same in every property. The reliable method is one specification for each tier, confirmed with a sample, with the approved sample kept as the reference for every later order.',
+          '## Imports, timing and the request',
+          'The Gulf states share a customs framework, yet duties, documents and labelling requirements can still differ by country and by product. Confirm them for your own country with your customs broker, including whether labels or documents must be in Arabic, and agree before ordering who handles clearance and who pays which charges. Many Gulf properties have clear peak periods, and openings come with fixed dates. Work back from the date stock must be in place, leaving time to approve a sample before the full order goes into production.',
+          'A complete request names the property type, the number of rooms and the country and city of delivery; the products and quantities per product; any specification or branding to match; and the target date, with a note on whether a sample is needed first. For bed linen, that means bed sizes and mattress depth, fabric and construction; for towels, the types and sizes per room category and the weight or feel to match; for curtains, window sizes and the darkening level.',
+          '## Working with HADARA Hospitality',
+          'HADARA Hospitality is based in Istanbul and is developing its partnership network in Gulf hospitality markets. It sources bed linen, towels and curtains through its network of manufacturing partners in Türkiye, with a minimum order of 100 pieces per product; fabric, sizes, colour and finishing are confirmed in the quotation.',
+          'Its page for Gulf hotels, with the collections and the quotation form, is on the HADARA Hospitality website.',
+        ],
+        image: image('insights/hotel-white-bed-linen'),
+        imageAlt: 'Hotel bed made with white linen and four pillows',
+        imageCredit: illustration.en,
+        facts: [
+          ['1 sample', 'Approved and kept as the reference for every order'],
+          ['Per tier', 'One specification across a group’s properties'],
+          ['100 pieces', 'Minimum order per product'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-towels-vanity'),
+            alt: 'Folded towels on a marble bathroom vanity',
+          },
+          {
+            src: image('insights/white-cotton-sheets'),
+            alt: 'Close-up of white cotton bed sheets',
+          },
+        ],
+        cta: page('en', '/hotel-textiles-for-the-gulf', gulf),
+      },
+      ar: {
+        title: 'توريد المنسوجات الفندقية في الخليج: دليل للمشترين',
+        seoTitle: 'توريد المنسوجات الفندقية في الخليج',
+        description:
+          'تعمل فنادق الخليج في ضوء ساطع وإشغال مرتفع وغسيل كثيف. كيف تحدد مواصفات الستائر ومفروشات الأسرّة والمناشف، وتوحّدها بين الفنادق، وتخطط للاستيراد والمواعيد.',
+        body: [
+          'تطلب فنادق الخليج من منسوجاتها أكثر مما تطلبه معظم الفنادق. فأشعة الشمس القوية، والتكييف المستمر، والإشغال المرتفع في مواسم الذروة، ودورات الغسيل الكثيفة، كلها تحدد أداء الستائر ومفروشات الأسرّة والمناشف. وما ينجح في مناخ آخر أو بإيقاع عمل مختلف قد لا يصمد هنا، لذا يبدأ الشراء السليم من طريقة عمل المنشأة فعلاً.',
+          '## الضوء والغسيل والتوحيد',
+          'في ضوء النهار الساطع يصبح تعتيم الغرفة متطلباً عملياً لا مجرد ميزة للراحة. لذا تُحدَّد مواصفات الستائر وبطاناتها وفق درجة التحكم بالضوء التي تحتاجها كل غرفة، وبقماش لا يبهت سريعاً تحت الشمس القوية. وقبل اعتماد الطلب الكامل، اطلبوا رؤية عينة معلّقة في نافذة مضيئة.',
+          'المنشآت المزدحمة، والمغاسل الكبيرة التي تخدمها، تغسل المنسوجات كثيراً. لذا يُفضَّل اختيار مفروشات الأسرّة والمناشف بحسب أدائها عبر دورات غسيل تجارية كثيرة لا بحسب الرقم المكتوب على الملصق. جرّبوا العينة في برنامج الغسيل لديكم، وافحصوا الانكماش واللون وحالة الخياطات والحواف. وتأكدوا من ملاءمة القماش والنسيج لدرجة حرارة الغسيل والمواد الكيميائية لديكم، ومن بقاء البياضات البيضاء بيضاء بعد الغسيل المتكرر، واطلبوا مقاس كل قطعة ووزنها لتقارنوا عروض الأسعار على أساس واحد.',
+          'وتحتاج المجموعات التي تملك عدة فنادق إلى أن يبدو المنتج نفسه ويُلمَس بالطريقة نفسها في كل منشأة. والطريقة الموثوقة هي مواصفة واحدة لكل فئة، تُعتمَد بعينة، وتُحفَظ العينة المعتمدة مرجعاً لكل طلب لاحق.',
+          '## الاستيراد والمواعيد والطلب',
+          'تتشارك دول الخليج إطاراً جمركياً واحداً، لكن الرسوم والوثائق ومتطلبات الملصقات قد تختلف بحسب البلد والمنتج. لذا تأكدوا منها لبلدكم مع مخلّصكم الجمركي، بما في ذلك ما إذا كان يجب أن تكون الملصقات أو الوثائق باللغة العربية، واتفقوا قبل الطلب على من يتولى التخليص ومن يدفع أي رسوم. ولكثير من منشآت الخليج مواسم ذروة واضحة، وللافتتاحات مواعيد ثابتة. لذا ابدأوا من الموعد الذي يجب أن يكون المخزون فيه جاهزاً واحسبوا إلى الوراء، مع ترك وقت لاعتماد العينة قبل دخول الطلب الكامل في الإنتاج.',
+          'ويذكر الطلب المتكامل نوع المنشأة وعدد الغرف وبلد التسليم ومدينته، والمنتجات والكمية لكل منتج، وأي مواصفة أو علامة تجارية يجب مطابقتها، والموعد المستهدف مع بيان الحاجة إلى عينة أولاً. ففي مفروشات الأسرّة يعني ذلك مقاسات الأسرّة وعمق المراتب والقماش والنسيج، وفي المناشف أنواعها ومقاساتها لكل فئة غرف والوزن أو الملمس المطلوب، وفي الستائر مقاسات النوافذ ودرجة التعتيم.',
+          '## العمل مع حضارة للضيافة',
+          'حضارة للضيافة شركة مقرها إسطنبول، وتعمل على تطوير شبكة شراكاتها في أسواق الضيافة الخليجية. وتورّد مفروشات الأسرّة والمناشف والستائر عبر شبكة شركائها من المصنّعين في تركيا، والحد الأدنى للطلب 100 قطعة من كل منتج، ويُؤكَّد القماش والمقاسات واللون والتشطيب ضمن عرض السعر.',
+          'تجدون صفحتها المخصّصة لفنادق الخليج، مع المجموعات ونموذج طلب عرض السعر، على موقع حضارة للضيافة.',
+        ],
+        image: image('insights/hotel-white-bed-linen'),
+        imageAlt: 'سرير فندقي مرتّب ببياضات بيضاء وأربع وسائد',
+        imageCredit: illustration.ar,
+        facts: [
+          ['عينة واحدة', 'تُعتمَد وتبقى مرجعاً لكل طلب'],
+          ['لكل فئة', 'مواصفة واحدة في جميع فنادق المجموعة'],
+          ['100 قطعة', 'الحد الأدنى للطلب من كل منتج'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-towels-vanity'),
+            alt: 'مناشف مطوية على مغسلة رخامية في حمّام',
+          },
+          {
+            src: image('insights/white-cotton-sheets'),
+            alt: 'لقطة قريبة لشراشف قطنية بيضاء',
+          },
+        ],
+        cta: page('ar', '/hotel-textiles-for-the-gulf', gulf),
+      },
+      tr: {
+        title: 'Körfez’de otel tekstili tedariki: alıcı rehberi',
+        seoTitle: 'Körfez’de otel tekstili tedariki',
+        description:
+          'Körfez otelleri parlak ışıkta, yoğun dolulukla ve sık yıkamayla çalışır. Perde, nevresim ve havlu nasıl belirlenir, ithalat ve takvim nasıl planlanır?',
+        body: [
+          'Körfez’deki oteller tekstillerinden çoğu otelden daha fazlasını bekler. Güçlü güneş ışığı, sürekli klima, yoğun sezonlarda yüksek doluluk ve ağır yıkama döngüleri; perdelerin, nevresimlerin ve havluların performansını belirler. Başka bir iklimde ya da başka bir tempoda işe yarayan bir şartname burada dayanmayabilir; bu yüzden doğru satın alma, tesisin gerçekte nasıl çalıştığından başlar.',
+          '## Işık, yıkama ve tutarlılık',
+          'Parlak gün ışığında oda karartma bir konfor unsuru değil, pratik bir gerekliliktir. Perdeler ve astarları her odanın ihtiyaç duyduğu ışık kontrolü düzeyine göre ve güçlü güneşte çabuk solmayan kumaşla belirlenmelidir. Tam siparişi onaylamadan önce aydınlık bir pencereye asılmış bir numune görmek isteyin.',
+          'Yoğun tesisler ve onlara hizmet veren büyük çamaşırhaneler tekstili sık yıkar. Nevresim ve havlular, etiketteki rakama göre değil, çok sayıda endüstriyel yıkama döngüsündeki performansına göre seçilmelidir. Numuneyi kendi yıkama programınızdan geçirin; çekme, renk ve dikişlerle kenarların durumunu kontrol edin. Kumaşın ve dokumanın yıkama sıcaklığınıza ve kimyasallarınıza uygun olduğunu teyit edin, beyaz nevresimin tekrarlanan yıkamalardan sonra beyaz kaldığını kontrol edin ve teklifleri aynı temelde karşılaştırabilmek için parça başına ölçü ve ağırlık isteyin.',
+          'Birden fazla oteli olan gruplar, aynı ürünün her tesiste aynı görünmesine ve aynı hissettirmesine ihtiyaç duyar. Güvenilir yöntem; her segment için tek bir şartname belirlemek, bunu bir numuneyle teyit etmek ve onaylanan numuneyi sonraki her sipariş için referans olarak saklamaktır.',
+          '## İthalat, takvim ve talep',
+          'Körfez ülkeleri ortak bir gümrük çerçevesini paylaşır; ancak vergiler, belgeler ve etiketleme gereklilikleri ülkeye ve ürüne göre farklılık gösterebilir. Etiketlerin ya da belgelerin Arapça olması gerekip gerekmediği de dahil, bunları kendi ülkeniz için gümrük müşavirinizle teyit edin ve sipariş öncesinde gümrük işlemlerini kimin yürüteceğini ve hangi masrafı kimin ödeyeceğini kararlaştırın. Pek çok Körfez tesisinin belirgin yoğun dönemleri vardır ve açılışların tarihleri sabittir. Stokun hazır olması gereken tarihten geriye doğru planlayın ve tam sipariş üretime girmeden önce numune onayı için zaman bırakın.',
+          'Eksiksiz bir talep; tesis türünü, oda sayısını, teslimat ülkesini ve şehrini, ürünleri ve ürün başına miktarı, uyulması gereken şartname ya da markalamayı ve hedef tarihi, önce numune gerekip gerekmediğiyle birlikte belirtir. Nevresimde bu, yatak ölçüleri ve şilte yüksekliği, kumaş ve yapı; havluda her oda kategorisi için tür ve ölçüler ile istenen ağırlık ya da doku; perdede pencere ölçüleri ve karartma seviyesi demektir.',
+          '## HADARA Hospitality ile çalışmak',
+          'HADARA Hospitality İstanbul merkezlidir ve Körfez konaklama pazarlarındaki ortaklık ağını geliştirmektedir. Nevresim, havlu ve perdeleri Türkiye’deki üretim ortakları ağı üzerinden tedarik eder; minimum sipariş ürün başına 100 adettir; kumaş, ölçüler, renk ve son işlemler teklifte teyit edilir.',
+          'Körfez otelleri için hazırlanan sayfası, koleksiyonlar ve teklif formuyla birlikte HADARA Hospitality web sitesinde.',
+        ],
+        image: image('insights/hotel-white-bed-linen'),
+        imageAlt: 'Beyaz nevresim ve dört yastıkla hazırlanmış otel yatağı',
+        imageCredit: illustration.tr,
+        facts: [
+          ['1 numune', 'Onaylanır ve her sipariş için referans kalır'],
+          ['Segment başına', 'Grubun tüm tesislerinde tek şartname'],
+          ['100 adet', 'Ürün başına minimum sipariş'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-towels-vanity'),
+            alt: 'Mermer banyo tezgâhında katlanmış havlular',
+          },
+          {
+            src: image('insights/white-cotton-sheets'),
+            alt: 'Beyaz pamuklu çarşaflara yakın plan',
+          },
+        ],
+        cta: page('tr', '/hotel-textiles-for-the-gulf', gulf),
       },
     },
   },
