@@ -76,9 +76,9 @@ export const realEstate: Article[] = [
         description:
           'A clear guide for international buyers to purchasing property in Türkiye: choosing a unit, the reservation, payment, the valuation report and the title deed (tapu).',
         body: [
-          'For international buyers, purchasing property in Türkiye follows a well-defined sequence. Knowing each step in advance makes the process calmer and helps avoid delays at the final stage.',
+          'For international buyers, purchasing property in Türkiye follows [a well-defined sequence](/buyers-guide). Knowing each step in advance makes the process calmer and helps avoid delays at the final stage.',
           'It begins with choosing the right unit and signing a reservation agreement that secures it. Payment follows, either in full or through an instalment plan agreed with the developer.',
-          'Before the transfer, foreign buyers obtain a Turkish tax number, and a licensed appraiser prepares an official valuation report. The report sets an objective market value for the property and is a mandatory step before the title deed is transferred.',
+          'Before the transfer, foreign buyers obtain a Turkish tax number, and a licensed appraiser prepares [an official valuation report](/property-laws). The report sets an objective market value for the property and is a mandatory step before the title deed is transferred.',
           'The transfer itself takes place at the Land Registry Office, where the title deed, known as the tapu, is issued in the buyer’s name. Buyers can attend in person or appoint an authorised representative through a power of attorney.',
           'Beyond the purchase price, buyers should budget for the title deed transfer fee, calculated as a percentage of the declared value and usually shared between buyer and seller, the valuation report fee and, once the property is registered, a modest annual property tax paid to the municipality.',
           'Working with an experienced team keeps every step on schedule. HADARA Real Estate accompanies its buyers from the first viewing to the Land Registry Office, so the transfer is completed correctly and on time.',
@@ -98,9 +98,9 @@ export const realEstate: Article[] = [
         description:
           'دليل واضح للمشترين الدوليين لشراء عقار في تركيا: اختيار الوحدة، والحجز، والدفع، وتقرير التقييم العقاري، ثم نقل سند الملكية المعروف بالطابو باسم المشتري.',
         body: [
-          'يتبع شراء العقار في تركيا بالنسبة للمشترين الدوليين تسلسلاً واضحاً، ومعرفة كل خطوة مسبقاً تجعل العملية أكثر سلاسة وتجنّب التأخير في المرحلة الأخيرة.',
+          'يتبع شراء العقار في تركيا بالنسبة للمشترين الدوليين [تسلسلاً واضحاً](/buyers-guide)، ومعرفة كل خطوة مسبقاً تجعل العملية أكثر سلاسة وتجنّب التأخير في المرحلة الأخيرة.',
           'تبدأ العملية باختيار الوحدة المناسبة وتوقيع اتفاقية حجز تضمنها، ثم يأتي الدفع، إما دفعة واحدة أو وفق خطة تقسيط يُتفق عليها مع المطوّر.',
-          'وقبل نقل الملكية، يحصل المشتري الأجنبي على رقم ضريبي تركي، ويُعدّ خبير مرخّص تقرير تقييم رسمياً يحدد القيمة السوقية للعقار بشكل موضوعي، وهو خطوة إلزامية قبل نقل سند الملكية.',
+          'وقبل نقل الملكية، يحصل المشتري الأجنبي على رقم ضريبي تركي، ويُعدّ خبير مرخّص [تقرير تقييم رسمياً](/property-laws) يحدد القيمة السوقية للعقار بشكل موضوعي، وهو خطوة إلزامية قبل نقل سند الملكية.',
           'ويتم نقل الملكية في مديرية السجل العقاري، حيث يصدر سند الملكية المعروف بالطابو باسم المشتري. ويمكن للمشتري الحضور بنفسه أو تعيين ممثل عنه بموجب وكالة رسمية.',
           'وإلى جانب سعر الشراء، ينبغي احتساب رسوم نقل الطابو، التي تُحسب نسبةً من القيمة المصرّح بها وتُقسم عادة بين البائع والمشتري، ورسوم تقرير التقييم، ثم ضريبة عقارية سنوية معتدلة تُدفع للبلدية بعد التسجيل.',
           'ويساعد العمل مع فريق متمرّس على إنجاز كل خطوة في موعدها، إذ ترافق حضارة العقارية مشتريها من المعاينة الأولى حتى مديرية السجل العقاري، ليتم نقل الملكية بشكل صحيح وفي الوقت المحدد.',
@@ -120,9 +120,9 @@ export const realEstate: Article[] = [
         description:
           'Uluslararası alıcılar için Türkiye’de gayrimenkul satın alma rehberi: daire seçimi, rezervasyon, ödeme, ekspertiz raporu ve tapu devri adım adım anlatılıyor.',
         body: [
-          'Uluslararası alıcılar için Türkiye’de gayrimenkul satın almak belirli bir sırayı izler. Her adımı önceden bilmek süreci rahatlatır ve son aşamadaki gecikmelerin önüne geçer.',
+          'Uluslararası alıcılar için Türkiye’de gayrimenkul satın almak [belirli bir sırayı](/buyers-guide) izler. Her adımı önceden bilmek süreci rahatlatır ve son aşamadaki gecikmelerin önüne geçer.',
           'Süreç, doğru daireyi seçmek ve onu güvence altına alan bir rezervasyon sözleşmesi imzalamakla başlar. Ardından ödeme gelir; tek seferde ya da geliştiriciyle kararlaştırılan bir taksit planıyla.',
-          'Devirden önce yabancı alıcılar bir Türk vergi numarası alır ve lisanslı bir değerleme uzmanı resmi bir ekspertiz raporu hazırlar. Rapor, gayrimenkulün piyasa değerini objektif olarak belirler ve tapu devrinden önce zorunlu bir adımdır.',
+          'Devirden önce yabancı alıcılar bir Türk vergi numarası alır ve lisanslı bir değerleme uzmanı [resmi bir ekspertiz raporu](/property-laws) hazırlar. Rapor, gayrimenkulün piyasa değerini objektif olarak belirler ve tapu devrinden önce zorunlu bir adımdır.',
           'Devir işlemi tapu müdürlüğünde gerçekleşir ve tapu alıcı adına düzenlenir. Alıcı işleme bizzat katılabilir veya vekâletname ile yetkili bir temsilci atayabilir.',
           'Satın alma bedelinin yanı sıra; beyan edilen değer üzerinden yüzde olarak hesaplanan ve genellikle alıcı ile satıcı arasında paylaşılan tapu harcı, ekspertiz raporu ücreti ve tescilden sonra belediyeye ödenen makul bir yıllık emlak vergisi bütçelenmelidir.',
           'Deneyimli bir ekiple çalışmak her adımın zamanında tamamlanmasını sağlar. HADARA Real Estate, alıcılarına ilk ziyaretten tapu müdürlüğüne kadar eşlik ederek devrin doğru ve zamanında yapılmasını sağlar.',
@@ -153,7 +153,7 @@ export const realEstate: Article[] = [
         description:
           'How buying qualifying property in Türkiye can lead to Turkish citizenship for investors and their families, the steps involved and what to confirm before buying.',
         body: [
-          'Türkiye’s citizenship-by-investment programme is one of the most accessible routes to a second citizenship. Among its qualifying routes, real estate is the one most international investors choose.',
+          'Türkiye’s [citizenship-by-investment programme](/citizenship) is one of the most accessible routes to a second citizenship. Among its qualifying routes, real estate is the one most international investors choose.',
           'Under the current rules, a foreign national who buys property above the minimum value set by regulation, and undertakes not to sell it for at least three years, may apply for citizenship together with a spouse and children under 18.',
           'The process combines the property purchase, an official valuation report that confirms its value, and a citizenship application submitted to the relevant authorities once the purchase is registered.',
           'The appeal goes beyond the passport. Investors gain a foothold in a large, growing property market, rental income potential and a base in a country that connects Europe, Asia and the Middle East.',
@@ -175,7 +175,7 @@ export const realEstate: Article[] = [
         description:
           'كيف يمكن لشراء عقار مؤهل في تركيا أن يفتح الطريق إلى الجنسية التركية للمستثمر وعائلته، وما خطوات العملية، وما الذي ينبغي التحقق منه قبل الشراء.',
         body: [
-          'يُعد برنامج الجنسية التركية عبر الاستثمار من أيسر الطرق للحصول على جنسية ثانية، ومن بين مساراته المؤهلة يبقى العقار الخيار الأكثر إقبالاً لدى المستثمرين الدوليين.',
+          'يُعد [برنامج الجنسية التركية عبر الاستثمار](/citizenship) من أيسر الطرق للحصول على جنسية ثانية، ومن بين مساراته المؤهلة يبقى العقار الخيار الأكثر إقبالاً لدى المستثمرين الدوليين.',
           'ووفق القواعد الحالية، يحق للأجنبي الذي يشتري عقاراً تتجاوز قيمته الحد الأدنى المحدد في اللوائح، ويتعهد بعدم بيعه لمدة ثلاث سنوات على الأقل، التقدم بطلب الجنسية مع الزوج أو الزوجة والأبناء دون سن الثامنة عشرة.',
           'وتجمع العملية بين شراء العقار، وتقرير تقييم رسمي يؤكد قيمته، وطلب جنسية يُقدَّم إلى الجهات المختصة بعد تسجيل الشراء.',
           'ولا تقتصر الجاذبية على جواز السفر، إذ يحصل المستثمر على موطئ قدم في سوق عقارية كبيرة ونامية، وإمكانية دخل إيجاري، وقاعدة في بلد يربط أوروبا وآسيا والشرق الأوسط.',
@@ -197,7 +197,7 @@ export const realEstate: Article[] = [
         description:
           'Türkiye’de uygun bir gayrimenkul almanın yatırımcı ve ailesi için vatandaşlığa nasıl kapı açtığı, sürecin adımları ve satın almadan önce kontrol edilecekler.',
         body: [
-          'Türkiye’nin yatırım yoluyla vatandaşlık programı, ikinci bir vatandaşlığa giden en erişilebilir yollardan biridir. Programın uygun yatırım seçenekleri arasında uluslararası yatırımcıların en çok tercih ettiği gayrimenkuldür.',
+          'Türkiye’nin [yatırım yoluyla vatandaşlık programı](/citizenship), ikinci bir vatandaşlığa giden en erişilebilir yollardan biridir. Programın uygun yatırım seçenekleri arasında uluslararası yatırımcıların en çok tercih ettiği gayrimenkuldür.',
           'Mevcut kurallara göre, mevzuatta belirlenen asgari değerin üzerinde gayrimenkul satın alan ve bunu en az üç yıl satmamayı taahhüt eden yabancı bir kişi; eşi ve 18 yaşından küçük çocuklarıyla birlikte vatandaşlık başvurusunda bulunabilir.',
           'Süreç; gayrimenkulün satın alınmasını, değeri teyit eden resmi bir ekspertiz raporunu ve satış tescil edildikten sonra ilgili makamlara yapılan vatandaşlık başvurusunu kapsar.',
           'Cazibe pasaportla sınırlı değildir. Yatırımcı büyük ve büyüyen bir gayrimenkul piyasasında yer edinir, kira geliri potansiyeli kazanır ve Avrupa, Asya ile Orta Doğu’yu birbirine bağlayan bir ülkede bir üs elde eder.',
@@ -230,12 +230,12 @@ export const realEstate: Article[] = [
         description:
           'Beylikdüzü and Büyükçekmece on Istanbul’s European side combine the coast, marinas, new infrastructure and modern residential communities. Why they stand out.',
         body: [
-          'Istanbul is Türkiye’s largest city and its economic heart, and its growth has increasingly moved west along the European side. In districts such as Beylikdüzü and Büyükçekmece, new infrastructure, shopping centres and residential communities continue to reshape the skyline.',
+          'Istanbul is Türkiye’s largest city and its economic heart, and its growth has increasingly moved west along the European side. In districts such as [Beylikdüzü](/blog/beylikduzu-district-guide) and Büyükçekmece, new infrastructure, shopping centres and residential communities continue to reshape the skyline.',
           'Much of the appeal is the setting. The Sea of Marmara is never far away: West Istanbul Marina and the Beylikdüzü Yaşam Vadisi park are within easy reach in Beylikdüzü, while Büyükçekmece offers a long coastline, beaches and Güzelce Marina.',
           'Connections matter too. The Metrobüs line links the area with the rest of the city, and shopping centres such as MarmaraPark and private hospitals such as Medicana International Istanbul are close by.',
           'The homes on offer have changed as well. Instead of standalone blocks, many new projects are planned communities with landscaped gardens, pools, sports facilities and 24/7 security, while villa enclaves in Beylikdüzü and Büyükçekmece add private gardens and sea-view terraces.',
           'For families, that means space, greenery and the sea within the city. For investors, it means steady demand from residents looking for exactly that, supported by the area’s continuing development.',
-          'HADARA Real Estate’s portfolio is concentrated here, from Lotus Koru and Lotus Yaşam in Beylikdüzü to Marmara Haven Villa in Büyükçekmece.',
+          'HADARA Real Estate’s portfolio is concentrated here, from Lotus Koru and Lotus Yaşam in Beylikdüzü to [Marmara Haven Villa](/projects/marmara-haven-villa) in Büyükçekmece.',
         ],
         image: image('western-istanbul-villas'),
         imageAlt: 'Villas with private gardens among trees in Büyükçekmece, western Istanbul',
@@ -252,12 +252,12 @@ export const realEstate: Article[] = [
         description:
           'تجمع بيليكدوزو وبيوكجكمجة على الجانب الأوروبي من إسطنبول بين الساحل والمارينات والبنية التحتية الحديثة والمجمعات السكنية المتكاملة. إليك ما يميزهما.',
         body: [
-          'إسطنبول أكبر مدن تركيا وقلبها الاقتصادي، ويتجه نموها بشكل متزايد نحو الغرب على الجانب الأوروبي، حيث تعيد البنية التحتية الجديدة ومراكز التسوق والمجمعات السكنية رسم ملامح مناطق مثل بيليكدوزو وبيوكجكمجة.',
+          'إسطنبول أكبر مدن تركيا وقلبها الاقتصادي، ويتجه نموها بشكل متزايد نحو الغرب على الجانب الأوروبي، حيث تعيد البنية التحتية الجديدة ومراكز التسوق والمجمعات السكنية رسم ملامح مناطق مثل [بيليكدوزو](/blog/beylikduzu-district-guide) وبيوكجكمجة.',
           'ويكمن جزء كبير من الجاذبية في الموقع، فبحر مرمرة قريب دائماً: مارينا غرب إسطنبول ومنتزه وادي الحياة في متناول سكان بيليكدوزو، بينما تقدم بيوكجكمجة ساحلاً طويلاً وشواطئ ومارينا غوزلجه.',
           'وللمواصلات أهميتها أيضاً، إذ يربط خط المتروبوس المنطقة ببقية المدينة، وتقع بالقرب منها مراكز تسوق مثل مرمرة بارك ومستشفيات خاصة مثل مستشفى ميديكانا الدولي.',
           'كما تغيّر شكل المساكن المعروضة، فبدلاً من المباني المنفردة، باتت مشاريع كثيرة مجمعات مخططة بحدائق منسّقة ومسابح ومرافق رياضية وحراسة على مدار الساعة، فيما تضيف مجمعات الفلل في بيليكدوزو وبيوكجكمجة حدائق خاصة وتراسات مطلة على البحر.',
           'بالنسبة للعائلات، يعني ذلك المساحة والخضرة والبحر داخل المدينة، وبالنسبة للمستثمرين طلباً مستمراً من سكان يبحثون عن ذلك تحديداً، يدعمه التطور المتواصل للمنطقة.',
-          'وتتركز محفظة حضارة العقارية في هذا الجزء من إسطنبول، من لوتس كورو ولوتس ياشام في بيليكدوزو إلى فيلا مرمرة هيفن في بيوكجكمجة.',
+          'وتتركز محفظة حضارة العقارية في هذا الجزء من إسطنبول، من لوتس كورو ولوتس ياشام في بيليكدوزو إلى [فيلا مرمرة هيفن](/projects/marmara-haven-villa) في بيوكجكمجة.',
         ],
         image: image('western-istanbul-villas'),
         imageAlt: 'فلل بحدائق خاصة بين الأشجار في بيوكجكمجة غرب إسطنبول',
@@ -274,12 +274,12 @@ export const realEstate: Article[] = [
         description:
           'İstanbul’un Avrupa yakasındaki Beylikdüzü ve Büyükçekmece; sahili, marinaları, yeni altyapısı ve modern konut projeleriyle öne çıkıyor. İşte bunun nedenleri.',
         body: [
-          'İstanbul, Türkiye’nin en büyük şehri ve ekonomik kalbidir; büyümesi giderek Avrupa yakasında batıya doğru kayıyor. Beylikdüzü ve Büyükçekmece gibi ilçelerde yeni altyapı, alışveriş merkezleri ve konut projeleri silueti yeniden şekillendiriyor.',
+          'İstanbul, Türkiye’nin en büyük şehri ve ekonomik kalbidir; büyümesi giderek Avrupa yakasında batıya doğru kayıyor. [Beylikdüzü](/blog/beylikduzu-district-guide) ve Büyükçekmece gibi ilçelerde yeni altyapı, alışveriş merkezleri ve konut projeleri silueti yeniden şekillendiriyor.',
           'Cazibenin önemli bir kısmı konumdan geliyor. Marmara Denizi hep yakında: Batı İstanbul Marina ve Beylikdüzü Yaşam Vadisi, Beylikdüzü sakinlerinin kolayca ulaşabileceği mesafede; Büyükçekmece ise uzun bir sahil şeridi, plajlar ve Güzelce Marina sunuyor.',
           'Ulaşım da önemli. Metrobüs hattı bölgeyi şehrin geri kalanına bağlıyor; MarmaraPark gibi alışveriş merkezleri ve Medicana International İstanbul gibi özel hastaneler yakında bulunuyor.',
           'Sunulan konutlar da değişti. Tek başına bloklar yerine birçok yeni proje; peyzajlı bahçeleri, havuzları, spor alanları ve 7/24 güvenliğiyle planlı yaşam alanları olarak tasarlanıyor. Beylikdüzü ve Büyükçekmece’deki villa projeleri ise özel bahçeler ve deniz manzaralı teraslar ekliyor.',
           'Aileler için bu; şehrin içinde alan, yeşil ve deniz demek. Yatırımcılar için ise tam da bunu arayan sakinlerden gelen ve bölgenin süregelen gelişimiyle desteklenen istikrarlı bir talep.',
-          'HADARA Real Estate’in portföyü de bu bölgede yoğunlaşıyor: Beylikdüzü’ndeki Lotus Koru ve Lotus Yaşam’dan Büyükçekmece’deki Marmara Haven Villa’ya.',
+          'HADARA Real Estate’in portföyü de bu bölgede yoğunlaşıyor: Beylikdüzü’ndeki Lotus Koru ve Lotus Yaşam’dan Büyükçekmece’deki [Marmara Haven Villa](/projects/marmara-haven-villa)’ya.',
         ],
         image: image('western-istanbul-villas'),
         imageAlt: 'Batı İstanbul’da, Büyükçekmece’de ağaçlar arasında özel bahçeli villalar',
@@ -464,7 +464,7 @@ export const realEstate: Article[] = [
         description:
           'Lotus Koru 2 in Beylikdüzü: 204 homes ready to move in, with apartments available. Lotus Koru 1 next to it, 144 homes, is sold out. Both by Lotus Yapı Proje.',
         body: [
-          'Lotus Koru 1 and Lotus Koru 2 are two separate residential communities developed by Lotus Yapı Proje in Beylikdüzü, on the western side of Istanbul. Both are complete, and HADARA Real Estate, a BYHADARA Group company, is their marketing partner.',
+          'Lotus Koru 1 and Lotus Koru 2 are two separate residential communities developed by Lotus Yapı Proje in [Beylikdüzü](/blog/beylikduzu-district-guide), on the western side of Istanbul. Both are complete, and HADARA Real Estate, a BYHADARA Group company, is their marketing partner.',
           'Lotus Koru 1 was built between January 2022 and May 2024 on 10,500 m² of land, 6,500 m² of it landscaped, with a 7,000 m² municipal park in front of the project. Its 10 blocks of five floors hold 144 apartments and 27 shops in around 33,000 m² of construction. The community is fully sold.',
           'Lotus Koru 2 followed between 2023 and 2025 on a 15,005 m² plot, with 10,500 m² of landscaped green space and a 7,000 m² public park directly in front. Its 13 blocks of five floors hold 204 apartments in about 40,000 m² of construction, and its central Beylikdüzü location gives easy access to the rest of Istanbul.',
           'Residents of both communities share services that include separate swimming pools for men and women, a fitness centre, indoor parking, 24/7 security with camera surveillance and a backup generator.',
@@ -498,7 +498,7 @@ export const realEstate: Article[] = [
         description:
           'لوتس كورو 2 في بيليكدوزو: 204 شقق جاهزة للسكن وفيها وحدات متاحة، وبجواره لوتس كورو 1 بـ144 شقة بيعت بالكامل. المشروعان من تطوير لوتس يابي بروجي.',
         body: [
-          'لوتس كورو 1 ولوتس كورو 2 (Lotus Koru) مجمّعان سكنيان منفصلان من تطوير شركة لوتس يابي بروجي في بيليكدوزو، على الجانب الغربي من إسطنبول. اكتمل إنشاء المشروعين، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكهما التسويقي.',
+          'لوتس كورو 1 ولوتس كورو 2 (Lotus Koru) مجمّعان سكنيان منفصلان من تطوير شركة لوتس يابي بروجي في [بيليكدوزو](/blog/beylikduzu-district-guide)، على الجانب الغربي من إسطنبول. اكتمل إنشاء المشروعين، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكهما التسويقي.',
           'شُيّد لوتس كورو 1 بين يناير 2022 ومايو 2024 على أرض مساحتها 10,500 م²، منها 6,500 م² مساحات خضراء منسّقة، وأمامه حديقة بلدية بمساحة 7,000 م². ويضم 10 مبانٍ من خمسة طوابق فيها 144 شقة و27 محلاً تجارياً، بمساحة بناء تبلغ نحو 33,000 م². وقد بيعت جميع وحداته.',
           'وتلاه لوتس كورو 2، الذي شُيّد بين عامي 2023 و2025 على قطعة أرض مساحتها 15,005 م²، فيها 10,500 م² من المساحات الخضراء المنسّقة، وأمامه مباشرة حديقة عامة بمساحة 7,000 م². ويضم 13 مبنى من خمسة طوابق فيها 204 شقق، بمساحة بناء تبلغ نحو 40,000 م²، ويتيح موقعه المركزي في بيليكدوزو سهولة الوصول إلى بقية إسطنبول.',
           'ويتشارك سكان المجمّعين خدمات تشمل مسابح منفصلة للرجال والنساء، وصالة رياضية، ومرآباً مغلقاً، وحراسة على مدار الساعة مع كاميرات مراقبة، ومولداً احتياطياً.',
@@ -532,7 +532,7 @@ export const realEstate: Article[] = [
         description:
           'Lotus Koru 2, Beylikdüzü’nde taşınmaya hazır 204 daire; satılık daireleri var. Yanındaki Lotus Koru 1’in 144 dairesi satıldı. İkisi de Lotus Yapı Proje’nin projesi.',
         body: [
-          'Lotus Koru 1 ve Lotus Koru 2, Lotus Yapı Proje’nin İstanbul’un batı yakasında, Beylikdüzü’nde geliştirdiği iki ayrı konut projesidir. Her ikisi de tamamlandı; BYHADARA Group şirketlerinden HADARA Real Estate projelerin pazarlama ortağıdır.',
+          'Lotus Koru 1 ve Lotus Koru 2, Lotus Yapı Proje’nin İstanbul’un batı yakasında, [Beylikdüzü](/blog/beylikduzu-district-guide)’nde geliştirdiği iki ayrı konut projesidir. Her ikisi de tamamlandı; BYHADARA Group şirketlerinden HADARA Real Estate projelerin pazarlama ortağıdır.',
           'Lotus Koru 1, Ocak 2022 ile Mayıs 2024 arasında, 6.500 m²’si peyzaj alanı olan 10.500 m² arsa üzerinde inşa edildi; projenin önünde 7.000 m² belediye parkı bulunuyor. Beş katlı 10 blokta 144 daire ve 27 dükkân yer alıyor, toplam inşaat alanı yaklaşık 33.000 m². Projenin tüm daireleri satıldı.',
           'Lotus Koru 2, 2023–2025 yılları arasında 15.005 m² arsa üzerinde yükseldi; 10.500 m² peyzajlı yeşil alanı ve hemen önünde 7.000 m² kamu parkı var. Beş katlı 13 blokta 204 daire bulunuyor, toplam inşaat alanı yaklaşık 40.000 m². Beylikdüzü’nün merkezindeki konumu İstanbul’un her yerine kolay ulaşım sağlıyor.',
           'İki projenin sakinleri; kadınlar ve erkekler için ayrı yüzme havuzları, fitness merkezi, kapalı otopark, kamera sistemiyle desteklenen 7/24 güvenlik ve yedek jeneratör gibi ortak hizmetlerden yararlanıyor.',
@@ -577,7 +577,7 @@ export const realEstate: Article[] = [
         description:
           'Marmara Haven Villa, HADARA Real Estate’s own development in Büyükçekmece: 576.63 m² over four levels, a private pool, five bedrooms and Marmara Sea views.',
         body: [
-          'Marmara Haven Villa is a private residence in Büyükçekmece, on the western shore of Istanbul, and the one project that HADARA Real Estate, a BYHADARA Group company, has developed itself. Set on a 637 m² plot, it offers 576.63 m² of gross living space over four levels, complete privacy, a private pool and panoramic views of the Sea of Marmara. Built between 2024 and 2026, the villa is complete and ready to move in.',
+          '[Marmara Haven Villa](/projects/marmara-haven-villa) is a private residence in Büyükçekmece, on the western shore of Istanbul, and the one project that HADARA Real Estate, a BYHADARA Group company, has developed itself. Set on a 637 m² plot, it offers 576.63 m² of gross living space over four levels, complete privacy, a private pool and panoramic views of the Sea of Marmara. Built between 2024 and 2026, the villa is complete and ready to move in.',
           'Because the villa is its own development, HADARA Real Estate is both the developer and the buyer’s single point of contact, from the first conversation to the handover of the keys. The company describes the house simply: a private sanctuary with panoramic views of the Marmara Sea.',
           '## A home arranged around the sea',
           'The ground floor opens through a main entrance with a marble floor and a storage room onto a 53 m² living room and a 24.70 m² kitchen. Both lead out to a 29.50 m² garden terrace and a 26 m² private swimming pool, so daily life moves easily between the house and the garden.',
@@ -586,7 +586,7 @@ export const realEstate: Article[] = [
           '## Comfort built into the house',
           'An elevator serves every floor, and an integrated smart-home system controls lighting, heating and security from a phone. Underfloor heating, a modern high-efficiency fireplace and a private water well 220 metres deep complete the comfort. The villa was built with premium materials and luxury finishes, to the 2018 Turkish Earthquake Code, with a soil survey report and certificates.',
           '## Documents and location',
-          'The villa has an independent title deed (müstakil tapu), a building permit issued by Büyükçekmece Municipality and its occupancy permit (iskan). It carries no encumbrance, a warranty is provided, the area is open to foreign residents’ registration, and the property may be eligible for Turkish citizenship under the programme’s conditions. The Marmara swimming coast is five minutes away, the E-5 highway three minutes and the E-80 (TEM) seven, while Istanbul Airport is about 37 minutes by road, First Avenue Mall 18 minutes and Mall of Istanbul 40.',
+          'The villa has an independent title deed (müstakil tapu), a building permit issued by Büyükçekmece Municipality and its occupancy permit (iskan). It carries no encumbrance, a warranty is provided, the area is open to foreign residents’ registration, and the property may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions. The Marmara swimming coast is five minutes away, the E-5 highway three minutes and the E-80 (TEM) seven, while Istanbul Airport is about 37 minutes by road, First Avenue Mall 18 minutes and Mall of Istanbul 40.',
           'The project page on the HADARA Real Estate website presents the villa’s photographs, floor plans and a video tour that shows its spaces, its finishes and its view over the sea. Buyers abroad can begin with a private video tour with an advisor, then arrange a viewing in Istanbul, directly with the team that built the villa.',
         ],
         image: image('marmara-haven-villa-aerial'),
@@ -620,7 +620,7 @@ export const realEstate: Article[] = [
         description:
           'فيلا مرمرة هيفن من تطوير حضارة العقارية في بيوكجكمجة: 576.63 م² على أربعة طوابق، ومسبح خاص، وخمس غرف نوم، وإطلالة بانورامية على بحر مرمرة.',
         body: [
-          'فيلا مرمرة هيفن (Marmara Haven Villa) مسكن خاص في بيوكجكمجة على الساحل الغربي لإسطنبول، وهي المشروع الوحيد الذي طوّرته حضارة العقارية، إحدى شركات مجموعة باي حضارة، بنفسها. تقوم الفيلا على أرض مساحتها 637 م²، بمساحة معيشة إجمالية تبلغ 576.63 م² موزّعة على أربعة طوابق، مع خصوصية كاملة ومسبح خاص وإطلالة بانورامية على بحر مرمرة. شُيّدت بين عامي 2024 و2026، واكتمل إنشاؤها وأصبحت جاهزة للسكن.',
+          '[فيلا مرمرة هيفن](/projects/marmara-haven-villa) (Marmara Haven Villa) مسكن خاص في بيوكجكمجة على الساحل الغربي لإسطنبول، وهي المشروع الوحيد الذي طوّرته حضارة العقارية، إحدى شركات مجموعة باي حضارة، بنفسها. تقوم الفيلا على أرض مساحتها 637 م²، بمساحة معيشة إجمالية تبلغ 576.63 م² موزّعة على أربعة طوابق، مع خصوصية كاملة ومسبح خاص وإطلالة بانورامية على بحر مرمرة. شُيّدت بين عامي 2024 و2026، واكتمل إنشاؤها وأصبحت جاهزة للسكن.',
           'ولأن الفيلا من تطويرها، فإن حضارة العقارية هي المطوّر وجهة التواصل الوحيدة للمشتري في آنٍ معاً، من أول حديث حتى تسليم المفاتيح. وتصف الشركة الفيلا بعبارة واحدة: ملاذ خاص بإطلالة بانورامية على بحر مرمرة.',
           '## منزل يتمحور حول البحر',
           'يستقبلك الطابق الأرضي بمدخل رئيسي بأرضية من الرخام ومخزن، وصالون بمساحة 53 م² ومطبخ بمساحة 24.70 م²، ينفتحان على تراس أرضي بمساحة 29.50 م² ومسبح خاص بمساحة 26 م²، فتنساب الحياة اليومية بين البيت والحديقة.',
@@ -629,7 +629,7 @@ export const realEstate: Article[] = [
           '## راحة مدمجة في تصميم المنزل',
           'يخدم مصعد جميع الطوابق، ويتيح نظام المنزل الذكي المتكامل التحكم بالإضاءة والتدفئة والأمن عبر الهاتف. وتكتمل الراحة بالتدفئة الأرضية ومدفأة حديثة عالية الكفاءة وبئر مياه خاص بعمق 220 متراً. وقد شُيّدت الفيلا بمواد عالية الجودة وتشطيبات فاخرة، وفق لائحة الزلازل التركية لعام 2018، مع تقرير فحص التربة والشهادات اللازمة.',
           '## الوثائق والموقع',
-          'تتمتع الفيلا بسند ملكية مستقل (Müstakil Tapu)، ورخصة بناء صادرة عن بلدية بيوكجكمجة، وإذن الإشغال (إسكان). ولا يترتب عليها أي رهن أو قيد، وتتوفر لها ضمانة، والحي مفتوح لتسجيل إقامة الأجانب، وقد تكون مؤهلة للحصول على الجنسية التركية وفق شروط البرنامج. ويقع ساحل السباحة على بحر مرمرة على بُعد خمس دقائق، وطريق E-5 السريع على بُعد ثلاث دقائق، وطريق E-80 (TEM) على بُعد سبع دقائق، فيما يبعد مطار إسطنبول نحو 37 دقيقة بالسيارة، وفيرست أفينيو مول 18 دقيقة، ومول أوف إسطنبول 40 دقيقة.',
+          'تتمتع الفيلا بسند ملكية مستقل (Müstakil Tapu)، ورخصة بناء صادرة عن بلدية بيوكجكمجة، وإذن الإشغال (إسكان). ولا يترتب عليها أي رهن أو قيد، وتتوفر لها ضمانة، والحي مفتوح لتسجيل إقامة الأجانب، وقد تكون مؤهلة للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج. ويقع ساحل السباحة على بحر مرمرة على بُعد خمس دقائق، وطريق E-5 السريع على بُعد ثلاث دقائق، وطريق E-80 (TEM) على بُعد سبع دقائق، فيما يبعد مطار إسطنبول نحو 37 دقيقة بالسيارة، وفيرست أفينيو مول 18 دقيقة، ومول أوف إسطنبول 40 دقيقة.',
           'تعرض صفحة المشروع على موقع حضارة العقارية صور الفيلا ومخططاتها وجولة فيديو تعرض مساحاتها وتشطيباتها وإطلالتها على البحر. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع أحد المستشارين، ثم ترتيب موعد للمعاينة في إسطنبول مباشرة مع الفريق الذي شيّد الفيلا.',
         ],
         image: image('marmara-haven-villa-aerial'),
@@ -663,7 +663,7 @@ export const realEstate: Article[] = [
         description:
           'Marmara Haven Villa, HADARA Real Estate’in Büyükçekmece’deki kendi projesi: dört katta 576,63 m², özel havuz, beş yatak odası ve Marmara Denizi manzarası.',
         body: [
-          'Marmara Haven Villa, İstanbul’un batı kıyısında, Büyükçekmece’de yer alan özel bir konut ve BYHADARA Group şirketlerinden HADARA Real Estate’in bizzat geliştirdiği tek projedir. 637 m² arsa üzerinde, dört katta 576,63 m² brüt yaşam alanı sunan villa; tam mahremiyet, özel havuz ve Marmara Denizi’ne panoramik manzara bir araya getiriyor. 2024–2026 yılları arasında inşa edilen villa tamamlandı ve taşınmaya hazır.',
+          '[Marmara Haven Villa](/projects/marmara-haven-villa), İstanbul’un batı kıyısında, Büyükçekmece’de yer alan özel bir konut ve BYHADARA Group şirketlerinden HADARA Real Estate’in bizzat geliştirdiği tek projedir. 637 m² arsa üzerinde, dört katta 576,63 m² brüt yaşam alanı sunan villa; tam mahremiyet, özel havuz ve Marmara Denizi’ne panoramik manzara bir araya getiriyor. 2024–2026 yılları arasında inşa edilen villa tamamlandı ve taşınmaya hazır.',
           'Villa kendi projesi olduğu için HADARA Real Estate, ilk görüşmeden anahtar teslimine kadar hem geliştirici hem de alıcının tek muhatabıdır. Şirket villayı tek cümleyle anlatıyor: Marmara Denizi’ne panoramik manzaralı özel bir sığınak.',
           '## Denize göre kurgulanmış bir ev',
           'Zemin kat, mermer zeminli ve depolu ana girişten 53 m² salona ve 24,70 m² mutfağa açılıyor. Her ikisi de 29,50 m² bahçe terasına ve 26 m² özel yüzme havuzuna uzanıyor; böylece gündelik yaşam ev ile bahçe arasında rahatça akıyor.',
@@ -672,7 +672,7 @@ export const realEstate: Article[] = [
           '## Evin içine yerleşmiş konfor',
           'Asansör tüm katlara hizmet veriyor; entegre akıllı ev sistemi aydınlatma, ısıtma ve güvenliği telefondan yönetmeyi sağlıyor. Yerden ısıtma, modern ve yüksek verimli şömine ve 220 metre derinliğinde özel su kuyusu konforu tamamlıyor. Villa, birinci sınıf malzemeler ve lüks işçilikle, 2018 Türkiye Bina Deprem Yönetmeliği’ne uygun olarak, zemin etüdü raporu ve sertifikalarıyla inşa edildi.',
           '## Belgeler ve konum',
-          'Villanın müstakil tapusu, Büyükçekmece Belediyesi’nce verilmiş yapı ruhsatı ve iskânı bulunuyor. Üzerinde herhangi bir takyidat yok, garanti sağlanıyor, bölge yabancıların ikamet kaydına açık ve mülk, program koşulları çerçevesinde Türk vatandaşlığına uygun olabilir. Marmara Denizi’ndeki yüzme sahili beş dakika, E-5 karayolu üç dakika, E-80 (TEM) yedi dakika uzaklıkta; İstanbul Havalimanı karayoluyla yaklaşık 37 dakika, First Avenue AVM 18 dakika, Mall of Istanbul ise 40 dakika.',
+          'Villanın müstakil tapusu, Büyükçekmece Belediyesi’nce verilmiş yapı ruhsatı ve iskânı bulunuyor. Üzerinde herhangi bir takyidat yok, garanti sağlanıyor, bölge yabancıların ikamet kaydına açık ve mülk, program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir. Marmara Denizi’ndeki yüzme sahili beş dakika, E-5 karayolu üç dakika, E-80 (TEM) yedi dakika uzaklıkta; İstanbul Havalimanı karayoluyla yaklaşık 37 dakika, First Avenue AVM 18 dakika, Mall of Istanbul ise 40 dakika.',
           'HADARA Real Estate web sitesindeki proje sayfası villanın fotoğraflarını, kat planlarını ve mekânlarını, işçiliğini ve deniz manzarasını gösteren video turunu sunuyor. Yurt dışındaki alıcılar bir danışmanla özel video turla başlayabilir, ardından İstanbul’da villayı inşa eden ekiple doğrudan yerinde görme randevusu ayarlayabilir.',
         ],
         image: image('marmara-haven-villa-aerial'),
@@ -863,7 +863,7 @@ export const realEstate: Article[] = [
           'The site covers about 55,000 m², and around 60% of it, some 33,000 m², is given over to green space. The landscaping is inspired by Ottoman palace gardens, with a carefully chosen selection of plants and roses imported from Japan, and an artificial lake adds quiet places to rest between the buildings and the water. At night the gardens and the lake are lit, and the lawns lead the eye from the towers down to the shore.',
           '## Residences and services',
           'Four blocks of 20 floors, each with two entrances and its own residents’ gym, hold 631 apartments. Layouts range from 1+1 to 4.5+1, with gross areas from 88 m² to 398 m²: 1+1 homes of 88 to 104 m², 2+1 homes of 117 to 270 m², 3+1 homes of 193 to 204 m², 3.5+1 homes of 235 to 277 m², 4+1 homes of 237 to 276 m² and 4.5+1 homes of 248 to 398 m². Around 200 apartments with direct sea views are currently available.',
-          'Residents also benefit from special offers and reduced annual fees for some services of the JW Marriott hotel. Given its seafront setting, the project was built to modern construction standards and in line with Türkiye’s seismic code, and according to the developer it may be eligible for Turkish citizenship under the programme’s conditions.',
+          'Residents also benefit from special offers and reduced annual fees for some services of the JW Marriott hotel. Given its seafront setting, the project was built to modern construction standards and in line with Türkiye’s seismic code, and according to the developer it may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions.',
           '## Ataköy and its surroundings',
           'Ataköy is one of Istanbul’s most refined and sought-after residential districts, popular with Turkish residents and with the city’s elite. A Plus mall is a minute away, Galleria about 3 minutes and the Florya shopping centre about 10. Medicana hospital, built by the same construction company, stands right next to the project, and Acıbadem hospital is about 6 minutes away. The Eurasia Tunnel is about 5 minutes away, and the Marmaray and M9 metro stations are about a 10-minute walk.',
           'Buyers abroad can begin with a private video tour with HADARA Real Estate to compare views, floors and layouts among the available sea-view apartments, then visit Istanbul to see the apartments in person. Because the project is complete, buyers see the finished apartments, the gardens and the shore before they decide.',
@@ -906,7 +906,7 @@ export const realEstate: Article[] = [
           'يمتد المشروع على مساحة تقارب 55,000 م²، خُصّص نحو ⁦60%⁩ منها، أي قرابة 33,000 م²، للمساحات الخضراء. ويستوحي تنسيقها الحدائق العثمانية، مع مجموعة مختارة بعناية من النباتات والورود المستوردة من اليابان، فيما تضيف بحيرة صناعية مساحات هادئة للاسترخاء بين المباني والماء. وفي المساء تُضاء الحدائق والبحيرة، وتقود المروج النظر من الأبراج نزولاً إلى الشاطئ.',
           '## الشقق والخدمات',
           'يتألف المشروع من أربعة مبانٍ من 20 طابقاً، لكلٍّ منها مدخلان وصالة رياضية مخصّصة للمقيمين، وتضم 631 شقة. وتتراوح أنماطها بين 1+1 و4.5+1 بمساحات إجمالية من 88 إلى 398 م²: شقق 1+1 بين 88 و104 م²، وشقق 2+1 بين 117 و270 م²، وشقق 3+1 بين 193 و204 م²، وشقق 3.5+1 بين 235 و277 م²، وشقق 4+1 بين 237 و276 م²، وشقق 4.5+1 بين 248 و398 م². وتتوفر حالياً نحو 200 شقة بإطلالات بحرية مباشرة.',
-          'ويستفيد السكان أيضاً من عروض خاصة ورسوم سنوية مخفّضة لبعض خدمات فندق JW Marriott. ونظراً إلى موقعه الساحلي، شُيّد المشروع وفق معايير بناء حديثة ووفق الكود الزلزالي المعتمد في تركيا، وقد يكون مؤهلاً للحصول على الجنسية التركية وفق شروط البرنامج بحسب المطوّر.',
+          'ويستفيد السكان أيضاً من عروض خاصة ورسوم سنوية مخفّضة لبعض خدمات فندق JW Marriott. ونظراً إلى موقعه الساحلي، شُيّد المشروع وفق معايير بناء حديثة ووفق الكود الزلزالي المعتمد في تركيا، وقد يكون مؤهلاً للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج بحسب المطوّر.',
           '## أتاكوي ومحيطها',
           'تُعدّ أتاكوي من أرقى المناطق السكنية في إسطنبول وأكثرها طلباً، وتحظى بإقبال كبير من السكان الأتراك ونخبة المدينة. يبعد مول A Plus دقيقة واحدة، ومول Galleria نحو 3 دقائق، ومركز Florya التجاري نحو 10 دقائق. ويقع مستشفى Medicana، الذي نفّذته الشركة الإنشائية ذاتها، بجوار المشروع مباشرة، ويبعد مستشفى Acıbadem نحو 6 دقائق. أما نفق أوراسيا فيبعد نحو 5 دقائق، ومحطتا مرمراي ومترو M9 نحو 10 دقائق سيراً على الأقدام.',
           'ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية للمقارنة بين الإطلالات والطوابق والمخططات في الشقق المتاحة المطلة على البحر، ثم زيارة إسطنبول لمعاينة الشقق على أرض الواقع. ولأن المشروع مكتمل، يرى المشتري الشقق المنجزة والحدائق والشاطئ قبل أن يقرر.',
@@ -949,7 +949,7 @@ export const realEstate: Article[] = [
           'Proje yaklaşık 55.000 m² alana yayılıyor ve bunun yaklaşık %60’ı, yani 33.000 m² civarı yeşil alana ayrılmış. Peyzaj Osmanlı saray bahçelerinden ilham alıyor; özenle seçilmiş bitkiler ve Japonya’dan getirilen güller kullanılmış. Yapay bir göl ise binalar ile deniz arasında sakin dinlenme alanları sunuyor. Akşamları bahçeler ve göl aydınlatılıyor; çimenler bakışı kulelerden kıyıya doğru taşıyor.',
           '## Daireler ve hizmetler',
           'Her biri iki girişli ve sakinlere özel spor salonuna sahip 20 katlı dört blokta 631 daire bulunuyor. Daire tipleri 1+1’den 4,5+1’e, brüt alanlar 88 m²’den 398 m²’ye uzanıyor: 1+1 daireler 88–104 m², 2+1 daireler 117–270 m², 3+1 daireler 193–204 m², 3,5+1 daireler 235–277 m², 4+1 daireler 237–276 m², 4,5+1 daireler ise 248–398 m². Şu anda doğrudan deniz manzaralı yaklaşık 200 daire satışta.',
-          'Sakinler ayrıca JW Marriott otelinin bazı hizmetlerinde özel tekliflerden ve indirimli yıllık ücretlerden yararlanıyor. Kıyıdaki konumu nedeniyle proje modern yapı standartlarına ve Türkiye deprem yönetmeliğine uygun inşa edildi; geliştiriciye göre program koşulları çerçevesinde Türk vatandaşlığına uygun olabilir.',
+          'Sakinler ayrıca JW Marriott otelinin bazı hizmetlerinde özel tekliflerden ve indirimli yıllık ücretlerden yararlanıyor. Kıyıdaki konumu nedeniyle proje modern yapı standartlarına ve Türkiye deprem yönetmeliğine uygun inşa edildi; geliştiriciye göre program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir.',
           '## Ataköy ve çevresi',
           'Ataköy, İstanbul’un en seçkin ve en çok tercih edilen konut bölgelerinden biridir; Türk sakinlerin ve şehrin seçkinlerinin gözdesidir. A Plus AVM bir dakika, Galleria yaklaşık 3 dakika, Florya alışveriş merkezi yaklaşık 10 dakika uzaklıkta. Aynı inşaat şirketinin yaptığı Medicana Hastanesi projenin hemen yanında, Acıbadem Hastanesi ise yaklaşık 6 dakika mesafede. Avrasya Tüneli yaklaşık 5 dakika, Marmaray ve M9 metro istasyonları yaklaşık 10 dakikalık yürüme mesafesinde.',
           'Yurt dışındaki alıcılar satıştaki deniz manzaralı dairelerin manzaralarını, katlarını ve planlarını karşılaştırmak için HADARA Real Estate ile özel bir video turla başlayabilir, ardından daireleri yerinde görmek için İstanbul’a gelebilir. Proje tamamlandığı için alıcılar karar vermeden önce bitmiş daireleri, bahçeleri ve sahili görebiliyor.',
@@ -997,7 +997,7 @@ export const realEstate: Article[] = [
         description:
           'Büyükyalı in Zeytinburnu: 1,540 homes in 15 blocks on a 111,000 m² seafront site, lofts in the historic Fişekhane, a FENDI Casa block and a bridge to the shore.',
         body: [
-          'Büyükyalı rises on the Kazlıçeşme coast in Zeytinburnu, at the entrance to the Bosphorus, where Istanbul’s historic city walls open onto the sea. It was built by a partnership of Özak GYO, Ziylan Gayrimenkul and Yenigün İnşaat with the assurance of Emlak Konut GYO, and conceived as a new sea district rather than a single building; the developer presents it as Istanbul’s new sea district on the Kazlıçeşme coast. HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          '[Büyükyalı](/projects/buyukyali) rises on the Kazlıçeşme coast in Zeytinburnu, at the entrance to the Bosphorus, where Istanbul’s historic city walls open onto the sea. It was built by a partnership of Özak GYO, Ziylan Gayrimenkul and Yenigün İnşaat with the assurance of [Emlak Konut GYO](/blog/emlak-konut-vs-toki), and conceived as a new sea district rather than a single building; the developer presents it as Istanbul’s new sea district on the Kazlıçeşme coast. HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
           'The master plan, by the international architects Chapman Taylor, keeps traffic below ground and leaves the surface to pedestrian squares, courtyards and gardens, so residents move through the district on foot, away from cars. Monumental trees more than 100 years old were preserved in place. Residents have been living in Büyükyalı since 2019.',
           '## Homes turned towards the sea',
           'The 111,000 m² site holds 1,540 homes in 15 blocks of 17 to 23 floors, from 1+1 to 5+1, along with penthouses and lofts. The blocks are U-shaped, so the homes turn towards the Marmara Sea and the Historic Peninsula, and the apartments come with smart-home systems.',
@@ -1040,7 +1040,7 @@ export const realEstate: Article[] = [
         description:
           'بيوك يالي في زيتون بورنو: 1,540 مسكناً في 15 مبنى على أرض ساحلية مساحتها 111,000 م²، وشقق لوفت في مبنى فيشكهانه التاريخي، ومبنى FENDI Casa، وجسر إلى الشاطئ.',
         body: [
-          'يرتفع بيوك يالي (Büyükyalı) على ساحل قازلي تشيشمه في زيتون بورنو، عند مدخل البوسفور حيث تنفتح أسوار إسطنبول التاريخية على البحر. نفّذته شراكة بين شركات أوزاك وزيلان ويني غون بضمان إملاك كونوت، وصُمّم ليكون حيّاً بحرياً جديداً لا مبنى واحداً، ويقدّمه المطوّر بوصفه الحيّ البحري الجديد لإسطنبول على ساحل قازلي تشيشمه. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'يرتفع [بيوك يالي](/projects/buyukyali) (Büyükyalı) على ساحل قازلي تشيشمه في زيتون بورنو، عند مدخل البوسفور حيث تنفتح أسوار إسطنبول التاريخية على البحر. نفّذته شراكة بين شركات أوزاك وزيلان ويني غون بضمان [إملاك كونوت](/blog/emlak-konut-vs-toki)، وصُمّم ليكون حيّاً بحرياً جديداً لا مبنى واحداً، ويقدّمه المطوّر بوصفه الحيّ البحري الجديد لإسطنبول على ساحل قازلي تشيشمه. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
           'وضع المخطط العام المكتب المعماري العالمي تشابمان تايلور، فنُقلت حركة السيارات إلى ما تحت الأرض، وتُركت المساحة فوقها للساحات المخصّصة للمشاة والأفنية والحدائق، فيتنقّل السكان في الحيّ سيراً بعيداً عن السيارات، مع الحفاظ في أماكنها على أشجار معمّرة يزيد عمرها على 100 عام. ويقيم السكان في بيوك يالي منذ عام 2019.',
           '## مساكن تتجه نحو البحر',
           'تضم الأرض البالغة مساحتها 111,000 م² ما مجموعه 1,540 مسكناً في 15 مبنى يتراوح ارتفاعها بين 17 و23 طابقاً، من 1+1 إلى 5+1، إضافة إلى شقق بنتهاوس ولوفت. وقد صُمّمت المباني على شكل حرف U لتطل المساكن على بحر مرمرة وشبه الجزيرة التاريخية، وتُجهَّز الشقق بأنظمة المنزل الذكي.',
@@ -1083,7 +1083,7 @@ export const realEstate: Article[] = [
         description:
           'Zeytinburnu’nda Büyükyalı: 111.000 m² sahil arazisinde 15 blokta 1.540 konut, tarihi Fişekhane’de loftlar, FENDI Casa bloğu ve sahile uzanan sakinlere özel köprü.',
         body: [
-          'Büyükyalı, Zeytinburnu’nda Kazlıçeşme sahilinde, İstanbul’un tarihi surlarının denize açıldığı Boğaz girişinde yükseliyor. Emlak Konut GYO güvencesiyle Özak GYO, Ziylan Gayrimenkul ve Yenigün İnşaat ortaklığı tarafından inşa edilen proje, tek bir yapı olarak değil, yeni bir deniz mahallesi olarak tasarlandı; geliştirici onu Kazlıçeşme sahilinde İstanbul’un yeni deniz mahallesi olarak tanımlıyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
+          '[Büyükyalı](/projects/buyukyali), Zeytinburnu’nda Kazlıçeşme sahilinde, İstanbul’un tarihi surlarının denize açıldığı Boğaz girişinde yükseliyor. [Emlak Konut GYO](/blog/emlak-konut-vs-toki) güvencesiyle Özak GYO, Ziylan Gayrimenkul ve Yenigün İnşaat ortaklığı tarafından inşa edilen proje, tek bir yapı olarak değil, yeni bir deniz mahallesi olarak tasarlandı; geliştirici onu Kazlıçeşme sahilinde İstanbul’un yeni deniz mahallesi olarak tanımlıyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
           'Uluslararası mimarlık ofisi Chapman Taylor’ın imzasını taşıyan vaziyet planı trafiği yerin altına alıyor ve yüzeyi yaya meydanlarına, avlulara ve bahçelere bırakıyor; böylece sakinler mahallede arabalardan uzak, yürüyerek dolaşıyor. 100 yaşını aşkın anıt ağaçlar yerlerinde korundu. Büyükyalı’da 2019’dan bu yana yaşanıyor.',
           '## Denize dönük konutlar',
           '111.000 m²’lik arazide 17 ila 23 katlı 15 blokta, 1+1’den 5+1’e 1.540 konut ile çatı katı daireleri ve loftlar bulunuyor. U biçimli bloklar konutları Marmara Denizi’ne ve Tarihi Yarımada’ya çeviriyor; daireler akıllı ev sistemleriyle donatılmış.',
@@ -1137,7 +1137,7 @@ export const realEstate: Article[] = [
         description:
           'Referans Beşiktaş by Kiler GYO on TOKİ’s revenue-sharing model: 10 low-rise blocks around a central garden in Abbasağa, from 1+1 to a 5.5+2 penthouse, due 2027.',
         body: [
-          'Referans Beşiktaş is rising in Abbasağa, one of the most central neighbourhoods of Beşiktaş, a few minutes from Nişantaşı, the Bosphorus shore, Yıldız Park and Beşiktaş centre. It is developed by Kiler GYO, the listed real estate investment company behind İstanbul Sapphire, on the revenue-sharing model of TOKİ, the state housing administration. HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'Referans Beşiktaş is rising in Abbasağa, one of the most central neighbourhoods of Beşiktaş, a few minutes from Nişantaşı, the Bosphorus shore, Yıldız Park and Beşiktaş centre. It is developed by Kiler GYO, the listed real estate investment company behind İstanbul Sapphire, on the [revenue-sharing model of TOKİ](/blog/emlak-konut-vs-toki), the state housing administration. HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
           'According to the developer’s catalogue, buyers’ payments are made into TOKİ collateral accounts. The project is under construction, sales are under way, and delivery is planned for January 2027 according to the developer. The developer sums up the idea in one line: low-rise homes around a private garden in Abbasağa, between Nişantaşı and the Bosphorus.',
           '## A garden at the centre',
           'The project brings together 295 homes in 10 low-rise blocks designed by İki Design Group, with interiors by Metex Design. The blocks, lettered A to J, are set around a landscaped central garden by Spiga, with green spaces between every block, a cascading ornamental pool and a biological pool, pergolas, private garden lounges, a viewing terrace and a children’s play area.',
@@ -1146,7 +1146,7 @@ export const realEstate: Article[] = [
           'The homes range from 1+1 to 4+1. A 1+1, offered in four plan types, measures 49.90 to 56.80 m² gross and 42.40 to 47.80 m² net; 2+1 homes, some of them duplexes with private terraces, range from 97.80 to 109.20 m² gross and 82.20 to 95.20 m² net; a 3+1 measures 160.80 m² gross and 141.90 m² net, or 166.10 m² and 142.70 m² as a duplex; and a 4+1 measures 181.80 m² gross and 159.40 m² net. At the top, a 5.5+2 duplex penthouse of 282.20 m² gross and 224.30 m² net has a 129.7 m² roof terrace, and several upper-floor homes open onto rooftop terraces. Every home has its own storage room, and the sample interiors show a calm living and dining room and a master bedroom with balcony doors.',
           '## Abbasağa and its surroundings',
           'Abbasağa Park is 600 m away and Ihlamur Pavilion 700 m. City’s Nişantaşı is 1.3 km away, Acıbadem Fulya Hospital and İTÜ’s Maçka campus 1.4 km, Yıldız Technical University 1.5 km and the American Hospital 1.6 km. Maçka Park is 2 km away, Yıldız Park 2.3 km, Zorlu Center 2.7 km, Akmerkez 4.2 km and Kanyon 5.3 km.',
-          'Referans projects are offered with a payment plan of 40% down and the balance over 24 to 36 months, and the project may be eligible for Turkish citizenship under the programme’s conditions. Buyers abroad can begin with a private video tour with HADARA Real Estate to compare plan types and floors, then visit Istanbul to see the site and the sample homes.',
+          'Referans projects are offered with a payment plan of 40% down and the balance over 24 to 36 months, and the project may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions. Buyers abroad can begin with a private video tour with HADARA Real Estate to compare plan types and floors, then visit Istanbul to see the site and the sample homes.',
           'Floor plans, availability and viewing requests for Referans Beşiktaş are on the HADARA Real Estate website.',
         ],
         image: image('referans-besiktas-garden'),
@@ -1180,7 +1180,7 @@ export const realEstate: Article[] = [
         description:
           'ريفيرانس بشكتاش من Kiler GYO وفق نموذج تقاسم الإيرادات مع توكي: 10 مبانٍ منخفضة حول حديقة مركزية في عباس آغا، من 1+1 حتى بنتهاوس 5.5+2، والتسليم في 2027.',
         body: [
-          'يرتفع ريفيرانس بشكتاش (Referans Beşiktaş) في حي عباس آغا، أحد أكثر أحياء بشكتاش مركزيةً، على بُعد دقائق من نيشانتاشي وساحل البوسفور وحديقة يلدز ومركز بشكتاش. تطوّره شركة Kiler GYO، شركة الاستثمار العقاري المدرجة في البورصة وصاحبة برج إسطنبول سافاير، وفق نموذج تقاسم الإيرادات مع توكي، إدارة الإسكان الحكومية. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'يرتفع ريفيرانس بشكتاش (Referans Beşiktaş) في حي عباس آغا، أحد أكثر أحياء بشكتاش مركزيةً، على بُعد دقائق من نيشانتاشي وساحل البوسفور وحديقة يلدز ومركز بشكتاش. تطوّره شركة Kiler GYO، شركة الاستثمار العقاري المدرجة في البورصة وصاحبة برج إسطنبول سافاير، وفق [نموذج تقاسم الإيرادات مع توكي](/blog/emlak-konut-vs-toki)، إدارة الإسكان الحكومية. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
           'وبحسب كتالوج المطوّر، تُودَع دفعات المشترين في حسابات ضمان لدى توكي. والمشروع قيد الإنشاء، والبيع جارٍ فيه، والتسليم مخطّط في يناير 2027 بحسب المطوّر. ويلخّص المطوّر الفكرة في سطر واحد: مساكن منخفضة الارتفاع حول حديقة خاصة في عباس آغا، بين نيشانتاشي والبوسفور.',
           '## حديقة في القلب',
           'يضم المشروع 295 مسكناً في 10 مبانٍ منخفضة الارتفاع صمّمتها İki Design Group، وصمّمت Metex Design ديكوراتها الداخلية. وتلتف المباني، المرقّمة بالأحرف من A إلى J، حول حديقة مركزية نسّقتها Spiga، مع مساحات خضراء بين المباني كلها، وحوض زينة متدرّج وحوض بيولوجي، وعرائش، وجلسات حدائق خاصة، وشرفة مطلّة، ومنطقة ألعاب للأطفال.',
@@ -1189,7 +1189,7 @@ export const realEstate: Article[] = [
           'تتراوح المساكن بين 1+1 و4+1. تبلغ المساحة الإجمالية لشقة 1+1، المتاحة بأربعة مخططات، بين 49.90 و56.80 م² والصافية بين 42.40 و47.80 م²، ولشقق 2+1، ومنها شقق دوبلكس بتراسات خاصة، بين 97.80 و109.20 م² إجمالية و82.20 و95.20 م² صافية، ولشقة 3+1 نحو 160.80 م² إجمالية و141.90 م² صافية، أو 166.10 م² و142.70 م² بنظام الدوبلكس، ولشقة 4+1 نحو 181.80 م² إجمالية و159.40 م² صافية. وفي الأعلى بنتهاوس دوبلكس 5.5+2 بمساحة إجمالية 282.20 م² وصافية 224.30 م²، مع تراس سطح مساحته 129.7 م²، فيما تنفتح عدة مساكن في الطوابق العليا على تراسات سطح. ولكل مسكن مخزنه الخاص، وتعرض الشقق النموذجية صالوناً وغرفة طعام بأجواء هادئة وغرفة نوم رئيسية بأبواب تفتح على الشرفة.',
           '## عباس آغا ومحيطها',
           'تبعد حديقة عباس آغا 600 م، وقصر الإهلامور 700 م. ويبعد مركز سيتيز نيشانتاشي 1.3 كم، ومستشفى أجيبادم فولية وحرم جامعة إسطنبول التقنية في ماتشكا 1.4 كم، وجامعة يلدز التقنية 1.5 كم، والمستشفى الأمريكي 1.6 كم. أما حديقة ماتشكا فتبعد 2 كم، وحديقة يلدز 2.3 كم، وزورلو سنتر 2.7 كم، وأكمركز 4.2 كم، وكانيون 5.3 كم.',
-          'وتُطرح مشاريع ريفيرانس بخطة سداد بدفعة أولى بنسبة ⁦40%⁩ والباقي على مدى 24 إلى 36 شهراً، وقد يكون المشروع مؤهلاً للحصول على الجنسية التركية وفق شروط البرنامج. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية للمقارنة بين المخططات والطوابق، ثم زيارة إسطنبول لمعاينة الموقع والشقق النموذجية.',
+          'وتُطرح مشاريع ريفيرانس بخطة سداد بدفعة أولى بنسبة ⁦40%⁩ والباقي على مدى 24 إلى 36 شهراً، وقد يكون المشروع مؤهلاً للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية للمقارنة بين المخططات والطوابق، ثم زيارة إسطنبول لمعاينة الموقع والشقق النموذجية.',
           'المخططات والوحدات المتاحة وطلبات المعاينة الخاصة بريفيرانس بشكتاش على موقع حضارة العقارية.',
         ],
         image: image('referans-besiktas-garden'),
@@ -1223,7 +1223,7 @@ export const realEstate: Article[] = [
         description:
           'Kiler GYO’nun TOKİ hasılat paylaşımı modeliyle geliştirdiği Referans Beşiktaş: Abbasağa’da merkezi bahçe çevresinde 10 az katlı blok, 1+1’den 5.5+2 çatı dubleksine.',
         body: [
-          'Referans Beşiktaş, Beşiktaş’ın en merkezi mahallelerinden Abbasağa’da; Nişantaşı’na, Boğaz kıyısına, Yıldız Parkı’na ve Beşiktaş merkezine birkaç dakika mesafede yükseliyor. Proje, İstanbul Sapphire’ın arkasındaki borsada işlem gören gayrimenkul yatırım şirketi Kiler GYO tarafından, TOKİ’nin hasılat paylaşımı modeliyle geliştiriliyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
+          'Referans Beşiktaş, Beşiktaş’ın en merkezi mahallelerinden Abbasağa’da; Nişantaşı’na, Boğaz kıyısına, Yıldız Parkı’na ve Beşiktaş merkezine birkaç dakika mesafede yükseliyor. Proje, İstanbul Sapphire’ın arkasındaki borsada işlem gören gayrimenkul yatırım şirketi Kiler GYO tarafından, [TOKİ’nin hasılat paylaşımı modeliyle](/blog/emlak-konut-vs-toki) geliştiriliyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
           'Geliştiricinin kataloğuna göre alıcıların ödemeleri TOKİ teminat hesaplarına yapılıyor. Proje inşaat aşamasında, satışlar sürüyor ve geliştiriciye göre teslim Ocak 2027’de planlanıyor. Geliştirici fikri tek cümleyle özetliyor: Nişantaşı ile Boğaz arasında, Abbasağa’da özel bir bahçe çevresinde az katlı konutlar.',
           '## Merkezde bir bahçe',
           'Proje, İki Design Group’un tasarladığı, iç mimarisi Metex Design’a ait 10 az katlı blokta 295 konutu bir araya getiriyor. A’dan J’ye harflendirilen bloklar Spiga’nın peyzajını yaptığı merkezi bahçenin çevresinde konumlanıyor; her blok arasında yeşil alanlar, kademeli süs havuzu ve biyolojik havuz, pergolalar, özel bahçe oturma alanları, seyir terası ve çocuk oyun alanı bulunuyor.',
@@ -1232,7 +1232,7 @@ export const realEstate: Article[] = [
           'Konutlar 1+1’den 4+1’e uzanıyor. dört farklı planı olan 1+1 daireler 49,90–56,80 m² brüt ve 42,40–47,80 m² net; bir kısmı özel teraslı dubleks olan 2+1 daireler 97,80–109,20 m² brüt ve 82,20–95,20 m² net; 3+1 daire 160,80 m² brüt ve 141,90 m² net, dubleks olarak 166,10 m² ve 142,70 m²; 4+1 daire ise 181,80 m² brüt ve 159,40 m² net. En üstte 282,20 m² brüt ve 224,30 m² net, 129,7 m² çatı teraslı 5.5+2 dubleks çatı katı yer alıyor; üst katlardaki birçok konut da çatı teraslarına açılıyor. Her konutun kendine ait deposu var; örnek daireler sakin bir salon ve yemek alanı ile balkona açılan ebeveyn yatak odasını gösteriyor.',
           '## Abbasağa ve çevresi',
           'Abbasağa Parkı 600 m, Ihlamur Kasrı 700 m uzaklıkta. City’s Nişantaşı 1,3 km, Acıbadem Fulya Hastanesi ve İTÜ Maçka kampüsü 1,4 km, Yıldız Teknik Üniversitesi 1,5 km, Amerikan Hastanesi 1,6 km mesafede. Maçka Parkı 2 km, Yıldız Parkı 2,3 km, Zorlu Center 2,7 km, Akmerkez 4,2 km ve Kanyon 5,3 km uzaklıkta.',
-          'Referans projeleri %40 peşinat ve kalanı 24 ila 36 ayda ödenen bir planla sunuluyor; proje, program koşulları çerçevesinde Türk vatandaşlığına uygun olabilir. Yurt dışındaki alıcılar HADARA Real Estate ile özel bir video turla plan tiplerini ve katları karşılaştırabilir, ardından alanı ve örnek daireleri görmek için İstanbul’a gelebilir.',
+          'Referans projeleri %40 peşinat ve kalanı 24 ila 36 ayda ödenen bir planla sunuluyor; proje, program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir. Yurt dışındaki alıcılar HADARA Real Estate ile özel bir video turla plan tiplerini ve katları karşılaştırabilir, ardından alanı ve örnek daireleri görmek için İstanbul’a gelebilir.',
           'Referans Beşiktaş’ın kat planları, satılık birimleri ve ziyaret talepleri HADARA Real Estate web sitesinde.',
         ],
         image: image('referans-besiktas-garden'),

@@ -11,6 +11,7 @@ import {
 } from '@/content/companies';
 import {
   articleCard,
+  articleLink,
   companyArticles,
   findArticle,
   marketArticles,
@@ -38,6 +39,7 @@ import { inquiriesEnabled } from '@/lib/inquiry-config';
 import { breadcrumbs } from '@/lib/seo';
 import { relatedItems, relatedUrl } from '@/content/related';
 import { notFound } from 'next/navigation';
+import type { CompanyId } from '@/content/companies';
 export function About({ locale }: { locale: Locale }) {
   const d = dictionary(locale);
   return (
@@ -121,7 +123,7 @@ export function BusinessIndex({ locale }: { locale: Locale }) {
         intro={d.businessIntro}
       />
       <section className="container body-section">
-        <Companies locale={locale} />
+        <Companies locale={locale} links />
       </section>
       <FinalCTA locale={locale} />
     </>
@@ -135,6 +137,45 @@ const groupLink = (href: string, campaign: string) => ({
   href: referral(href, campaign),
   ...newTabLink(href),
 });
+/**
+ * Article text with links: `[words](/path)` becomes a link to that page on the article's company
+ * website (HADARA Real Estate or HADARA Hospitality) in the reader's language, tagged with the
+ * article's campaign (requested by the real estate site, 2026-12-02: links inside the text help
+ * Google trust its pages). Paths are relative to the company site; see `articleLinks()`.
+ */
+function ArticleText({
+  text,
+  locale,
+  slug,
+  company,
+}: {
+  text: string;
+  locale: Locale;
+  slug: string;
+  company?: CompanyId;
+}) {
+  const parts: React.ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(articleLink)) {
+    parts.push(text.slice(last, m.index));
+    parts.push(
+      company ? (
+        <a
+          key={m.index}
+          className="inline-link"
+          {...groupLink(companyUrl(company, locale, m[2]), `article-${slug}`)}
+        >
+          {m[1]}
+        </a>
+      ) : (
+        m[1]
+      ),
+    );
+    last = m.index + m[0].length;
+  }
+  parts.push(text.slice(last));
+  return <>{parts}</>;
+}
 export function BusinessDetail({ locale, id }: { locale: Locale; id: string }) {
   const index = businessIds.indexOf(id as (typeof businessIds)[number]);
   if (index < 0) notFound();
@@ -792,7 +833,11 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
             })}
           </time>
         </p>
-        {lead && <p className="lead">{lead}</p>}
+        {lead && (
+          <p className="lead">
+            <ArticleText text={lead} locale={locale} slug={a.slug} company={a.company} />
+          </p>
+        )}
         {t.facts && (
           <dl className="company-facts article-facts">
             {t.facts.map(([value, label]) => (
@@ -810,7 +855,9 @@ export function ArticlePage({ locale, slug }: { locale: Locale; slug: string }) 
               {p.slice(3)}
             </h2>
           ) : (
-            <p key={i}>{p}</p>
+            <p key={i}>
+              <ArticleText text={p} locale={locale} slug={a.slug} company={a.company} />
+            </p>
           ),
         )}
         {t.gallery && (

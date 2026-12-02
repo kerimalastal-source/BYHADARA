@@ -64,6 +64,8 @@ export const dictionaries = {
     businessIntro:
       'Focused expertise in distinct industries, connected by a common ambition to build lasting value.',
     learn: 'Discover the company',
+    /** Links under HADARA Real Estate's card on the businesses page (its projects and buyer's guide). */
+    realEstateLinks: ['Projects', 'Buyer’s guide'],
     imageNote: 'Partner project images: architectural visualisations by their developers.',
     ownDevelopment: 'Developed by HADARA Real Estate',
     marketedProjects: 'Projects it markets for their developers',
@@ -441,6 +443,7 @@ export const dictionaries = {
     businessesTitle: 'شركات متخصصة.\nورؤية واحدة.',
     businessIntro: 'خبرات متخصصة في قطاعات مختلفة، تجمعها الرغبة في بناء قيمة مستدامة.',
     learn: 'تعرّف على الشركة',
+    realEstateLinks: ['المشاريع', 'دليل المشتري'],
     imageNote: 'صور مشاريع الشركاء: تصاميم معمارية من مطوّريها.',
     ownDevelopment: 'من تطوير حضارة العقارية',
     marketedProjects: 'مشاريع تسوّقها لمطوّريها',
@@ -814,6 +817,7 @@ export const dictionaries = {
     businessesTitle: 'Uzmanlaşmış işletmeler.\nOrtak bir vizyon.',
     businessIntro: 'Farklı sektörlerde uzmanlık, kalıcı değer yaratma hedefinde buluşuyor.',
     learn: 'Şirketi keşfedin',
+    realEstateLinks: ['Projeler', 'Alıcı rehberi'],
     imageNote: 'Ortak proje görselleri: geliştiricilerinin mimari görselleştirmeleri.',
     ownDevelopment: 'HADARA Real Estate geliştirmesi',
     marketedProjects: 'Geliştiricileri adına pazarladığı projeler',

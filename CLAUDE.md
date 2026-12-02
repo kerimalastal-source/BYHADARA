@@ -427,6 +427,17 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
   hadarahospitality.com; `/ar/…` in Arabic, English for Turkish). Names and images live in
   `content/related.ts` (4 projects, 13 products on 2026-11-22); labels `relatedProjects` /
   `relatedProducts` plus each company's `showcaseCta`. A test requires them on every article.
+- **Links inside article text** (requested by the real estate site's team through the owner,
+  2026-12-02, so Google trusts its pages more): `[words](/path)` in a body paragraph becomes a
+  link to that page of the article's company site (`ArticleText` in `Pages.tsx`, `articleLink`
+  in `content/articles.ts`), in the reader's language (`/ar`; English for Turkish), tagged
+  `article-<slug>`, `rel="noopener"` only, never `nofollow`. A test keeps the same pages in the
+  same paragraphs in every language, none in subheadings, at most three per article. First set:
+  `/citizenship`, `/property-laws`, `/buyers-guide`, `/blog/emlak-konut-vs-toki`,
+  `/blog/beylikduzu-district-guide` and the Marmara Haven, Diamond Marin and Büyükyalı project
+  pages, in ten real estate articles; the writer adds them to new ones (`scripts/blog/README.md`).
+  The businesses page also lists "Projects" and "Buyer's guide" under HADARA Real Estate's card
+  (`Companies` with `links`, campaign `businesses`); the home page stays without direct links.
 - In Arabic text, number ranges render reversed ("100–109" shows as "109–100"): write them in
   words («بين 100 و109») or wrap them in U+2066/U+2069 isolates (fine outside `<select>`).
 
@@ -635,8 +646,12 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
 
 - Real product photography for HADARA Hospitality; an official BYHADARA logo.
 - A WhatsApp button on the contact page.
-- The Google Business Profile still links to the site with Wix UTM tags: its website should be
-  `https://www.byhadara.com/en` (owner's action, asked on 2026-10-23 and 2026-11-22).
+- Yandex Maps: the "HADARA Real Estate" listing (org 77582296707) should link to
+  `https://www.hadararealestate.com/?utm_source=yandex&utm_medium=organic&utm_campaign=yandex-maps`
+  (owner's action; the owner was given a prompt for the real estate session to name that source).
+  The Google Business Profile was already fixed on 2026-11-22 by the real estate session: it
+  links to `hadararealestate.com` with `utm_campaign=gbp`; the Wix link in Search Console is
+  older data.
 
 ## History
 
@@ -702,3 +717,7 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
 - PR #62: the same UTM tags on links to HADARA Hospitality.
 - PR #63: context update. PR #64: the site's purpose (the parent wing that supports both companies).
 - PR #65: visits keep the landing link's UTM tags (for the owner's Instagram bio link).
+- PRs #66–#73: weekday articles (Marmara Haven Villa, guest room amenities, Lotus Şişli,
+  curtains, Sea Pearl Ataköy, Büyükyalı, Gulf procurement, Referans Beşiktaş).
+- PR #74: search titles from the fourth Search Console export. PR #75: last Wix 404 redirected.
+- PR #76: links inside real estate articles and under HADARA Real Estate's card.
