@@ -460,9 +460,9 @@ export const realEstate: Article[] = [
     translations: {
       en: {
         title: 'Lotus Koru 1 and Lotus Koru 2: two completed communities in Beylikdüzü',
-        seoTitle: 'Lotus Koru 1 and 2 in Beylikdüzü, Istanbul',
+        seoTitle: 'Lotus Koru 2 and Koru 1, Beylikdüzü Istanbul',
         description:
-          'Lotus Koru 1 and Lotus Koru 2 are two completed low-rise communities by Lotus Yapı Proje in Beylikdüzü: 144 homes now sold out, and 204 homes ready to move in.',
+          'Lotus Koru 2 in Beylikdüzü: 204 homes ready to move in, with apartments available. Lotus Koru 1 next to it, 144 homes, is sold out. Both by Lotus Yapı Proje.',
         body: [
           'Lotus Koru 1 and Lotus Koru 2 are two separate residential communities developed by Lotus Yapı Proje in Beylikdüzü, on the western side of Istanbul. Both are complete, and HADARA Real Estate, a BYHADARA Group company, is their marketing partner.',
           'Lotus Koru 1 was built between January 2022 and May 2024 on 10,500 m² of land, 6,500 m² of it landscaped, with a 7,000 m² municipal park in front of the project. Its 10 blocks of five floors hold 144 apartments and 27 shops in around 33,000 m² of construction. The community is fully sold.',
@@ -494,9 +494,9 @@ export const realEstate: Article[] = [
       },
       ar: {
         title: 'لوتس كورو 1 ولوتس كورو 2: مجمّعان سكنيان مكتملان في بيليكدوزو',
-        seoTitle: 'لوتس كورو 1 و2 في بيليكدوزو بإسطنبول',
+        seoTitle: 'لوتس كورو 2 وكورو 1 في بيليكدوزو',
         description:
-          'لوتس كورو 1 ولوتس كورو 2 مجمّعان سكنيان مكتملان من تطوير لوتس يابي بروجي في بيليكدوزو: 144 شقة بيعت بالكامل، و204 شقق جاهزة للسكن مع وحدات متاحة.',
+          'لوتس كورو 2 في بيليكدوزو: 204 شقق جاهزة للسكن وفيها وحدات متاحة، وبجواره لوتس كورو 1 بـ144 شقة بيعت بالكامل. المشروعان من تطوير لوتس يابي بروجي.',
         body: [
           'لوتس كورو 1 ولوتس كورو 2 (Lotus Koru) مجمّعان سكنيان منفصلان من تطوير شركة لوتس يابي بروجي في بيليكدوزو، على الجانب الغربي من إسطنبول. اكتمل إنشاء المشروعين، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكهما التسويقي.',
           'شُيّد لوتس كورو 1 بين يناير 2022 ومايو 2024 على أرض مساحتها 10,500 م²، منها 6,500 م² مساحات خضراء منسّقة، وأمامه حديقة بلدية بمساحة 7,000 م². ويضم 10 مبانٍ من خمسة طوابق فيها 144 شقة و27 محلاً تجارياً، بمساحة بناء تبلغ نحو 33,000 م². وقد بيعت جميع وحداته.',
@@ -528,9 +528,9 @@ export const realEstate: Article[] = [
       },
       tr: {
         title: 'Lotus Koru 1 ve Lotus Koru 2: Beylikdüzü’nde tamamlanan iki yaşam alanı',
-        seoTitle: 'Beylikdüzü’nde Lotus Koru 1 ve Lotus Koru 2',
+        seoTitle: 'Lotus Koru 2 ve Koru 1: Beylikdüzü daireleri',
         description:
-          'Lotus Koru 1 ve Lotus Koru 2, Lotus Yapı Proje’nin Beylikdüzü’nde tamamladığı iki az katlı konut projesi: satışı biten 144 daire ve taşınmaya hazır 204 daire.',
+          'Lotus Koru 2, Beylikdüzü’nde taşınmaya hazır 204 daire; satılık daireleri var. Yanındaki Lotus Koru 1’in 144 dairesi satıldı. İkisi de Lotus Yapı Proje’nin projesi.',
         body: [
           'Lotus Koru 1 ve Lotus Koru 2, Lotus Yapı Proje’nin İstanbul’un batı yakasında, Beylikdüzü’nde geliştirdiği iki ayrı konut projesidir. Her ikisi de tamamlandı; BYHADARA Group şirketlerinden HADARA Real Estate projelerin pazarlama ortağıdır.',
           'Lotus Koru 1, Ocak 2022 ile Mayıs 2024 arasında, 6.500 m²’si peyzaj alanı olan 10.500 m² arsa üzerinde inşa edildi; projenin önünde 7.000 m² belediye parkı bulunuyor. Beş katlı 10 blokta 144 daire ve 27 dükkân yer alıyor, toplam inşaat alanı yaklaşık 33.000 m². Projenin tüm daireleri satıldı.',

@@ -551,9 +551,9 @@ export const news: Article[] = [
     translations: {
       en: {
         title: 'Diamond Marin: boutique living minutes from West Istanbul Marina',
-        seoTitle: 'Diamond Marin launches in Beylikdüzü, Istanbul',
+        seoTitle: 'Diamond Marin, Beylikdüzü: 58 boutique homes',
         description:
-          'HADARA Real Estate presents Diamond Marin, a boutique project of 58 homes in two low-rise blocks in Beylikdüzü by Yıltaş and Lotus Yapı, near West Istanbul Marina.',
+          'Diamond Marin in Beylikdüzü: 58 3+1 homes of 117 to 143 m² in two low-rise blocks by Yıltaş and Lotus Yapı, five minutes from West Istanbul Marina. Delivery 2027.',
         body: [
           'HADARA Real Estate, a BYHADARA Group company, presents Diamond Marin, a boutique residential project in Beylikdüzü that brings the rhythm of the city together with the calm of the sea.',
           'Designed exclusively for 58 families in two low-rise blocks, the project is developed in partnership by Yıltaş, active in construction for more than 40 years, and Lotus Yapı, the developer behind the Lotus projects.',
@@ -588,7 +588,7 @@ export const news: Article[] = [
       },
       ar: {
         title: 'دايموند مارين: سكن بوتيكي على بُعد دقائق من مارينا غرب إسطنبول',
-        seoTitle: 'انطلاق مشروع دايموند مارين في بيليكدوزو',
+        seoTitle: 'دايموند مارين بيليكدوزو: 58 شقة 3+1',
         description:
           'تقدّم حضارة العقارية مشروع دايموند مارين في بيليكدوزو: 58 شقة 3+1 في مبنيين منخفضَي الارتفاع بشراكة يلتاش ولوتس يابي، على بُعد 5 دقائق من مارينا غرب إسطنبول.',
         body: [
@@ -623,9 +623,9 @@ export const news: Article[] = [
       },
       tr: {
         title: 'Diamond Marin: Batı İstanbul Marina’ya dakikalar mesafede butik yaşam',
-        seoTitle: 'Diamond Marin Beylikdüzü’nde hayata geçiyor',
+        seoTitle: 'Diamond Marin Beylikdüzü: 58 adet 3+1 daire',
         description:
-          'HADARA Real Estate, Yıltaş ve Lotus Yapı ortaklığıyla Beylikdüzü’nde yükselen, iki az katlı blokta 58 adet 3+1 daireden oluşan butik proje Diamond Marin’i sunuyor.',
+          'Diamond Marin, Beylikdüzü: Yıltaş ve Lotus Yapı ortaklığıyla iki az katlı blokta 117–143 m² 58 adet 3+1 daire, Batı İstanbul Marina’ya beş dakika. Teslim 2027.',
         body: [
           'BYHADARA Group şirketlerinden HADARA Real Estate, şehrin ritmini denizin huzuruyla buluşturan Beylikdüzü’ndeki butik konut projesi Diamond Marin’i sunuyor.',
           'Yalnızca 58 aile için iki az katlı blokta tasarlanan proje, 40 yılı aşkın süredir inşaat sektöründe faaliyet gösteren Yıltaş ile Lotus projelerinin geliştiricisi Lotus Yapı ortaklığıyla hayata geçiriliyor.',
