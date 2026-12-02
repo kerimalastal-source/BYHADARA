@@ -93,6 +93,16 @@ const config: NextConfig = {
         '/ru-ru/propertyresidencepermitinturkey',
         guide('turkish-citizenship-through-real-estate'),
       ),
+      // Crawled-not-indexed drilldown of 2026-12-02: the English copy of the same Wix page.
+      to('/propertyresidencepermitinturkey', guide('turkish-citizenship-through-real-estate')),
+      to(
+        '/ar-sa/propertyresidencepermitinturkey',
+        '/ar/insights/turkish-citizenship-through-real-estate',
+      ),
+      to(
+        '/tr/propertyresidencepermitinturkey',
+        `/${tr}/insights/turkish-citizenship-through-real-estate`,
+      ),
       to('/tr/projects/lotus-koru-1', `${realEstate}/projects/lotus-koru-1`),
       to('/tr/projects/lotus-koru-2', `${realEstate}/projects/lotus-koru-2`),
       to('/tr/projects/:slug*', `/${tr}/businesses/real-estate`),

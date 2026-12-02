@@ -108,6 +108,7 @@ const oldAddresses = {
   '/2025/02/17/hello-world': '/en',
   '/book-online': '/en/contact',
   '/turkishcitizenship': '/en/insights/turkish-citizenship-through-real-estate',
+  '/propertyresidencepermitinturkey': '/en/insights/turkish-citizenship-through-real-estate',
   '/privacy-policy': '/en/privacy',
   '/ru-ru/contactus': '/en/contact',
   '/tr/blog': '/tr/insights',
