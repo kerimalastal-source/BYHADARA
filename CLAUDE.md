@@ -520,6 +520,21 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
   October fixes; the crawled-not-indexed one (30) was all old Wix addresses crawled before the
   redirects, plus `/tr` and `/sitemap.xml`. `/ru-ru/beylikduzuliving` now opens the project.
   Every URL in the four exports of 2026-11-22 ends on a 200 page or a company site.
+  **Fourth export (to 30 Nov, received 2026-12-02)**: 1,678 impressions, 43 clicks. Impressions
+  per day 12.9 (5–24 Nov) → **68** (25–30 Nov; 117 on 30 Nov) after Turkish returned and the
+  weekday articles began; average position slid to ~13 in those days as new pages entered low.
+  Indexed pages 106 (17 Nov) → 113 (24 Nov). Turkish pages 31 of 43 clicks (Lotus Yaşam 401/14,
+  Diamond Marin 187/9, Lotus Koru 104/1). Zero-click queries: "lotus koru 2" (42, pos 9.9),
+  "diamond marin" (39, pos 6), "hadara" (35, pos 6.6); the en bed-linen-by-star-rating guide had
+  106 impressions at pos 8. So the same day (owner's word): home titles name both companies
+  ("BYHADARA Group | HADARA Real Estate & HADARA Hospitality"), Lotus Koru's search title and
+  description lead with Lotus Koru 2 (units available), Diamond Marin's say what it is (58 3+1
+  homes, 2027) instead of "launches", and the bed-linen guide's search title asks the searched
+  question. Coverage summary: redirects 78, crawled-not-indexed 39, 404 8, discovered 8,
+  duplicates 5 (drilldowns not sent). All 18 old Wix addresses in the export redirect correctly.
+  The Google Business Profile Wix link drew 97 impressions and 3 clicks (asked again to change
+  it). Links report: Yandex Maps listings of "HADARA Real Estate" (org 77582296707) link to
+  byhadara.com; the owner was advised to point them to hadararealestate.com.
 
 - **IndexNow** (2026-10-08, owner's request, same design as HADARA Hospitality and HADARA Real
   Estate): after every production build, new or changed pages go to Bing, Yandex and the other

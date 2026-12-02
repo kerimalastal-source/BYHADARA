@@ -10,9 +10,9 @@ type SeoEntry = { title: string; description: string };
 export const seo: Record<Locale, Record<string, SeoEntry>> = {
   en: {
     '': {
-      title: 'BYHADARA Group | Istanbul Investment & Business Development',
+      title: 'BYHADARA Group | HADARA Real Estate & HADARA Hospitality',
       description:
-        'BYHADARA Group is the Istanbul-based group behind HADARA Real Estate and HADARA Hospitality, two specialized companies in property and hospitality supply.',
+        'BYHADARA Group, Istanbul: the parent group of HADARA Real Estate, in property development and marketing, and HADARA Hospitality, in hotel textiles and supplies.',
     },
     about: {
       title: 'About Us – Istanbul Investment Group | BYHADARA Group',
@@ -96,7 +96,7 @@ export const seo: Record<Locale, Record<string, SeoEntry>> = {
   },
   ar: {
     '': {
-      title: 'مجموعة باي حضارة BYHADARA | استثمار وتطوير أعمال في إسطنبول',
+      title: 'مجموعة باي حضارة | حضارة العقارية وحضارة للضيافة',
       description:
         'مجموعة باي حضارة مجموعة للاستثمار وتطوير الأعمال مقرها إسطنبول، تضم شركتين متخصصتين: حضارة العقارية للتطوير والتسويق العقاري وحضارة للضيافة لتوريد مستلزمات الفنادق.',
     },
@@ -182,9 +182,9 @@ export const seo: Record<Locale, Record<string, SeoEntry>> = {
   },
   tr: {
     '': {
-      title: 'BYHADARA Group | İstanbul Yatırım ve İş Geliştirme Grubu',
+      title: 'BYHADARA Group | HADARA Real Estate ve HADARA Hospitality',
       description:
-        'BYHADARA Group; HADARA Real Estate ve HADARA Hospitality’yi bünyesinde toplayan, İstanbul merkezli bir yatırım ve iş geliştirme grubudur.',
+        'BYHADARA Group, İstanbul: gayrimenkul geliştirme ve pazarlamada HADARA Real Estate ile otel tekstili ve tedarikte HADARA Hospitality’nin çatı grubu.',
     },
     about: {
       title: 'Hakkımızda – İstanbul Merkezli Yatırım Grubu | BYHADARA Group',

@@ -539,8 +539,9 @@ export const hospitality: Article[] = [
     translations: {
       en: {
         title: 'Hotel bed linen for 3, 4 and 5-star hotels',
+        seoTitle: 'What bed linen do 3, 4 and 5-star hotels use?',
         description:
-          'The right bed linen is not the most expensive one but the one matched to the hotel’s star rating, guests and laundry. A guide for 3, 4 and 5-star hotels.',
+          'What bed sheets do 3, 4 and 5-star hotels use? Thread count, percale or sateen and cotton quality for each star rating, and why a laundry-tested sample matters.',
         body: [
           'A 3-star city hotel and a 5-star resort should not buy the same bed linen. The right specification follows the guests’ expectations, the room rate and the laundry programme, not the highest thread count on a price list.',
           'At 3-star level, guests notice crisp, clean and well-pressed sheets rather than a number on a label. A durable percale of around 180–200 thread count in long-staple cotton, chosen for how it survives washing, usually serves better than a “premium” sheet that wears out sooner.',
@@ -560,6 +561,7 @@ export const hospitality: Article[] = [
       },
       ar: {
         title: 'بياضات الأسرّة لفنادق 3 و4 و5 نجوم',
+        seoTitle: 'ما بياضات الأسرّة في فنادق 3 و4 و5 نجوم؟',
         description:
           'البياضات المناسبة ليست الأغلى، بل تلك التي تناسب فئة الفندق ونزلاءه ونظام الغسيل فيه. دليل لاختيار بياضات الأسرّة لفنادق الثلاث والأربع والخمس نجوم.',
         body: [
@@ -581,6 +583,7 @@ export const hospitality: Article[] = [
       },
       tr: {
         title: '3, 4 ve 5 yıldızlı oteller için yatak tekstili',
+        seoTitle: '5 yıldızlı otellerde hangi nevresim kullanılır?',
         description:
           'Doğru nevresim en pahalısı değil; otelin yıldız sınıfına, misafirlerine ve çamaşırhanesine uygun olandır. 3, 4 ve 5 yıldızlı oteller için yatak tekstili rehberi.',
         body: [
