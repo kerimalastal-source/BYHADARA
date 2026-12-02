@@ -22,6 +22,7 @@ const marmaraHavenPage = (arabic: boolean) => projectPage('marmara-haven-villa',
 const lotusSisliPage = (arabic: boolean) => projectPage('lotus-sisli', arabic);
 const seaPearlPage = (arabic: boolean) => projectPage('sea-pearl-atakoy', arabic);
 const buyukyaliPage = (arabic: boolean) => projectPage('buyukyali', arabic);
+const referansBesiktasPage = (arabic: boolean) => projectPage('referans-besiktas', arabic);
 const credit = {
   hadara: {
     en: 'Photograph: HADARA Real Estate.',
@@ -42,6 +43,11 @@ const credit = {
     en: 'Images: Özak GYO, Ziylan and Yenigün.',
     ar: 'الصور: أوزاك وزيلان ويني غون.',
     tr: 'Görseller: Özak GYO, Ziylan ve Yenigün.',
+  },
+  kiler: {
+    en: 'Architectural visualisation: Kiler GYO.',
+    ar: 'تصميم معماري: Kiler GYO.',
+    tr: 'Mimari görselleştirme: Kiler GYO.',
   },
   mh: {
     en: 'Architectural visualisation: MH Grup İnşaat.',
@@ -1112,6 +1118,146 @@ export const realEstate: Article[] = [
           text: 'Güncel satılık birimler, planlar ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: buyukyaliPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'referans-besiktas',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-02',
+    company: 'real-estate',
+    related: ['referans-besiktas', 'lotus-sisli', 'buyukyali'],
+    translations: {
+      en: {
+        title: 'Referans Beşiktaş: low-rise homes around a garden in Abbasağa',
+        seoTitle: 'Referans Beşiktaş: homes in Abbasağa, Istanbul',
+        description:
+          'Referans Beşiktaş by Kiler GYO on TOKİ’s revenue-sharing model: 10 low-rise blocks around a central garden in Abbasağa, from 1+1 to a 5.5+2 penthouse, due 2027.',
+        body: [
+          'Referans Beşiktaş is rising in Abbasağa, one of the most central neighbourhoods of Beşiktaş, a few minutes from Nişantaşı, the Bosphorus shore, Yıldız Park and Beşiktaş centre. It is developed by Kiler GYO, the listed real estate investment company behind İstanbul Sapphire, on the revenue-sharing model of TOKİ, the state housing administration. HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'According to the developer’s catalogue, buyers’ payments are made into TOKİ collateral accounts. The project is under construction, sales are under way, and delivery is planned for January 2027 according to the developer. The developer sums up the idea in one line: low-rise homes around a private garden in Abbasağa, between Nişantaşı and the Bosphorus.',
+          '## A garden at the centre',
+          'The project brings together 295 homes in 10 low-rise blocks designed by İki Design Group, with interiors by Metex Design. The blocks, lettered A to J, are set around a landscaped central garden by Spiga, with green spaces between every block, a cascading ornamental pool and a biological pool, pergolas, private garden lounges, a viewing terrace and a children’s play area.',
+          'Residents share 900 m² of facilities: an indoor swimming pool, a fully equipped fitness centre and studio, a sauna, a steam room, a Turkish bath and massage rooms. The site is protected by 24-hour camera surveillance and security staff.',
+          '## From 1+1 to a duplex penthouse',
+          'The homes range from 1+1 to 4+1. A 1+1, offered in four plan types, measures 49.90 to 56.80 m² gross and 42.40 to 47.80 m² net; 2+1 homes, some of them duplexes with private terraces, range from 97.80 to 109.20 m² gross and 82.20 to 95.20 m² net; a 3+1 measures 160.80 m² gross and 141.90 m² net, or 166.10 m² and 142.70 m² as a duplex; and a 4+1 measures 181.80 m² gross and 159.40 m² net. At the top, a 5.5+2 duplex penthouse of 282.20 m² gross and 224.30 m² net has a 129.7 m² roof terrace, and several upper-floor homes open onto rooftop terraces. Every home has its own storage room, and the sample interiors show a calm living and dining room and a master bedroom with balcony doors.',
+          '## Abbasağa and its surroundings',
+          'Abbasağa Park is 600 m away and Ihlamur Pavilion 700 m. City’s Nişantaşı is 1.3 km away, Acıbadem Fulya Hospital and İTÜ’s Maçka campus 1.4 km, Yıldız Technical University 1.5 km and the American Hospital 1.6 km. Maçka Park is 2 km away, Yıldız Park 2.3 km, Zorlu Center 2.7 km, Akmerkez 4.2 km and Kanyon 5.3 km.',
+          'Referans projects are offered with a payment plan of 40% down and the balance over 24 to 36 months, and the project may be eligible for Turkish citizenship under the programme’s conditions. Buyers abroad can begin with a private video tour with HADARA Real Estate to compare plan types and floors, then visit Istanbul to see the site and the sample homes.',
+          'Floor plans, availability and viewing requests for Referans Beşiktaş are on the HADARA Real Estate website.',
+        ],
+        image: image('referans-besiktas-garden'),
+        imageAlt: 'The central garden of Referans Beşiktaş between its low-rise blocks at dusk',
+        imageCredit: credit.kiler.en,
+        facts: [
+          ['295', 'Homes in 10 low-rise blocks'],
+          ['900 m²', 'Shared facilities with an indoor pool and spa'],
+          ['Jan 2027', 'Planned delivery, according to the developer'],
+        ],
+        gallery: [
+          {
+            src: image('referans-besiktas-pool'),
+            alt: 'Ornamental pool with fountains in the Referans Beşiktaş garden',
+          },
+          {
+            src: image('referans-besiktas-living-room'),
+            alt: 'Sample living and dining room at Referans Beşiktaş',
+          },
+        ],
+        cta: {
+          title: 'Discover Referans Beşiktaş',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: referansBesiktasPage(false),
+        },
+      },
+      ar: {
+        title: 'ريفيرانس بشكتاش: مساكن منخفضة الارتفاع حول حديقة في عباس آغا',
+        seoTitle: 'ريفيرانس بشكتاش في عباس آغا بإسطنبول',
+        description:
+          'ريفيرانس بشكتاش من Kiler GYO وفق نموذج تقاسم الإيرادات مع توكي: 10 مبانٍ منخفضة حول حديقة مركزية في عباس آغا، من 1+1 حتى بنتهاوس 5.5+2، والتسليم في 2027.',
+        body: [
+          'يرتفع ريفيرانس بشكتاش (Referans Beşiktaş) في حي عباس آغا، أحد أكثر أحياء بشكتاش مركزيةً، على بُعد دقائق من نيشانتاشي وساحل البوسفور وحديقة يلدز ومركز بشكتاش. تطوّره شركة Kiler GYO، شركة الاستثمار العقاري المدرجة في البورصة وصاحبة برج إسطنبول سافاير، وفق نموذج تقاسم الإيرادات مع توكي، إدارة الإسكان الحكومية. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'وبحسب كتالوج المطوّر، تُودَع دفعات المشترين في حسابات ضمان لدى توكي. والمشروع قيد الإنشاء، والبيع جارٍ فيه، والتسليم مخطّط في يناير 2027 بحسب المطوّر. ويلخّص المطوّر الفكرة في سطر واحد: مساكن منخفضة الارتفاع حول حديقة خاصة في عباس آغا، بين نيشانتاشي والبوسفور.',
+          '## حديقة في القلب',
+          'يضم المشروع 295 مسكناً في 10 مبانٍ منخفضة الارتفاع صمّمتها İki Design Group، وصمّمت Metex Design ديكوراتها الداخلية. وتلتف المباني، المرقّمة بالأحرف من A إلى J، حول حديقة مركزية نسّقتها Spiga، مع مساحات خضراء بين المباني كلها، وحوض زينة متدرّج وحوض بيولوجي، وعرائش، وجلسات حدائق خاصة، وشرفة مطلّة، ومنطقة ألعاب للأطفال.',
+          'ويتشارك السكان 900 م² من المرافق: مسبحاً داخلياً، ونادياً رياضياً مجهّزاً بالكامل واستوديو، وساونا، وغرفة بخار، وحمّاماً تركياً، وغرف تدليك. ويحمي الموقعَ نظامُ مراقبة بالكاميرات وفريق أمن على مدار الساعة.',
+          '## من 1+1 إلى بنتهاوس دوبلكس',
+          'تتراوح المساكن بين 1+1 و4+1. تبلغ المساحة الإجمالية لشقة 1+1، المتاحة بأربعة مخططات، بين 49.90 و56.80 م² والصافية بين 42.40 و47.80 م²، ولشقق 2+1، ومنها شقق دوبلكس بتراسات خاصة، بين 97.80 و109.20 م² إجمالية و82.20 و95.20 م² صافية، ولشقة 3+1 نحو 160.80 م² إجمالية و141.90 م² صافية، أو 166.10 م² و142.70 م² بنظام الدوبلكس، ولشقة 4+1 نحو 181.80 م² إجمالية و159.40 م² صافية. وفي الأعلى بنتهاوس دوبلكس 5.5+2 بمساحة إجمالية 282.20 م² وصافية 224.30 م²، مع تراس سطح مساحته 129.7 م²، فيما تنفتح عدة مساكن في الطوابق العليا على تراسات سطح. ولكل مسكن مخزنه الخاص، وتعرض الشقق النموذجية صالوناً وغرفة طعام بأجواء هادئة وغرفة نوم رئيسية بأبواب تفتح على الشرفة.',
+          '## عباس آغا ومحيطها',
+          'تبعد حديقة عباس آغا 600 م، وقصر الإهلامور 700 م. ويبعد مركز سيتيز نيشانتاشي 1.3 كم، ومستشفى أجيبادم فولية وحرم جامعة إسطنبول التقنية في ماتشكا 1.4 كم، وجامعة يلدز التقنية 1.5 كم، والمستشفى الأمريكي 1.6 كم. أما حديقة ماتشكا فتبعد 2 كم، وحديقة يلدز 2.3 كم، وزورلو سنتر 2.7 كم، وأكمركز 4.2 كم، وكانيون 5.3 كم.',
+          'وتُطرح مشاريع ريفيرانس بخطة سداد بدفعة أولى بنسبة ⁦40%⁩ والباقي على مدى 24 إلى 36 شهراً، وقد يكون المشروع مؤهلاً للحصول على الجنسية التركية وفق شروط البرنامج. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية للمقارنة بين المخططات والطوابق، ثم زيارة إسطنبول لمعاينة الموقع والشقق النموذجية.',
+          'المخططات والوحدات المتاحة وطلبات المعاينة الخاصة بريفيرانس بشكتاش على موقع حضارة العقارية.',
+        ],
+        image: image('referans-besiktas-garden'),
+        imageAlt: 'الحديقة المركزية في ريفيرانس بشكتاش بين المباني المنخفضة عند الغروب',
+        imageCredit: credit.kiler.ar,
+        facts: [
+          ['295', 'مسكناً في 10 مبانٍ منخفضة الارتفاع'],
+          ['900 م²', 'مرافق مشتركة بمسبح داخلي وسبا'],
+          ['يناير 2027', 'موعد التسليم المخطّط بحسب المطوّر'],
+        ],
+        gallery: [
+          {
+            src: image('referans-besiktas-pool'),
+            alt: 'حوض زينة بنوافير في حديقة ريفيرانس بشكتاش',
+          },
+          {
+            src: image('referans-besiktas-living-room'),
+            alt: 'صالون وغرفة طعام نموذجيان في ريفيرانس بشكتاش',
+          },
+        ],
+        cta: {
+          title: 'اكتشف ريفيرانس بشكتاش',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: referansBesiktasPage(true),
+        },
+      },
+      tr: {
+        title: 'Referans Beşiktaş: Abbasağa’da bahçe çevresinde az katlı konutlar',
+        seoTitle: 'Referans Beşiktaş Abbasağa konutları',
+        description:
+          'Kiler GYO’nun TOKİ hasılat paylaşımı modeliyle geliştirdiği Referans Beşiktaş: Abbasağa’da merkezi bahçe çevresinde 10 az katlı blok, 1+1’den 5.5+2 çatı dubleksine.',
+        body: [
+          'Referans Beşiktaş, Beşiktaş’ın en merkezi mahallelerinden Abbasağa’da; Nişantaşı’na, Boğaz kıyısına, Yıldız Parkı’na ve Beşiktaş merkezine birkaç dakika mesafede yükseliyor. Proje, İstanbul Sapphire’ın arkasındaki borsada işlem gören gayrimenkul yatırım şirketi Kiler GYO tarafından, TOKİ’nin hasılat paylaşımı modeliyle geliştiriliyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
+          'Geliştiricinin kataloğuna göre alıcıların ödemeleri TOKİ teminat hesaplarına yapılıyor. Proje inşaat aşamasında, satışlar sürüyor ve geliştiriciye göre teslim Ocak 2027’de planlanıyor. Geliştirici fikri tek cümleyle özetliyor: Nişantaşı ile Boğaz arasında, Abbasağa’da özel bir bahçe çevresinde az katlı konutlar.',
+          '## Merkezde bir bahçe',
+          'Proje, İki Design Group’un tasarladığı, iç mimarisi Metex Design’a ait 10 az katlı blokta 295 konutu bir araya getiriyor. A’dan J’ye harflendirilen bloklar Spiga’nın peyzajını yaptığı merkezi bahçenin çevresinde konumlanıyor; her blok arasında yeşil alanlar, kademeli süs havuzu ve biyolojik havuz, pergolalar, özel bahçe oturma alanları, seyir terası ve çocuk oyun alanı bulunuyor.',
+          'Sakinler 900 m²’lik ortak tesisleri paylaşıyor: kapalı yüzme havuzu, tam donanımlı fitness merkezi ve stüdyo, sauna, buhar odası, Türk hamamı ve masaj odaları. Alan 7/24 kamera sistemi ve güvenlik personeliyle korunuyor.',
+          '## 1+1’den çatı dubleksine',
+          'Konutlar 1+1’den 4+1’e uzanıyor. dört farklı planı olan 1+1 daireler 49,90–56,80 m² brüt ve 42,40–47,80 m² net; bir kısmı özel teraslı dubleks olan 2+1 daireler 97,80–109,20 m² brüt ve 82,20–95,20 m² net; 3+1 daire 160,80 m² brüt ve 141,90 m² net, dubleks olarak 166,10 m² ve 142,70 m²; 4+1 daire ise 181,80 m² brüt ve 159,40 m² net. En üstte 282,20 m² brüt ve 224,30 m² net, 129,7 m² çatı teraslı 5.5+2 dubleks çatı katı yer alıyor; üst katlardaki birçok konut da çatı teraslarına açılıyor. Her konutun kendine ait deposu var; örnek daireler sakin bir salon ve yemek alanı ile balkona açılan ebeveyn yatak odasını gösteriyor.',
+          '## Abbasağa ve çevresi',
+          'Abbasağa Parkı 600 m, Ihlamur Kasrı 700 m uzaklıkta. City’s Nişantaşı 1,3 km, Acıbadem Fulya Hastanesi ve İTÜ Maçka kampüsü 1,4 km, Yıldız Teknik Üniversitesi 1,5 km, Amerikan Hastanesi 1,6 km mesafede. Maçka Parkı 2 km, Yıldız Parkı 2,3 km, Zorlu Center 2,7 km, Akmerkez 4,2 km ve Kanyon 5,3 km uzaklıkta.',
+          'Referans projeleri %40 peşinat ve kalanı 24 ila 36 ayda ödenen bir planla sunuluyor; proje, program koşulları çerçevesinde Türk vatandaşlığına uygun olabilir. Yurt dışındaki alıcılar HADARA Real Estate ile özel bir video turla plan tiplerini ve katları karşılaştırabilir, ardından alanı ve örnek daireleri görmek için İstanbul’a gelebilir.',
+          'Referans Beşiktaş’ın kat planları, satılık birimleri ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('referans-besiktas-garden'),
+        imageAlt: 'Alacakaranlıkta az katlı bloklar arasındaki Referans Beşiktaş merkezi bahçesi',
+        imageCredit: credit.kiler.tr,
+        facts: [
+          ['295', '10 az katlı blokta konut'],
+          ['900 m²', 'Kapalı havuz ve spa içeren ortak tesisler'],
+          ['Ocak 2027', 'Geliştiriciye göre planlanan teslim'],
+        ],
+        gallery: [
+          {
+            src: image('referans-besiktas-pool'),
+            alt: 'Referans Beşiktaş bahçesinde fıskiyeli süs havuzu',
+          },
+          {
+            src: image('referans-besiktas-living-room'),
+            alt: 'Referans Beşiktaş’ta örnek salon ve yemek alanı',
+          },
+        ],
+        cta: {
+          title: 'Referans Beşiktaş’ı keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: referansBesiktasPage(false),
         },
       },
     },

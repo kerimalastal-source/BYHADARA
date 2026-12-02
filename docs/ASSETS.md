@@ -45,32 +45,35 @@ partner images are credited under the project grid. `lotus-manzara-villa.jpg` is
 
 Further insights visuals (2026-09-26), unmodified unless noted:
 
-| Local asset                            | Source                                                                                                                           | Credit shown                 |
-| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
-| `lotus-yasam-street.jpg`               | İkinci BYHADARA `beylikduzu-living/street-facade.jpg`                                                                            | Lotus Yapı Proje             |
-| `western-istanbul-villas.jpg`          | İkinci BYHADARA `lotus-manzara-guzelce/aerial-villas.jpg`, bottom 44 px (catalogue page number) cropped                          | Lotus Yapı Proje             |
-| `lotus-manzara-living-room.jpg`        | İkinci BYHADARA `lotus-manzara-beylikduzu/living-room.jpg`                                                                       | Lotus Yapı Proje             |
-| `cadde-ispartakule-tower.jpg`          | İkinci BYHADARA `cadde-ispartakule/tower-park.jpg`                                                                               | MH Grup İnşaat               |
-| `hotel-guest-room.jpg`                 | HADARA Hospitality repository `products/hotel-blackout-curtains/2.jpg` (Unsplash `aI6Su7Mu9Ro`), left 120 px (desk card) cropped | Unsplash                     |
-| `hotel-bed-linen.jpg`                  | HADARA Hospitality repository `products/luxury-hotel-fitted-sheet-250-tc/2.jpg` (Unsplash `PPDtGDYC_S8`)                         | Unsplash                     |
-| `hotel-bed-blanket.jpg`                | HADARA Hospitality repository `products/luxury-hotel-bed-blanket/1.jpg` (Unsplash `8X5dbIEakwE`)                                 | Unsplash                     |
-| `quilted-pillow-protector.jpg`         | HADARA Hospitality repository `products/waterproof-pillow-protector/2.jpg` (Unsplash `_0xZUyAz8j4`)                              | Unsplash                     |
-| `lotus-manzara-sea-view.jpg`           | İkinci BYHADARA `lotus-manzara-beylikduzu/aerial-sea-view.jpg`                                                                   | Lotus Yapı Proje             |
-| `lotus-yasam-aerial.jpg`               | İkinci BYHADARA `beylikduzu-living/aerial-view.jpg` (commit `72f6951`, 2026-09-29)                                               | Lotus Yapı Proje             |
-| `lotus-koru-1-sports-court.jpg`        | İkinci BYHADARA `lotus-koru-1/sports-court.jpg` (commit `3c3706b`, 2026-10-22)                                                   | Lotus Yapı Proje             |
-| `lotus-koru-2-aerial.jpg`              | İkinci BYHADARA `lotus-koru-2/residential-blocks.jpg` (commit `3c3706b`, 2026-10-22)                                             | Lotus Yapı Proje             |
-| `marmara-haven-villa-aerial.jpg`       | İkinci BYHADARA `marmara-haven-villa/drone.jpg` (commit `c48fc95`, 2026-11-23)                                                   | HADARA Real Estate           |
-| `marmara-haven-villa-living-room.jpg`  | İkinci BYHADARA `marmara-haven-villa/living-sea.jpg` (commit `c48fc95`, 2026-11-23)                                              | HADARA Real Estate           |
-| `marmara-haven-villa-balcony-pool.jpg` | İkinci BYHADARA `marmara-haven-villa/balcony-pool.jpg` (commit `c48fc95`, 2026-11-23)                                            | HADARA Real Estate           |
-| `lotus-sisli-towers.jpg`               | İkinci BYHADARA `lotus-sisli/tower-night.jpg` (commit `b5f9480`, 2026-11-25)                                                     | Lotus Yapı Proje             |
-| `lotus-sisli-living-room.jpg`          | İkinci BYHADARA `lotus-sisli/apartment-living.jpg` (commit `b5f9480`, 2026-11-25)                                                | Lotus Yapı Proje             |
-| `lotus-sisli-penthouse-terrace.jpg`    | İkinci BYHADARA `lotus-sisli/penthouse-terrace.jpg` (commit `b5f9480`, 2026-11-25)                                               | Lotus Yapı Proje             |
-| `sea-pearl-atakoy-coast.jpg`           | İkinci BYHADARA `sea-pearl-atakoy/dusk-coast.jpg` (commit `60b169b`, 2026-11-27; from the developer's folders)                   | Kuzu İnşaat                  |
-| `sea-pearl-atakoy-gardens.jpg`         | İkinci BYHADARA `sea-pearl-atakoy/palace-gardens.jpg` (commit `60b169b`, 2026-11-27; from the developer's folders)               | Kuzu İnşaat                  |
-| `sea-pearl-atakoy-terrace.jpg`         | İkinci BYHADARA `sea-pearl-atakoy/terrace-sea.jpg` (commit `60b169b`, 2026-11-27; from the developer's folders)                  | Kuzu İnşaat                  |
-| `buyukyali-pool-sea.jpg`               | İkinci BYHADARA `buyukyali/pool-sea.jpg` (commit `a33107e`, 2026-11-30; from the developer's catalog and project page)           | Özak GYO, Ziylan and Yenigün |
-| `buyukyali-fisekhane-square.jpg`       | İkinci BYHADARA `buyukyali/fisekhane-square.jpg` (commit `a33107e`, 2026-11-30; from the developer's catalog and project page)   | Özak GYO, Ziylan and Yenigün |
-| `buyukyali-loft-living.jpg`            | İkinci BYHADARA `buyukyali/loft-living.jpg` (commit `a33107e`, 2026-11-30; from the developer's catalog and project page)        | Özak GYO, Ziylan and Yenigün |
+| Local asset                            | Source                                                                                                                                  | Credit shown                 |
+| -------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| `lotus-yasam-street.jpg`               | İkinci BYHADARA `beylikduzu-living/street-facade.jpg`                                                                                   | Lotus Yapı Proje             |
+| `western-istanbul-villas.jpg`          | İkinci BYHADARA `lotus-manzara-guzelce/aerial-villas.jpg`, bottom 44 px (catalogue page number) cropped                                 | Lotus Yapı Proje             |
+| `lotus-manzara-living-room.jpg`        | İkinci BYHADARA `lotus-manzara-beylikduzu/living-room.jpg`                                                                              | Lotus Yapı Proje             |
+| `cadde-ispartakule-tower.jpg`          | İkinci BYHADARA `cadde-ispartakule/tower-park.jpg`                                                                                      | MH Grup İnşaat               |
+| `hotel-guest-room.jpg`                 | HADARA Hospitality repository `products/hotel-blackout-curtains/2.jpg` (Unsplash `aI6Su7Mu9Ro`), left 120 px (desk card) cropped        | Unsplash                     |
+| `hotel-bed-linen.jpg`                  | HADARA Hospitality repository `products/luxury-hotel-fitted-sheet-250-tc/2.jpg` (Unsplash `PPDtGDYC_S8`)                                | Unsplash                     |
+| `hotel-bed-blanket.jpg`                | HADARA Hospitality repository `products/luxury-hotel-bed-blanket/1.jpg` (Unsplash `8X5dbIEakwE`)                                        | Unsplash                     |
+| `quilted-pillow-protector.jpg`         | HADARA Hospitality repository `products/waterproof-pillow-protector/2.jpg` (Unsplash `_0xZUyAz8j4`)                                     | Unsplash                     |
+| `lotus-manzara-sea-view.jpg`           | İkinci BYHADARA `lotus-manzara-beylikduzu/aerial-sea-view.jpg`                                                                          | Lotus Yapı Proje             |
+| `lotus-yasam-aerial.jpg`               | İkinci BYHADARA `beylikduzu-living/aerial-view.jpg` (commit `72f6951`, 2026-09-29)                                                      | Lotus Yapı Proje             |
+| `lotus-koru-1-sports-court.jpg`        | İkinci BYHADARA `lotus-koru-1/sports-court.jpg` (commit `3c3706b`, 2026-10-22)                                                          | Lotus Yapı Proje             |
+| `lotus-koru-2-aerial.jpg`              | İkinci BYHADARA `lotus-koru-2/residential-blocks.jpg` (commit `3c3706b`, 2026-10-22)                                                    | Lotus Yapı Proje             |
+| `marmara-haven-villa-aerial.jpg`       | İkinci BYHADARA `marmara-haven-villa/drone.jpg` (commit `c48fc95`, 2026-11-23)                                                          | HADARA Real Estate           |
+| `marmara-haven-villa-living-room.jpg`  | İkinci BYHADARA `marmara-haven-villa/living-sea.jpg` (commit `c48fc95`, 2026-11-23)                                                     | HADARA Real Estate           |
+| `marmara-haven-villa-balcony-pool.jpg` | İkinci BYHADARA `marmara-haven-villa/balcony-pool.jpg` (commit `c48fc95`, 2026-11-23)                                                   | HADARA Real Estate           |
+| `lotus-sisli-towers.jpg`               | İkinci BYHADARA `lotus-sisli/tower-night.jpg` (commit `b5f9480`, 2026-11-25)                                                            | Lotus Yapı Proje             |
+| `lotus-sisli-living-room.jpg`          | İkinci BYHADARA `lotus-sisli/apartment-living.jpg` (commit `b5f9480`, 2026-11-25)                                                       | Lotus Yapı Proje             |
+| `lotus-sisli-penthouse-terrace.jpg`    | İkinci BYHADARA `lotus-sisli/penthouse-terrace.jpg` (commit `b5f9480`, 2026-11-25)                                                      | Lotus Yapı Proje             |
+| `sea-pearl-atakoy-coast.jpg`           | İkinci BYHADARA `sea-pearl-atakoy/dusk-coast.jpg` (commit `60b169b`, 2026-11-27; from the developer's folders)                          | Kuzu İnşaat                  |
+| `sea-pearl-atakoy-gardens.jpg`         | İkinci BYHADARA `sea-pearl-atakoy/palace-gardens.jpg` (commit `60b169b`, 2026-11-27; from the developer's folders)                      | Kuzu İnşaat                  |
+| `sea-pearl-atakoy-terrace.jpg`         | İkinci BYHADARA `sea-pearl-atakoy/terrace-sea.jpg` (commit `60b169b`, 2026-11-27; from the developer's folders)                         | Kuzu İnşaat                  |
+| `buyukyali-pool-sea.jpg`               | İkinci BYHADARA `buyukyali/pool-sea.jpg` (commit `a33107e`, 2026-11-30; from the developer's catalog and project page)                  | Özak GYO, Ziylan and Yenigün |
+| `buyukyali-fisekhane-square.jpg`       | İkinci BYHADARA `buyukyali/fisekhane-square.jpg` (commit `a33107e`, 2026-11-30; from the developer's catalog and project page)          | Özak GYO, Ziylan and Yenigün |
+| `buyukyali-loft-living.jpg`            | İkinci BYHADARA `buyukyali/loft-living.jpg` (commit `a33107e`, 2026-11-30; from the developer's catalog and project page)               | Özak GYO, Ziylan and Yenigün |
+| `referans-besiktas-garden.jpg`         | İkinci BYHADARA `referans-besiktas/central-garden.jpg` (commit `8a080cd`, 2026-12-02; renders from the developer's site and catalogue)  | Kiler GYO                    |
+| `referans-besiktas-pool.jpg`           | İkinci BYHADARA `referans-besiktas/ornamental-pool.jpg` (commit `8a080cd`, 2026-12-02; renders from the developer's site and catalogue) | Kiler GYO                    |
+| `referans-besiktas-living-room.jpg`    | İkinci BYHADARA `referans-besiktas/living-room.jpg` (commit `8a080cd`, 2026-12-02; renders from the developer's site and catalogue)     | Kiler GYO                    |
 
 Hospitality guide visuals (2026-10-08), from the HADARA Hospitality repository's product photos
 (`public/assets/products/`, commit `3709ecc`). They come from the owner's Drive photo set of
