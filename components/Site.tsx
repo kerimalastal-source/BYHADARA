@@ -6,6 +6,9 @@ import { LanguageLinks } from './LanguageLinks';
 import { latestNews, categoryIds, type Article } from '@/content/articles';
 import { partnerLogoSize, partners } from '@/content/partners';
 import { dictionary, navPaths, businessIds, marketIds, site, type Locale } from '@/content/site';
+import { companyUrl, newTabLink, referral } from '@/content/companies';
+/** HADARA Real Estate pages linked under its card on the businesses page. */
+const realEstatePages = ['/projects', '/buyers-guide'];
 export const Arrow = () => (
   <span className="arrow" aria-hidden="true">
     ↗
@@ -156,7 +159,16 @@ export function LinkedInIcon() {
   );
 }
 /** The group and its two companies: BYHADARA Group above large panels linking to each company. */
-export function Companies({ locale, heading = false }: { locale: Locale; heading?: boolean }) {
+export function Companies({
+  locale,
+  heading = false,
+  links = false,
+}: {
+  locale: Locale;
+  heading?: boolean;
+  /** Direct links to HADARA Real Estate's projects and buyer's guide under its card. */
+  links?: boolean;
+}) {
   const d = dictionary(locale),
     Title = heading ? 'h3' : 'h2';
   return (
@@ -192,6 +204,24 @@ export function Companies({ locale, heading = false }: { locale: Locale; heading
                 </span>
               </span>
             </Link>
+            {links && businessIds[i] === 'real-estate' && (
+              <p className="company-shortcuts">
+                {realEstatePages.map((path, j) => {
+                  const url = companyUrl('real-estate', locale, path);
+                  return (
+                    <a
+                      key={path}
+                      className="text-link"
+                      href={referral(url, 'businesses')}
+                      {...newTabLink(url)}
+                    >
+                      {d.realEstateLinks[j]}
+                      <Arrow />
+                    </a>
+                  );
+                })}
+              </p>
+            )}
           </div>
         ))}
       </div>

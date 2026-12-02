@@ -437,11 +437,11 @@ export const news: Article[] = [
         description:
           'HADARA Real Estate presents Lotus Yaşam, a residential community by Lotus Yapı Proje on 21,000 m² of land in Beylikdüzü, with delivery planned for late 2028.',
         body: [
-          'HADARA Real Estate, a BYHADARA Group company, presents Lotus Yaşam, a new residential community developed by Lotus Yapı Proje in Beylikdüzü, on the growing western side of Istanbul.',
+          'HADARA Real Estate, a BYHADARA Group company, presents Lotus Yaşam, a new residential community developed by Lotus Yapı Proje in [Beylikdüzü](/blog/beylikduzu-district-guide), on the growing western side of Istanbul.',
           'Set on 21,000 m² of land, the project brings together 18 residential blocks arranged around landscaped courtyards, with a children’s playground, a sports court and a walking track at the heart of daily life.',
           'Homes range from 2+1 apartments of about 100–109 m² to 3+1 residences of 134–167 m² and generous 4+1 homes of 194–197 m² gross. Many include a dressing room, a laundry room and wide balconies.',
           'Residents will share a complete set of community services, including separate swimming pools for men and women, a fitness centre, indoor parking, 24/7 security with camera surveillance and a backup generator.',
-          'Flexible instalment plans are available, and the project is eligible for Türkiye’s citizenship-by-investment programme, subject to the programme’s conditions. Delivery is planned for the end of 2028.',
+          'Flexible instalment plans are available, and the project is eligible for Türkiye’s [citizenship-by-investment programme](/citizenship), subject to the programme’s conditions. Delivery is planned for the end of 2028.',
           'Lotus Yaşam joins Lotus Koru in HADARA Real Estate’s Beylikdüzü portfolio, continuing the company’s work with Lotus, one of the group’s success partners.',
         ],
         image: image('lotus-yasam-courtyard'),
@@ -472,11 +472,11 @@ export const news: Article[] = [
         description:
           'تقدّم حضارة العقارية مشروع لوتس ياشام من تطوير لوتس يابي بروجي في بيليكدوزو بإسطنبول، مجتمع سكني على أرض مساحتها 21,000 م² والتسليم مخطط له نهاية 2028.',
         body: [
-          'تقدّم حضارة العقارية، إحدى شركات مجموعة باي حضارة، مشروع لوتس ياشام (Lotus\u00a0Yaşam)، المجتمع السكني الجديد من تطوير شركة لوتس يابي بروجي في بيليكدوزو، على الجانب الغربي المتنامي من إسطنبول.',
+          'تقدّم حضارة العقارية، إحدى شركات مجموعة باي حضارة، مشروع لوتس ياشام (Lotus\u00a0Yaşam)، المجتمع السكني الجديد من تطوير شركة لوتس يابي بروجي في [بيليكدوزو](/blog/beylikduzu-district-guide)، على الجانب الغربي المتنامي من إسطنبول.',
           'يمتد المشروع على أرض مساحتها 21,000 م²، ويضم 18 بلوكاً سكنياً تتوزع حول ساحات خضراء منسّقة، يتوسطها ملعب للأطفال وملعب رياضي ومسار للمشي.',
           'تتنوع الوحدات بين شقق 2+1 بمساحة إجمالية تتراوح بين 100 و109 م² تقريباً، وشقق 3+1 بين 134 و167 م²، وشقق 4+1 رحبة بين 194 و197 م²، وكثير منها مزوّد بغرفة ملابس وغرفة غسيل وشرفات واسعة.',
           'ويتشارك السكان منظومة متكاملة من الخدمات، تشمل مسابح منفصلة للرجال والنساء، وصالة رياضية، ومرآباً مغلقاً، وحراسة على مدار الساعة مع كاميرات مراقبة، ومولداً احتياطياً.',
-          'يتوفر المشروع بخطط تقسيط مرنة، وهو مؤهل لبرنامج الجنسية التركية عبر الاستثمار العقاري وفق شروط البرنامج، والتسليم مخطط له في نهاية عام 2028.',
+          'يتوفر المشروع بخطط تقسيط مرنة، وهو مؤهل ل[برنامج الجنسية التركية عبر الاستثمار العقاري](/citizenship) وفق شروط البرنامج، والتسليم مخطط له في نهاية عام 2028.',
           'وبهذا ينضم لوتس ياشام إلى لوتس كورو ضمن مشاريع حضارة العقارية في بيليكدوزو، استمراراً لعمل الشركة مع لوتس، أحد شركاء النجاح في المجموعة.',
         ],
         image: image('lotus-yasam-courtyard'),
@@ -507,11 +507,11 @@ export const news: Article[] = [
         description:
           'HADARA Real Estate, Lotus Yapı Proje’nin Beylikdüzü’nde 21.000 m² arsa üzerinde yükselen konut projesi Lotus Yaşam’ı sunuyor. Teslim 2028 sonunda planlanıyor.',
         body: [
-          'BYHADARA Group şirketlerinden HADARA Real Estate, Lotus Yapı Proje’nin İstanbul’un gelişen batı yakasında, Beylikdüzü’nde hayata geçirdiği yeni konut projesi Lotus Yaşam’ı sunuyor.',
+          'BYHADARA Group şirketlerinden HADARA Real Estate, Lotus Yapı Proje’nin İstanbul’un gelişen batı yakasında, [Beylikdüzü](/blog/beylikduzu-district-guide)’nde hayata geçirdiği yeni konut projesi Lotus Yaşam’ı sunuyor.',
           '21.000 m² arsa üzerinde yer alan proje, peyzajlı avlular çevresinde konumlanan 18 konut bloğundan oluşuyor; çocuk oyun alanı, spor sahası ve yürüyüş parkuru günlük yaşamın merkezinde yer alıyor.',
           'Daireler, yaklaşık 100–109 m² brüt 2+1’lerden 134–167 m² brüt 3+1’lere ve 194–197 m² brüt geniş 4+1’lere uzanıyor. Dairelerin birçoğunda giyinme odası, çamaşır odası ve geniş balkonlar bulunuyor.',
           'Sakinler; kadınlar ve erkekler için ayrı yüzme havuzları, fitness merkezi, kapalı otopark, kamera sistemiyle desteklenen 7/24 güvenlik ve yedek jeneratör gibi kapsamlı ortak hizmetlerden yararlanacak.',
-          'Esnek taksit seçenekleri sunulan proje, program koşullarına bağlı olarak yatırım yoluyla Türk vatandaşlığı programına uygundur. Teslimin 2028 sonunda yapılması planlanıyor.',
+          'Esnek taksit seçenekleri sunulan proje, program koşullarına bağlı olarak [yatırım yoluyla Türk vatandaşlığı programına](/citizenship) uygundur. Teslimin 2028 sonunda yapılması planlanıyor.',
           'Lotus Yaşam, grubun başarı ortaklarından Lotus ile sürdürülen çalışmaların devamı olarak Lotus Koru ile birlikte HADARA Real Estate’in Beylikdüzü portföyünde yer alıyor.',
         ],
         image: image('lotus-yasam-courtyard'),
@@ -555,7 +555,7 @@ export const news: Article[] = [
         description:
           'Diamond Marin in Beylikdüzü: 58 3+1 homes of 117 to 143 m² in two low-rise blocks by Yıltaş and Lotus Yapı, five minutes from West Istanbul Marina. Delivery 2027.',
         body: [
-          'HADARA Real Estate, a BYHADARA Group company, presents Diamond Marin, a boutique residential project in Beylikdüzü that brings the rhythm of the city together with the calm of the sea.',
+          'HADARA Real Estate, a BYHADARA Group company, presents [Diamond Marin](/projects/diamond-marin), a boutique residential project in [Beylikdüzü](/blog/beylikduzu-district-guide) that brings the rhythm of the city together with the calm of the sea.',
           'Designed exclusively for 58 families in two low-rise blocks, the project is developed in partnership by Yıltaş, active in construction for more than 40 years, and Lotus Yapı, the developer behind the Lotus projects.',
           'Every residence is a spacious 3+1 apartment of 117.60 to 143.08 m² gross, with private garden terraces on the ground floor. Homes come with a smart home system, built-in kitchen appliances, air conditioning, a combi boiler, and heat and sound insulation.',
           'Within a private, secure site, residents will enjoy an outdoor swimming pool, a fitness centre, landscaped gardens, an indoor car park and 24/7 private security.',
@@ -592,7 +592,7 @@ export const news: Article[] = [
         description:
           'تقدّم حضارة العقارية مشروع دايموند مارين في بيليكدوزو: 58 شقة 3+1 في مبنيين منخفضَي الارتفاع بشراكة يلتاش ولوتس يابي، على بُعد 5 دقائق من مارينا غرب إسطنبول.',
         body: [
-          'تقدّم حضارة العقارية، إحدى شركات مجموعة باي حضارة، مشروع دايموند مارين (Diamond\u00a0Marin)، مشروعاً سكنياً بوتيكياً في بيليكدوزو يجمع بين إيقاع المدينة وهدوء البحر.',
+          'تقدّم حضارة العقارية، إحدى شركات مجموعة باي حضارة، مشروع [دايموند مارين](/projects/diamond-marin) (Diamond\u00a0Marin)، مشروعاً سكنياً بوتيكياً في [بيليكدوزو](/blog/beylikduzu-district-guide) يجمع بين إيقاع المدينة وهدوء البحر.',
           'صُمّم المشروع حصرياً لـ 58 عائلة ضمن مبنيين منخفضَي الارتفاع، ويُطوَّر بشراكة بين شركة يلتاش، العاملة في قطاع البناء منذ أكثر من 40 عاماً، وشركة لوتس يابي، المطوّر لمشاريع لوتس.',
           'جميع الوحدات شقق 3+1 رحبة بمساحات إجمالية بين 117.60 و143.08 م²، مع تراسات حديقة خاصة في الطابق الأرضي، ومزوّدة بنظام منزل ذكي وأجهزة مطبخ مدمجة وتكييف وغلاية كومبي وعزل حراري وصوتي.',
           'وضمن مجمّع خاص وآمن، يتمتع السكان بمسبح خارجي وصالة رياضية وحدائق منسّقة ومرآب مغلق للسيارات وحراسة خاصة على مدار الساعة.',
@@ -627,7 +627,7 @@ export const news: Article[] = [
         description:
           'Diamond Marin, Beylikdüzü: Yıltaş ve Lotus Yapı ortaklığıyla iki az katlı blokta 117–143 m² 58 adet 3+1 daire, Batı İstanbul Marina’ya beş dakika. Teslim 2027.',
         body: [
-          'BYHADARA Group şirketlerinden HADARA Real Estate, şehrin ritmini denizin huzuruyla buluşturan Beylikdüzü’ndeki butik konut projesi Diamond Marin’i sunuyor.',
+          'BYHADARA Group şirketlerinden HADARA Real Estate, şehrin ritmini denizin huzuruyla buluşturan [Beylikdüzü](/blog/beylikduzu-district-guide)’ndeki butik konut projesi [Diamond Marin](/projects/diamond-marin)’i sunuyor.',
           'Yalnızca 58 aile için iki az katlı blokta tasarlanan proje, 40 yılı aşkın süredir inşaat sektöründe faaliyet gösteren Yıltaş ile Lotus projelerinin geliştiricisi Lotus Yapı ortaklığıyla hayata geçiriliyor.',
           'Tüm daireler 117,60–143,08 m² brüt alana sahip ferah 3+1’lerden oluşuyor ve zemin kat daireleri özel bahçe teraslarına sahip. Daireler akıllı ev sistemi, ankastre mutfak cihazları, klima, kombi ile ısı ve ses yalıtımıyla donatılıyor.',
           'Özel ve güvenli site konseptinde sakinleri açık yüzme havuzu, fitness merkezi, peyzajlı bahçeler, kapalı otopark ve 7/24 özel güvenlik bekliyor.',

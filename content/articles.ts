@@ -42,6 +42,15 @@ export type Article = {
  * (see docs/ASSETS.md for the visuals). Articles with the same date keep this order.
  */
 export const articles: Article[] = [...news, ...realEstate, ...hospitality];
+/**
+ * A link inside article text: `[words](/path)`, where the path is a page of the article's company
+ * website (`/citizenship`, `/projects/buyukyali`…), given without a language prefix.
+ */
+export const articleLink = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+/** The pages an article's text links to, in order. */
+export function articleLinks(text: string) {
+  return [...text.matchAll(articleLink)].map((m) => m[2]);
+}
 export function publishedArticles() {
   return articles
     .filter(

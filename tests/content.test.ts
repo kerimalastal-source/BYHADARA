@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { allLocales, locales, dictionary, paths } from '../content/site';
-import { articles, publishedArticles } from '../content/articles';
+import { articleLinks, articles, publishedArticles } from '../content/articles';
 import { existsSync, readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { relatedItems, relatedUrl } from '../content/related';
@@ -132,6 +132,29 @@ test('article subheadings never open an article and are never empty', () => {
         `${locale}/${a.slug} subheadings`,
       );
     }
+});
+test('links inside article text match in every language and point to the company site', () => {
+  for (const a of publishedArticles()) {
+    // Word order differs between languages, so each paragraph's links are compared as a set.
+    const links = (p: string) => articleLinks(p).sort();
+    const en = a.translations.en.body.map(links);
+    for (const locale of allLocales) {
+      const body = a.translations[locale].body;
+      // The same pages in the same paragraphs, so every edition links alike.
+      assert.deepEqual(body.map(links), en, `${locale}/${a.slug} links`);
+      for (const p of body) {
+        if (p.startsWith('## '))
+          assert.equal(articleLinks(p).length, 0, `${a.slug} link in heading`);
+        // No unconverted or broken markup left in the text.
+        assert.ok(
+          !/\]\(|\[[^\]]*$/.test(p.replace(/\[[^\]]+\]\(\/[^)\s]*\)/g, '')),
+          `${a.slug}: ${p}`,
+        );
+      }
+    }
+    if (en.flat().length) assert.ok(a.company, `${a.slug} links without a company`);
+    assert.ok(en.flat().length <= 3, `${a.slug} has more than three text links`);
+  }
 });
 test('every article links to two or three of its company projects or products', () => {
   for (const a of publishedArticles()) {

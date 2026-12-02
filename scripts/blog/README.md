@@ -46,8 +46,18 @@ serious buyer or hotel decision-maker wants to know.
      group's names «مجموعة باي حضارة», «حضارة العقارية», «حضارة للضيافة»; Turkish: formal).
    - The title starts with what people type into Google: the project's name for a project
      profile, the product or question for a hospitality guide.
-   - End with one short paragraph that points to the company website. No links, HTML or emoji
-     inside the text.
+   - End with one short paragraph that points to the company website. No HTML or emoji inside
+     the text.
+   - **Links inside the text** (the real estate site's request, 2026-12-02: links from the group
+     site help Google trust its pages): real estate articles carry one or two, at most three,
+     written as `[natural words](/path)` around words already in the sentence, never in a
+     subheading, with the same pages in the same paragraphs in every language. The path is the
+     company site's page without a language prefix; the site adds `/ar` and the UTM tags. Pick
+     the closest pages: Turkish citizenship `/citizenship`; laws, fees, valuation `/property-laws`;
+     the buying process `/buyers-guide`; Emlak Konut, TOKİ or state projects
+     `/blog/emlak-konut-vs-toki`; Beylikdüzü `/blog/beylikduzu-district-guide`; a project named in
+     the text `/projects/<slug>`. Check that the page exists in that site's `src/seo/routes.ts` /
+     `src/data/blog.ts`. Never add `nofollow`.
    - **`related`: always three slugs** (owner's rule, 2026-11-22: readers must be able to click
      through to the project or product page). Real estate: the profiled project first, then two
      available projects that fit (same district or same kind of home; never `soldOut`).
