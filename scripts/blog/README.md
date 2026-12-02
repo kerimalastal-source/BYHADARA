@@ -48,16 +48,40 @@ serious buyer or hotel decision-maker wants to know.
      profile, the product or question for a hospitality guide.
    - End with one short paragraph that points to the company website. No HTML or emoji inside
      the text.
-   - **Links inside the text** (the real estate site's request, 2026-12-02: links from the group
-     site help Google trust its pages): real estate articles carry one or two, at most three,
-     written as `[natural words](/path)` around words already in the sentence, never in a
-     subheading, with the same pages in the same paragraphs in every language. The path is the
-     company site's page without a language prefix; the site adds `/ar` and the UTM tags. Pick
-     the closest pages: Turkish citizenship `/citizenship`; laws, fees, valuation `/property-laws`;
-     the buying process `/buyers-guide`; Emlak Konut, TOKİ or state projects
-     `/blog/emlak-konut-vs-toki`; Beylikdüzü `/blog/beylikduzu-district-guide`; a project named in
-     the text `/projects/<slug>`. Check that the page exists in that site's `src/seo/routes.ts` /
-     `src/data/blog.ts`. Never add `nofollow`.
+   - **Links inside the text** (the real estate site's requests of 2026-12-02: links from the
+     group site help Google trust its pages): real estate articles carry one or two, written as
+     `[natural words](/path)` around words already in the sentence, only where the article
+     really talks about that subject; never in a subheading, at most three, and the same pages in
+     the same paragraphs in every language. The path is the company site's page without a
+     language prefix; this site adds `/ar` and the UTM tags. Pages (all with stable addresses):
+     - Districts: Beylikdüzü `/blog/beylikduzu-district-guide`, Büyükçekmece
+       `/blog/buyukcekmece-district-guide`, Ispartakule and Avcılar
+       `/blog/ispartakule-avcilar-district-guide`, Maltepe `/blog/maltepe-district-guide`,
+       Pendik `/blog/pendik-district-guide`, Başakşehir `/blog/basaksehir-district-guide`,
+       Beşiktaş `/blog/besiktas-district-guide`, Şişli `/blog/sisli-district-guide`,
+       Zeytinburnu `/blog/zeytinburnu-district-guide`, Halkalı (Küçükçekmece)
+       `/blog/halkali-district-guide`, Göktürk (Eyüpsultan) `/blog/gokturk-district-guide`,
+       Ataköy and Bakırköy `/blog/bakirkoy-atakoy-district-guide`.
+     - Law news, one page per decision with its official source (prefer these to the general
+       page): secure payment system `/property-laws/secure-payment-system`, investor residence
+       of 3 or 5 years `/property-laws/investor-residence-3-5-years`, under-declared title deed
+       price `/property-laws/title-deed-declared-price`, 2026 revaluation rate and property tax
+       `/property-laws/revaluation-rate-2026-property-tax`, citizenship amount certificate
+       `/property-laws/citizenship-amount-certificate`, site fees cap (law 7579)
+       `/property-laws/law-7579-site-fees`; new decisions keep appearing: read the `id`s in that
+       site's `src/data/laws.ts`. General: `/property-laws`.
+     - Procedures: tax number `/blog/tax-number-foreigners-turkey`, title deed check
+       `/blog/title-deed-check-before-buying`, residence by property
+       `/blog/residence-permit-by-property`, investor residence (decision 11994)
+       `/blog/investor-residence-permit-turkey`, secure payment explained
+       `/blog/secure-payment-system-turkey`, monthly fees (aidat) `/blog/monthly-fees-aidat`,
+       payment plans `/blog/payment-plans-explained`, Emlak Konut or TOKİ
+       `/blog/emlak-konut-vs-toki`, Turkish citizenship `/citizenship`, the buying process
+       `/buyers-guide`.
+     - Service: the private video tour `/video-tour`, when the article talks about buying from
+       abroad. A project named in the text: `/projects/<slug>`.
+       Check a new page in that site's `src/seo/routes.ts`, `src/data/blog.ts` or
+       `src/data/laws.ts` before linking it. Never add `nofollow`.
    - **`related`: always three slugs** (owner's rule, 2026-11-22: readers must be able to click
      through to the project or product page). Real estate: the profiled project first, then two
      available projects that fit (same district or same kind of home; never `soldOut`).

@@ -436,6 +436,10 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
   `/citizenship`, `/property-laws`, `/buyers-guide`, `/blog/emlak-konut-vs-toki`,
   `/blog/beylikduzu-district-guide` and the Marmara Haven, Diamond Marin and Büyükyalı project
   pages, in ten real estate articles; the writer adds them to new ones (`scripts/blog/README.md`).
+  Second list from that team the same day (all addresses stable): eleven more district guides,
+  six law-news pages (`/property-laws/<id>`, preferred for a law), seven procedure articles and
+  `/video-tour`; the full list lives in `scripts/blog/README.md`. Lotus Şişli, Sea Pearl
+  Ataköy, the off-plan guide and the video tour and Cityscape news now use some of them.
   The businesses page also lists "Projects" and "Buyer's guide" under HADARA Real Estate's card
   (`Companies` with `links`, campaign `businesses`); the home page stays without direct links.
 - In Arabic text, number ranges render reversed ("100–109" shows as "109–100"): write them in
@@ -721,3 +725,4 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
   curtains, Sea Pearl Ataköy, Büyükyalı, Gulf procurement, Referans Beşiktaş).
 - PR #74: search titles from the fourth Search Console export. PR #75: last Wix 404 redirected.
 - PR #76: links inside real estate articles and under HADARA Real Estate's card.
+- PR #77: the real estate site's second list of pages to link, in five more articles.
