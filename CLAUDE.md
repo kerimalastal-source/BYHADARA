@@ -531,7 +531,11 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
   description lead with Lotus Koru 2 (units available), Diamond Marin's say what it is (58 3+1
   homes, 2027) instead of "launches", and the bed-linen guide's search title asks the searched
   question. Coverage summary: redirects 78, crawled-not-indexed 39, 404 8, discovered 8,
-  duplicates 5 (drilldowns not sent). All 18 old Wix addresses in the export redirect correctly.
+  duplicates 5. All 18 old Wix addresses in the export redirect correctly. Drilldowns (same day):
+  crawled-not-indexed (39) is all old Wix addresses last crawled in January–September plus
+  `/sitemap.xml`; only `/propertyresidencepermitinturkey` was still a 404 and now redirects to
+  the citizenship guide (also its `/tr` and `/ar-sa` copies). The redirect list (78) is apex and
+  `http` variants, Wix addresses and Turkish pages crawled while Turkish was off (200 again).
   The Google Business Profile Wix link drew 97 impressions and 3 clicks (asked again to change
   it). Links report: Yandex Maps listings of "HADARA Real Estate" (org 77582296707) link to
   byhadara.com; the owner was advised to point them to hadararealestate.com.
