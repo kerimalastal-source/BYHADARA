@@ -129,6 +129,10 @@ export const relatedItems: Record<CompanyId, Record<string, RelatedItem>> = {
       },
       image: 'related/hotel-upholstery-fabric.jpg',
     },
+    'pique-hotel-bathrobe': {
+      name: { en: 'Piqué Hotel Bathrobe', ar: 'روب حمام فندقي بيكيه', tr: 'Otel Pike Bornozu' },
+      image: 'related/pique-hotel-bathrobe.jpg',
+    },
     'luxury-hotel-slippers': {
       name: { en: 'Hotel Slippers', ar: 'شباشب فندقية', tr: 'Otel Terliği' },
       image: 'related/luxury-hotel-slippers.jpg',
