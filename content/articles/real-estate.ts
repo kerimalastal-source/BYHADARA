@@ -23,6 +23,7 @@ const lotusSisliPage = (arabic: boolean) => projectPage('lotus-sisli', arabic);
 const seaPearlPage = (arabic: boolean) => projectPage('sea-pearl-atakoy', arabic);
 const buyukyaliPage = (arabic: boolean) => projectPage('buyukyali', arabic);
 const referansBesiktasPage = (arabic: boolean) => projectPage('referans-besiktas', arabic);
+const vadiPanoramaPage = (arabic: boolean) => projectPage('vadi-panorama', arabic);
 const credit = {
   hadara: {
     en: 'Photograph: HADARA Real Estate.',
@@ -48,6 +49,11 @@ const credit = {
     en: 'Architectural visualisation: Kiler GYO.',
     ar: 'تصميم معماري: Kiler GYO.',
     tr: 'Mimari görselleştirme: Kiler GYO.',
+  },
+  vadi: {
+    en: 'Architectural visualisation: Emlak Konut, Binbay and Enam.',
+    ar: 'تصميم معماري: إملاك كونوت وبينباي وإنام.',
+    tr: 'Mimari görselleştirme: Emlak Konut, Binbay ve Enam.',
   },
   mh: {
     en: 'Architectural visualisation: MH Grup İnşaat.',
@@ -1258,6 +1264,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: referansBesiktasPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'vadi-panorama-basaksehir',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-04',
+    company: 'real-estate',
+    related: ['vadi-panorama', 'mesa-yenikent', 'gokturk-kemer-evleri'],
+    translations: {
+      en: {
+        title: 'Vadi Panorama: homes and villas in a green valley of Başakşehir',
+        seoTitle: 'Vadi Panorama, Başakşehir: homes and villas',
+        description:
+          'Vadi Panorama in Başakşehir, with the Emlak Konut guarantee: 268 homes from 2+1 to 5+1, including 12 detached villas with gardens, and delivery in December 2028.',
+        body: [
+          'Vadi Panorama is being built in a green valley of [Başakşehir](/blog/basaksehir-district-guide), between Kayaşehir Nation’s Garden and Şamlar Nature Park, with the northern forests of Istanbul on one side and the city on the other. It is delivered with the guarantee of Emlak Konut and built in partnership with Binbay and Enam. HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          '[Emlak Konut](/blog/emlak-konut-vs-toki) is the listed real estate investment company whose main shareholder is TOKİ, Türkiye’s public housing administration. The developer sums up the project in one line: a green valley in Başakşehir, with the Emlak Konut guarantee.',
+          '## Apartments, garden homes and villas',
+          'The project brings together 268 homes and 26 shops. Apartments range from 2+1 to 5+1, many with private garden use or wide terraces, and 12 detached villas of 5+1 rise over three floors, each with its own garden. Towers, terraced low-rise blocks and the villa lane are set around a central garden, and the garden-floor homes open onto private lawns. The address is Kayabaşı, in Başakşehir.',
+          'By the developer’s plans, a 2+1 measures about 126 to 129 m² gross and 79 to 80 m² net; a 3+1, in four plan types, 158 to 194 m² gross and 100 to 124 m² net; a 4+1, around 201 to 205 m² gross and 130 to 134 m² net; and a 5+1 apartment, 251.41 m² gross and 180.82 m² net. Each 5+1 villa, planned over a basement, a ground floor and a first floor, offers 268.49 m² gross and 210.05 m² net, with a garden of about 175 to 249 m².',
+          '## Finishes inside every home',
+          'Every home comes with a smart home system in all rooms, electric shutters, wind-resistant window frames, A+ built-in kitchen appliances and underfloor heating. Floors are in high-quality ceramic, bathrooms are fully tiled, kitchen worktops are ceramic, and doors and furniture have a silk-matt lacquer. Ceilings rise to 2.90 metres, and each bathroom includes a private Turkish bath, a hamam basin within the home. Around the homes, swimming pools, sports areas, children’s play areas and wide landscaped gardens are designed for every age, and a walking track loops through the central garden.',
+          '## Location and buying',
+          'Kayaşehir Merkez metro station on the M3 line, Başakşehir City Square and Başakşehir Çam and Sakura City Hospital are nearby, as are the Atatürk Olympic Stadium and Mall of Istanbul, with direct links to the TEM motorway, the North Marmara Motorway and the road to Istanbul Airport. The setting brings together what buyers often weigh against each other: green space around the home and fast links to the rest of the city.',
+          'The project is under construction, with delivery scheduled for December 2028 and a payment plan of 40% down and the balance over 48 months. Buyers abroad can begin with a private video tour with HADARA Real Estate to compare apartments, garden homes and villas, then visit Istanbul to see the site.',
+          'Floor plans, availability and viewing requests for Vadi Panorama are on the HADARA Real Estate website.',
+        ],
+        image: image('vadi-panorama-valley'),
+        imageAlt: 'Vadi Panorama towers and terraced blocks above the valley at dusk',
+        imageCredit: credit.vadi.en,
+        facts: [
+          ['268', 'Homes from 2+1 to 5+1, plus 26 shops'],
+          ['12 villas', '5+1 over three floors, each with a garden'],
+          ['Dec 2028', 'Scheduled delivery'],
+        ],
+        gallery: [
+          {
+            src: image('vadi-panorama-garden-terrace'),
+            alt: 'Garden-floor homes at Vadi Panorama with private lawns',
+          },
+          {
+            src: image('vadi-panorama-hamam'),
+            alt: 'Private hamam basin inside a Vadi Panorama bathroom',
+          },
+        ],
+        cta: {
+          title: 'Discover Vadi Panorama',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: vadiPanoramaPage(false),
+        },
+      },
+      ar: {
+        title: 'وادي بانوراما: شقق وفلل في وادٍ أخضر بباشاك شهير',
+        seoTitle: 'وادي بانوراما في باشاك شهير بإسطنبول',
+        description:
+          'وادي بانوراما في باشاك شهير بضمانة إملاك كونوت: 268 مسكناً من 2+1 إلى 5+1، منها 12 فيلا مستقلة بحدائق خاصة، والتسليم مقرّر في ديسمبر 2028.',
+        body: [
+          'يُشيَّد مشروع وادي بانوراما (Vadi Panorama) في وادٍ أخضر بمنطقة [باشاك شهير](/blog/basaksehir-district-guide)، بين حديقة الأمة في كايا شهير ومنتزه شاملار الطبيعي، حيث غابات إسطنبول الشمالية من جهة والمدينة من الجهة الأخرى. ويُنفَّذ بضمانة إملاك كونوت وبالشراكة مع شركتَي بينباي وإنام. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'و[إملاك كونوت](/blog/emlak-konut-vs-toki) شركة استثمار عقاري مدرجة في البورصة، مساهمها الرئيسي إدارة الإسكان الجماعي الحكومية توكي (TOKİ). ويلخّص المطوّر المشروع في سطر واحد: وادٍ أخضر في باشاك شهير، بضمانة إملاك كونوت.',
+          '## شقق ومساكن بحدائق وفلل',
+          'يضم المشروع 268 مسكناً و26 محلاً تجارياً. وتتراوح الشقق بين 2+1 و5+1، وكثير منها بحديقة خاصة أو بتراسات واسعة، إلى جانب 12 فيلا مستقلة بنظام 5+1 على ثلاثة طوابق، لكل منها حديقتها الخاصة. وتلتف الأبراج والمباني المنخفضة المتدرّجة وممر الفلل حول حديقة مركزية، فيما تنفتح مساكن الطابق الأرضي على حدائق خاصة. ويقع المشروع في حي كاياباشي بباشاك شهير.',
+          'وبحسب مخططات المطوّر، تبلغ المساحة الإجمالية لشقة 2+1 نحو 126 إلى 129 م² والصافية بين 79 و80 م²، ولشقة 3+1، المتاحة بأربعة مخططات، بين 158 و194 م² إجمالية وبين 100 و124 م² صافية، ولشقة 4+1 نحو 201 إلى 205 م² إجمالية وبين 130 و134 م² صافية، ولشقة 5+1 نحو 251.41 م² إجمالية و180.82 م² صافية. أما كل فيلا 5+1، الموزّعة على طابق سفلي وطابق أرضي وطابق أول، فمساحتها الإجمالية 268.49 م² والصافية 210.05 م²، مع حديقة تتراوح بين 175 و249 م² تقريباً.',
+          '## تشطيبات في كل مسكن',
+          'يأتي كل مسكن بنظام منزل ذكي في جميع الغرف، وستائر كهربائية، ونوافذ عازلة للرياح، وأجهزة مطبخ مدمجة بتصنيف A+، وتدفئة أرضية. والأرضيات من السيراميك عالي الجودة، والحمّامات مكسوّة بالكامل، وأسطح المطبخ من السيراميك، والأبواب والأثاث بطلاء حريري مطفأ. ويبلغ ارتفاع الأسقف 2.90 متر، ويضم كل حمّام حمّاماً تركياً خاصاً بحوضه داخل المسكن. وحول المساكن مسابح وملاعب رياضية ومناطق لعب للأطفال وحدائق منسّقة واسعة صُمّمت لجميع الأعمار، ويلتف مسار للمشي داخل الحديقة المركزية.',
+          '## الموقع والشراء',
+          'تقع بالقرب من المشروع محطة مترو كايا شهير المركزية على خط M3، وساحة باشاك شهير، ومستشفى باشاك شهير تشام وساكورا الجامعي، وكذلك ملعب أتاتورك الأولمبي ومول أوف إسطنبول، مع وصول مباشر إلى طريق TEM السريع وطريق شمال مرمرة السريع والطريق إلى مطار إسطنبول. ويجمع هذا الموقع بين أمرين كثيراً ما يوازن المشتري بينهما: المساحات الخضراء حول المنزل وسهولة الوصول إلى بقية المدينة.',
+          'والمشروع قيد الإنشاء، والتسليم مقرَّر في ديسمبر 2028، مع خطة دفع بدفعة أولى نسبتها ⁦40%⁩ والباقي على 48 شهراً. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية للمقارنة بين الشقق والمساكن ذات الحدائق والفلل، ثم زيارة إسطنبول لمعاينة الموقع.',
+          'المخططات والوحدات المتاحة وطلبات المعاينة الخاصة بوادي بانوراما على موقع حضارة العقارية.',
+        ],
+        image: image('vadi-panorama-valley'),
+        imageAlt: 'أبراج وادي بانوراما ومبانيها المتدرّجة فوق الوادي عند الغروب',
+        imageCredit: credit.vadi.ar,
+        facts: [
+          ['268', 'مسكناً من 2+1 إلى 5+1، و26 محلاً تجارياً'],
+          ['12 فيلا', 'بنظام 5+1 على ثلاثة طوابق، لكل منها حديقة'],
+          ['ديسمبر 2028', 'موعد التسليم المقرّر'],
+        ],
+        gallery: [
+          {
+            src: image('vadi-panorama-garden-terrace'),
+            alt: 'مساكن الطابق الأرضي في وادي بانوراما بحدائق خاصة',
+          },
+          {
+            src: image('vadi-panorama-hamam'),
+            alt: 'حوض الحمّام التركي الخاص داخل أحد حمّامات وادي بانوراما',
+          },
+        ],
+        cta: {
+          title: 'اكتشف وادي بانوراما',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: vadiPanoramaPage(true),
+        },
+      },
+      tr: {
+        title: 'Vadi Panorama: Başakşehir’de yeşil bir vadide daire ve villalar',
+        seoTitle: 'Vadi Panorama Başakşehir konutları',
+        description:
+          'Emlak Konut güvencesiyle Başakşehir’de Vadi Panorama: bahçeli 12 müstakil villa dahil 2+1’den 5+1’e 268 konut; teslim Aralık 2028’de planlanıyor.',
+        body: [
+          'Vadi Panorama, [Başakşehir’de](/blog/basaksehir-district-guide) yeşil bir vadide, Kayaşehir Millet Bahçesi ile Şamlar Tabiat Parkı arasında, bir yanda İstanbul’un kuzey ormanları, diğer yanda şehir olacak şekilde yükseliyor. Proje Emlak Konut güvencesiyle, Binbay ve Enam iş birliğiyle inşa ediliyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
+          '[Emlak Konut](/blog/emlak-konut-vs-toki), ana hissedarı Türkiye’nin kamu konut idaresi TOKİ olan, borsada işlem gören bir gayrimenkul yatırım şirketidir. Geliştirici projeyi tek cümleyle özetliyor: Başakşehir’de, Emlak Konut güvencesiyle yeşil bir vadi.',
+          '## Daireler, bahçeli konutlar ve villalar',
+          'Proje 268 konut ve 26 dükkânı bir araya getiriyor. Daireler 2+1’den 5+1’e uzanıyor; birçoğu özel bahçe kullanımlı ya da geniş teraslı. Bunlara her biri kendi bahçesine sahip, üç katlı 12 adet 5+1 müstakil villa ekleniyor. Kuleler, kademeli az katlı bloklar ve villa sokağı merkezi bir bahçenin çevresinde konumlanıyor; bahçe katı konutları özel çimenlere açılıyor. Adres Başakşehir, Kayabaşı.',
+          'Geliştiricinin planlarına göre 2+1 daireler yaklaşık 126–129 m² brüt ve 79–80 m² net; dört farklı planı olan 3+1 daireler 158–194 m² brüt ve 100–124 m² net; 4+1 daireler yaklaşık 201–205 m² brüt ve 130–134 m² net; 5+1 daire ise 251,41 m² brüt ve 180,82 m² net. Bodrum, zemin ve birinci kattan oluşan her 5+1 villa 268,49 m² brüt ve 210,05 m² net alan sunuyor; bahçesi yaklaşık 175–249 m².',
+          '## Her konutta aynı donanım',
+          'Her konut; tüm odalarda akıllı ev sistemi, elektrikli panjur, rüzgâra dayanıklı pencere doğramaları, A+ ankastre mutfak cihazları ve yerden ısıtmayla geliyor. Zeminler birinci kalite seramik, banyolar tamamen fayanslı, mutfak tezgâhları seramik; kapı ve mobilyalar ipek mat lake. Tavan yüksekliği 2,90 metre ve her banyoda konutun içinde kurnalı özel bir Türk hamamı bulunuyor. Konutların çevresinde her yaşa göre tasarlanmış yüzme havuzları, spor alanları, çocuk oyun alanları ve geniş peyzajlı bahçeler yer alıyor; merkezi bahçede bir yürüyüş parkuru dolaşıyor.',
+          '## Konum ve satın alma',
+          'M3 hattındaki Kayaşehir Merkez metro istasyonu, Başakşehir Kent Meydanı ve Başakşehir Çam ve Sakura Şehir Hastanesi yakında; Atatürk Olimpiyat Stadı ve Mall of Istanbul da yakın mesafede. TEM otoyolu, Kuzey Marmara Otoyolu ve İstanbul Havalimanı yoluna doğrudan bağlantı var. Bu konum, alıcıların çoğu zaman birbirine karşı tarttığı iki şeyi bir araya getiriyor: evin çevresinde yeşil alan ve şehrin geri kalanına hızlı ulaşım.',
+          'Proje inşaat aşamasında; teslim Aralık 2028’de planlanıyor, ödeme planı %40 peşinat ve kalanı 48 ay. Yurt dışındaki alıcılar daire, bahçeli konut ve villaları karşılaştırmak için HADARA Real Estate ile özel bir video turla başlayabilir, ardından alanı görmek için İstanbul’a gelebilir.',
+          'Vadi Panorama’nın kat planları, satılık birimleri ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('vadi-panorama-valley'),
+        imageAlt: 'Alacakaranlıkta vadinin üzerinde Vadi Panorama kuleleri ve kademeli blokları',
+        imageCredit: credit.vadi.tr,
+        facts: [
+          ['268', '2+1’den 5+1’e konut ve 26 dükkân'],
+          ['12 villa', 'Üç katlı 5+1, her biri bahçeli'],
+          ['Aralık 2028', 'Planlanan teslim'],
+        ],
+        gallery: [
+          {
+            src: image('vadi-panorama-garden-terrace'),
+            alt: 'Vadi Panorama’da özel çimenli bahçe katı konutları',
+          },
+          {
+            src: image('vadi-panorama-hamam'),
+            alt: 'Vadi Panorama banyosunda konuta özel hamam kurnası',
+          },
+        ],
+        cta: {
+          title: 'Vadi Panorama’yı keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: vadiPanoramaPage(false),
         },
       },
     },
