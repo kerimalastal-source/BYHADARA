@@ -24,6 +24,7 @@ const seaPearlPage = (arabic: boolean) => projectPage('sea-pearl-atakoy', arabic
 const buyukyaliPage = (arabic: boolean) => projectPage('buyukyali', arabic);
 const referansBesiktasPage = (arabic: boolean) => projectPage('referans-besiktas', arabic);
 const vadiPanoramaPage = (arabic: boolean) => projectPage('vadi-panorama', arabic);
+const casabluVadiPage = (arabic: boolean) => projectPage('casablu-vadi', arabic);
 const credit = {
   hadara: {
     en: 'Photograph: HADARA Real Estate.',
@@ -49,6 +50,11 @@ const credit = {
     en: 'Architectural visualisation: Kiler GYO.',
     ar: 'تصميم معماري: Kiler GYO.',
     tr: 'Mimari görselleştirme: Kiler GYO.',
+  },
+  mutlu: {
+    en: 'Architectural visualisation: Mutlu İnşaat.',
+    ar: 'تصميم معماري: موتلو إنشاءات.',
+    tr: 'Mimari görselleştirme: Mutlu İnşaat.',
   },
   vadi: {
     en: 'Architectural visualisation: Emlak Konut, Binbay and Enam.',
@@ -1404,6 +1410,147 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: vadiPanoramaPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'casablu-vadi-beylikduzu',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-07',
+    company: 'real-estate',
+    related: ['casablu-vadi', 'diamond-marin', 'lotus-koru-2'],
+    translations: {
+      en: {
+        title: 'CasaBlu Vadi: 71 homes where the valley meets the sea in Beylikdüzü',
+        seoTitle: 'CasaBlu Vadi, Beylikdüzü: homes by the sea',
+        description:
+          'CasaBlu Vadi in Beylikdüzü: a boutique project of 71 homes from 2+1 to 6+1 in seven blocks, 300 m from the sea, by Mutlu İnşaat, with delivery in November 2027.',
+        body: [
+          'CasaBlu Vadi stands in [Beylikdüzü](/blog/beylikduzu-district-guide), at the point where Yaşam Vadisi, the district’s green valley park, meets the Sea of Marmara on the western side of Istanbul. It is a boutique project of only 71 homes in seven blocks, developed by Mutlu İnşaat, and HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'Mutlu İnşaat was founded in 1974 and builds its projects with its own capital. For CasaBlu Vadi it chose modern horizontal architecture: seven low-rise blocks around a landscaped central garden, so that every family enjoys a calm and private setting rather than the scale of a large estate. The developer sums up the idea in one line: where the sea meets the valley.',
+          '## Homes from 2+1 to 6+1',
+          'Homes range from 2+1 to 6+1 and open onto panoramic views of the sea and the valley. The upper floors have sea-view terraces, the ground level has garden floors, and the largest 6+1 residences spread over two levels with a roof floor and generous terraces. The project covers 17,263 m² of total construction area. The developer’s visualisations show living rooms opening onto sea-view terraces, kitchens and dining areas facing the water, and bedrooms with sea views and walk-in wardrobes.',
+          'By the developer’s catalogue, a 2+1 comes in seven plan types, from 102.51 to 192.56 m² gross and 56.80 to 98.25 m² net. A 3+1 comes in thirteen plan types, from 155.94 to 250.92 m² gross and 100 to 148.15 m² net, and a 4+1 in nine, from 194.15 to 382.87 m² gross and 126.25 to 223.15 m² net. A 5+1 over two floors offers 220.40 m² net with a 21.50 m² garden, and the two 6+1 plan types 215.40 to 240.85 m² net.',
+          '## Gardens and residents’ facilities',
+          'The landscaped gardens have children’s play areas, walking paths, a cycling track running through the site and quiet seating corners, with a garden pavilion between the blocks. Residents’ facilities include an indoor swimming pool, a modern fitness centre, a Turkish bath, a sauna and a spa, together with an entrance lobby, a spacious car park and high-level security throughout the site.',
+          '## Location and buying',
+          'Yaşam Vadisi is only 50 metres away, the sea 300 metres and the beach 500 metres, about two minutes on foot. West Istanbul Marina, with its cafés along the water, is 5 minutes by car, a Migros shopping mall 10 minutes, the Metrobüs and the E-5 highway 11 minutes, MarmaraPark Mall 13 minutes and Ambarlı Port 15 minutes. The valley park, the sea and the main roads of western Istanbul are all a few minutes from home.',
+          'The project is under construction, with delivery scheduled for November 2027, and the developer offers instalment plans. It may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions. Buyers abroad can begin with a private video tour with HADARA Real Estate to compare plans and views, then visit Istanbul to see the site.',
+          'Floor plans, current payment terms, availability and viewing requests for CasaBlu Vadi are on the HADARA Real Estate website.',
+        ],
+        image: image('casablu-vadi-valley-sea'),
+        imageAlt:
+          'CasaBlu Vadi between Yaşam Vadisi and the Sea of Marmara, with Ambarlı in the distance',
+        imageCredit: credit.mutlu.en,
+        facts: [
+          ['71', 'Homes from 2+1 to 6+1 in seven blocks'],
+          ['300 m', 'To the sea, and 50 m to Yaşam Vadisi'],
+          ['Nov 2027', 'Scheduled delivery'],
+        ],
+        gallery: [
+          {
+            src: image('casablu-vadi-terrace'),
+            alt: 'CasaBlu Vadi terrace with a sea view at sunset',
+          },
+          {
+            src: image('casablu-vadi-pool'),
+            alt: 'CasaBlu Vadi indoor swimming pool',
+          },
+        ],
+        cta: {
+          title: 'Discover CasaBlu Vadi',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: casabluVadiPage(false),
+        },
+      },
+      ar: {
+        title: 'كازا بلو وادي: 71 مسكناً حيث يلتقي الوادي بالبحر في بيليكدوزو',
+        seoTitle: 'كازا بلو وادي في بيليكدوزو بإسطنبول',
+        description:
+          'كازا بلو وادي في بيليكدوزو: مشروع بوتيكي من 71 مسكناً من 2+1 إلى 6+1 في سبعة مبانٍ، على بُعد 300 متر من البحر، من تطوير موتلو إنشاءات، والتسليم في نوفمبر 2027.',
+        body: [
+          'يقع مشروع كازا بلو وادي (CasaBlu Vadi) في [بيليكدوزو](/blog/beylikduzu-district-guide)، عند النقطة التي يلتقي فيها وادي الحياة (Yaşam Vadisi)، المتنزّه الأخضر في المنطقة، ببحر مرمرة في الجهة الغربية من إسطنبول. وهو مشروع بوتيكي يضم 71 مسكناً فقط في سبعة مبانٍ، من تطوير شركة موتلو إنشاءات، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'تأسست موتلو إنشاءات عام 1974، وتنفّذ مشاريعها برأس مالها الخاص. واختارت لكازا بلو وادي عمارة أفقية حديثة: سبعة مبانٍ منخفضة حول حديقة مركزية منسّقة، لتنعم كل عائلة بأجواء هادئة وخاصة بعيداً عن ضخامة المجمّعات الكبيرة. ويلخّص المطوّر الفكرة في سطر واحد: حيث يلتقي البحر بالوادي.',
+          '## مساكن من 2+1 إلى 6+1',
+          'تتراوح المساكن بين 2+1 و6+1، وتنفتح على إطلالات بانورامية على البحر والوادي. ففي الطوابق العليا تراسات بإطلالة بحرية، وفي الطابق الأرضي مساكن بحدائق، فيما تمتد أكبر مساكن 6+1 على مستويين مع طابق السطح وتراسات واسعة. وتبلغ مساحة البناء الإجمالية للمشروع 17,263 م². وتُظهر تصاميم المطوّر غرف معيشة تنفتح على تراسات مطلّة على البحر، ومطابخ وأماكن طعام تواجه الماء، وغرف نوم بإطلالة بحرية وغرف ملابس.',
+          'وبحسب كتالوج المطوّر، تأتي شقة 2+1 بسبعة مخططات، بمساحة إجمالية بين 102.51 و192.56 م² وصافية بين 56.80 و98.25 م². وتأتي شقة 3+1 بثلاثة عشر مخططاً، بمساحة إجمالية بين 155.94 و250.92 م² وصافية بين 100 و148.15 م²، وشقة 4+1 بتسعة مخططات، بمساحة إجمالية بين 194.15 و382.87 م² وصافية بين 126.25 و223.15 م². أما شقة 5+1 الموزّعة على طابقين فمساحتها الصافية 220.40 م² مع حديقة مساحتها 21.50 م²، ويقدّم مخططا 6+1 مساحة صافية بين 215.40 و240.85 م².',
+          '## الحدائق ومرافق السكان',
+          'تضم الحدائق المنسّقة مناطق لعب للأطفال وممرات للمشي ومساراً للدراجات يخترق المشروع وزوايا هادئة للاستراحة، مع جناح في الحديقة بين المباني. وتشمل مرافق السكان مسبحاً داخلياً، وصالة رياضية حديثة، وحمّاماً تركياً، وساونا، وسبا، إلى جانب ردهة استقبال ومرآب واسع للسيارات وحراسة أمنية عالية المستوى في أرجاء المشروع.',
+          '## الموقع والشراء',
+          'يبعد وادي الحياة 50 متراً فقط، والبحر 300 متر، والشاطئ 500 متر، أي نحو دقيقتين سيراً. وتبعد مارينا غرب إسطنبول بمقاهيها المطلّة على الماء 5 دقائق بالسيارة، ومركز ميغروس التجاري 10 دقائق، والمتروبوس وطريق E-5 إحدى عشرة دقيقة، ومرمرة بارك مول 13 دقيقة، وميناء أمبارلي 15 دقيقة. وهكذا يجتمع المتنزّه والبحر والطرق الرئيسية في غرب إسطنبول على بُعد دقائق من المنزل.',
+          'والمشروع قيد الإنشاء، والتسليم مقرّر في نوفمبر 2027، ويقدّم المطوّر خطط دفع بالتقسيط. وقد يكون مؤهلاً للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية للمقارنة بين المخططات والإطلالات، ثم زيارة إسطنبول لمعاينة الموقع.',
+          'المخططات وشروط الدفع الحالية والوحدات المتاحة وطلبات المعاينة الخاصة بكازا بلو وادي على موقع حضارة العقارية.',
+        ],
+        image: image('casablu-vadi-valley-sea'),
+        imageAlt: 'كازا بلو وادي بين وادي الحياة وبحر مرمرة، ويظهر ميناء أمبارلي في البعيد',
+        imageCredit: credit.mutlu.ar,
+        facts: [
+          ['71', 'مسكناً من 2+1 إلى 6+1 في سبعة مبانٍ'],
+          ['300 م', 'إلى البحر، و50 م إلى وادي الحياة'],
+          ['نوفمبر 2027', 'موعد التسليم المقرّر'],
+        ],
+        gallery: [
+          {
+            src: image('casablu-vadi-terrace'),
+            alt: 'تراس في كازا بلو وادي بإطلالة على البحر عند الغروب',
+          },
+          {
+            src: image('casablu-vadi-pool'),
+            alt: 'المسبح الداخلي في كازا بلو وادي',
+          },
+        ],
+        cta: {
+          title: 'اكتشف كازا بلو وادي',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: casabluVadiPage(true),
+        },
+      },
+      tr: {
+        title: 'CasaBlu Vadi: Beylikdüzü’nde vadinin denizle buluştuğu yerde 71 konut',
+        seoTitle: 'CasaBlu Vadi Beylikdüzü: denize yakın konutlar',
+        description:
+          'Beylikdüzü’nde CasaBlu Vadi: yedi blokta 2+1’den 6+1’e yalnızca 71 konut, denize 300 metre, Mutlu İnşaat imzası ve Kasım 2027’de planlanan teslim.',
+        body: [
+          'CasaBlu Vadi, [Beylikdüzü’nde](/blog/beylikduzu-district-guide), ilçenin yeşil vadi parkı Yaşam Vadisi’nin Marmara Denizi’yle buluştuğu noktada, İstanbul’un batısında yükseliyor. Yedi blokta yalnızca 71 konuttan oluşan butik bir proje; geliştiricisi Mutlu İnşaat, pazarlama ortağı ise bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          '1974’te kurulan Mutlu İnşaat projelerini kendi sermayesiyle inşa ediyor. CasaBlu Vadi için modern yatay mimariyi seçti: peyzajlı merkezi bir bahçenin çevresinde yedi az katlı blok. Böylece her aile büyük bir sitenin kalabalığı yerine sakin ve mahremiyetli bir ortamda yaşıyor. Geliştirici fikri tek cümleyle özetliyor: denizin vadiyle buluştuğu yer.',
+          '## 2+1’den 6+1’e konutlar',
+          'Konutlar 2+1’den 6+1’e uzanıyor ve denize ve vadiye panoramik manzaraya açılıyor. Üst katlarda deniz manzaralı teraslar, zeminde bahçe katları bulunuyor; en büyük 6+1 konutlar çatı katıyla iki seviyeye yayılıyor ve geniş teraslara sahip. Projenin toplam inşaat alanı 17.263 m². Geliştiricinin görselleri deniz manzaralı teraslara açılan oturma odalarını, suya bakan mutfak ve yemek alanlarını, deniz manzaralı ve giyinme odalı yatak odalarını gösteriyor.',
+          'Geliştiricinin kataloğuna göre 2+1 daireler yedi farklı planla 102,51–192,56 m² brüt ve 56,80–98,25 m² net. 3+1 daireler on üç planla 155,94–250,92 m² brüt ve 100–148,15 m² net; 4+1 daireler dokuz planla 194,15–382,87 m² brüt ve 126,25–223,15 m² net. İki katlı 5+1 daire 220,40 m² net alan ve 21,50 m² bahçe sunuyor; iki farklı 6+1 planı ise 215,40–240,85 m² net.',
+          '## Bahçeler ve sosyal olanaklar',
+          'Peyzajlı bahçelerde çocuk oyun alanları, yürüyüş yolları, sitenin içinden geçen bir bisiklet parkuru ve sakin oturma köşeleri yer alıyor; bloklar arasında bir bahçe köşkü bulunuyor. Sakinlere kapalı yüzme havuzu, modern fitness merkezi, Türk hamamı, sauna ve spa sunuluyor; bunlara giriş lobisi, geniş otopark ve tüm sitede üst düzey güvenlik ekleniyor.',
+          '## Konum ve satın alma',
+          'Yaşam Vadisi yalnızca 50 metre, deniz 300 metre, plaj ise 500 metre, yürüyerek yaklaşık iki dakika uzaklıkta. Su kenarındaki kafeleriyle Batı İstanbul Marina arabayla 5 dakika, Migros AVM 10 dakika, Metrobüs ve E-5 karayolu 11 dakika, MarmaraPark AVM 13 dakika, Ambarlı Limanı 15 dakika mesafede. Vadi parkı, deniz ve batı İstanbul’un ana yolları evden birkaç dakika uzakta.',
+          'Proje inşaat aşamasında; teslim Kasım 2027’de planlanıyor ve geliştirici taksitli ödeme planları sunuyor. Proje, program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir. Yurt dışındaki alıcılar planları ve manzaraları karşılaştırmak için HADARA Real Estate ile özel bir video turla başlayabilir, ardından alanı görmek için İstanbul’a gelebilir.',
+          'CasaBlu Vadi’nin kat planları, güncel ödeme koşulları, satılık birimleri ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('casablu-vadi-valley-sea'),
+        imageAlt: 'Yaşam Vadisi ile Marmara Denizi arasında CasaBlu Vadi, uzakta Ambarlı',
+        imageCredit: credit.mutlu.tr,
+        facts: [
+          ['71', 'Yedi blokta 2+1’den 6+1’e konut'],
+          ['300 m', 'Denize; Yaşam Vadisi’ne 50 m'],
+          ['Kasım 2027', 'Planlanan teslim'],
+        ],
+        gallery: [
+          {
+            src: image('casablu-vadi-terrace'),
+            alt: 'Gün batımında CasaBlu Vadi’de deniz manzaralı teras',
+          },
+          {
+            src: image('casablu-vadi-pool'),
+            alt: 'CasaBlu Vadi kapalı yüzme havuzu',
+          },
+        ],
+        cta: {
+          title: 'CasaBlu Vadi’yi keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: casabluVadiPage(false),
         },
       },
     },
