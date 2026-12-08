@@ -165,6 +165,23 @@ const gulf: Record<Locale, Cta> = {
     label: 'Körfez sayfasını açın',
   },
 };
+const towels: Record<Locale, Cta> = {
+  en: {
+    title: 'Hotel towels at HADARA Hospitality',
+    text: 'Bath, hand, pool and spa towels for hotels and resorts, with specifications and quotations.',
+    label: 'View towels',
+  },
+  ar: {
+    title: 'المناشف الفندقية لدى حضارة للضيافة',
+    text: 'مناشف الحمّام واليد والمسابح والسبا للفنادق والمنتجعات، مع المواصفات وعروض الأسعار.',
+    label: 'تصفّح المناشف',
+  },
+  tr: {
+    title: 'HADARA Hospitality’de otel havluları',
+    text: 'Oteller ve tatil köyleri için banyo, el, havuz ve spa havluları; teknik özellikler ve tekliflerle.',
+    label: 'Havluları inceleyin',
+  },
+};
 const quote: Record<Locale, Cta> = {
   en: {
     title: 'Request a quotation',
@@ -1323,6 +1340,131 @@ export const hospitality: Article[] = [
           },
         ],
         cta: page('tr', '/collections/robes', robes),
+      },
+    },
+  },
+  {
+    slug: 'hotel-pool-and-beach-towels',
+    category: 'hospitality',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-08',
+    company: 'hospitality',
+    related: ['hotel-pool-towel', 'hotel-bath-sheet', 'hotel-spa-towel'],
+    translations: {
+      en: {
+        title: 'Pool and beach towels for hotels and resorts: a buyer’s guide',
+        seoTitle: 'Pool and beach towels for hotels: a guide',
+        description:
+          'How hotels and resorts choose pool and beach towels: size and weight, drying time, colour that survives sun and chlorine, quantities and laundry testing.',
+        body: [
+          'A pool or beach towel is not a bath towel used outdoors. It is bigger, it spends hours in sun and water, it is carried away from the room, and it goes through the laundry in large volumes every day. Defining it as its own product, rather than reusing the bath towel specification, gives better results and fewer surprises for the hotel and its guests.',
+          'Start from the setting. A rooftop pool in a city hotel, a beach resort, a spa terrace and a water park each ask something different of a towel. The real questions follow from that use: what size it should be, how quickly it must dry, how it copes with sunscreen and chlorine, and how it looks in strong sun.',
+          '## Size, weight and drying time',
+          'Pool and beach towels are usually larger than bath towels, so they use more fabric and weigh more per piece. A heavier towel absorbs more, but it dries more slowly and costs more to wash and transport. That is why the size and the weight per piece say more than the GSM alone, and why both should be weighed against the capacity of the laundry.',
+          'The options listed by HADARA Hospitality show the range. Its standard pool towel measures 90×150 cm and weighs about 600 g, in colours with a woven dobby border. Other sizes are 70×180 cm at about 750 g, 90×180 cm at about 800 g and 100×150 cm at 675 to 800 g per piece, all in 100% cotton, plain-dyed or yarn-dyed. Size, weight, colour and construction are confirmed for each project.',
+          '## Design, colour and quantity',
+          'Stripes and bold colours are easy to spot, and they keep pool towels apart from room towels. Colour and print must hold up to sun and chlorine, so ask how the colour is applied and test a sample. A woven or embroidered logo helps identify the hotel’s towels, as long as its placement does not weaken the border. Decide, too, whether one design serves the whole property or each area has its own.',
+          'Quantities depend on the number of loungers, the guest mix, the season and how often towels are collected and washed. Pool towels also leave the property more often than other textiles, so a replacement allowance belongs in the plan. A par level worked out for the hotel’s own operation is more reliable than a generic figure.',
+          '## Laundry and the request',
+          'Sunscreen, oils and chlorine make pool towels harder to wash than room towels. Before approving an order, put a sample through the hotel’s own laundry programme several times, and check the colour, shrinkage, stain release and condition of the border.',
+          'A useful request names the property type, the setting and the number of loungers or guests; the towel size and quantity; the colour, stripe or print and any logo; and the target date, with a note on whether a sample is needed first. HADARA Hospitality sources hotel towels in Türkiye, with a minimum order of 100 pieces per product, and its full towel collection is on its website.',
+        ],
+        image: image('insights/hotel-pool-towels-striped'),
+        imageAlt: 'Blue and white striped towels on loungers beside a hotel pool',
+        imageCredit: illustration.en,
+        facts: [
+          ['90×150 cm', 'Standard pool towel, about 600 g'],
+          ['100% cotton', 'Plain-dyed or yarn-dyed colours'],
+          ['100 pieces', 'Minimum order per product'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-pool-towels-rolled'),
+            alt: 'Rolled patterned towels on loungers beside a resort pool',
+          },
+          {
+            src: image('insights/hotel-pool-towel-lounger'),
+            alt: 'Rolled sand-coloured towel on a cushioned pool lounger',
+          },
+        ],
+        cta: page('en', '/collections/towels', towels),
+      },
+      ar: {
+        title: 'مناشف المسابح والشواطئ للفنادق والمنتجعات: دليل الاختيار',
+        seoTitle: 'مناشف المسابح والشواطئ للفنادق',
+        description:
+          'كيف تختار الفنادق والمنتجعات مناشف المسابح والشواطئ: المقاس والوزن، وسرعة الجفاف، وألوان تصمد أمام الشمس والكلور، والكميات، واختبار الغسيل.',
+        body: [
+          'منشفة المسبح أو الشاطئ ليست منشفة حمّام تُستعمل في الخارج. فهي أكبر حجماً، وتقضي ساعات تحت الشمس وفي الماء، ويحملها الضيف بعيداً عن غرفته، وتمر يومياً بالمغسلة بكميات كبيرة. ولذلك فإن تحديدها منتجاً قائماً بذاته، بدلاً من إعادة استخدام مواصفة منشفة الحمّام، يعطي نتائج أفضل ومفاجآت أقل للفندق وضيوفه.',
+          'ابدؤوا من المكان. فمسبح على سطح فندق في المدينة، ومنتجع على الشاطئ، وتراس سبا، وحديقة مائية، يطلب كلٌّ منها شيئاً مختلفاً من المنشفة. ومن طبيعة الاستخدام تنبع الأسئلة الحقيقية: ما المقاس المناسب، وما السرعة المطلوبة للجفاف، وكيف تتحمّل واقي الشمس والكلور، وكيف يبدو مظهرها تحت الشمس القوية.',
+          '## المقاس والوزن وسرعة الجفاف',
+          'تكون مناشف المسابح والشواطئ عادةً أكبر من مناشف الحمّام، فتستهلك قماشاً أكثر وتزن أكثر للقطعة الواحدة. والمنشفة الأثقل تمتص أكثر، لكنها تجف أبطأ وتكلّف أكثر في الغسيل والنقل. ولهذا يقول المقاس ووزن القطعة أكثر مما يقوله وزن المتر المربع (GSM) وحده، ويجب الموازنة بينهما وبين قدرة المغسلة.',
+          'وتوضّح الخيارات المدرجة لدى حضارة للضيافة هذا المدى. فمنشفة المسبح القياسية مقاسها ⁦90×150⁩ سم ووزنها نحو 600 غ، بألوان مع حافة منسوجة (دوبي). ومن المقاسات الأخرى ⁦70×180⁩ سم بنحو 750 غ، و⁦90×180⁩ سم بنحو 800 غ، و⁦100×150⁩ سم بوزن بين 675 و800 غ للقطعة، وكلها من القطن ⁦100%⁩، بألوان مصبوغة بعد النسج أو بخيوط مصبوغة. ويُؤكَّد المقاس والوزن واللون والبنية لكل مشروع.',
+          '## التصميم واللون والكمية',
+          'الخطوط والألوان الجريئة سهلة التمييز، وتفصل مناشف المسبح عن مناشف الغرف. ويجب أن يصمد اللون والطباعة أمام الشمس والكلور، فاسألوا عن طريقة تطبيق اللون واختبروا عينة. ويساعد الشعار المنسوج أو المطرّز على تمييز مناشف الفندق، بشرط ألا يُضعف موضعه الحافة. وقرّروا كذلك هل يكفي تصميم واحد للمنشأة كلها أم يكون لكل منطقة تصميمها.',
+          'وتعتمد الكميات على عدد كراسي الاستلقاء، وطبيعة الضيوف، والموسم، وعدد مرات جمع المناشف وغسلها. كما تغادر مناشف المسبح المنشأة أكثر من غيرها من المنسوجات، فينبغي أن تتضمن الخطة نسبة للاستبدال. ومستوى المخزون المحسوب وفق تشغيل الفندق نفسه أدقّ من أي رقم عام.',
+          '## الغسيل والطلب',
+          'واقي الشمس والزيوت والكلور تجعل غسل مناشف المسبح أصعب من مناشف الغرف. وقبل اعتماد الطلب، مرّروا عينة في برنامج الغسيل الخاص بالفندق عدة مرات، وافحصوا اللون والانكماش وزوال البقع وحالة الحافة.',
+          'ويذكر الطلب الجيد نوع المنشأة والمكان وعدد كراسي الاستلقاء أو الضيوف، ومقاس المنشفة والكمية، واللون أو الخطوط أو الطباعة وأي شعار، والموعد المستهدف مع بيان الحاجة إلى عينة أولاً. وتورّد حضارة للضيافة المناشف الفندقية من تركيا، والحد الأدنى للطلب 100 قطعة من كل منتج، ومجموعة المناشف الكاملة على موقعها.',
+        ],
+        image: image('insights/hotel-pool-towels-striped'),
+        imageAlt: 'مناشف مخططة بالأزرق والأبيض على كراسي الاستلقاء بجانب مسبح فندق',
+        imageCredit: illustration.ar,
+        facts: [
+          ['⁦90×150⁩ سم', 'منشفة المسبح القياسية، نحو 600 غ'],
+          ['قطن ⁦100%⁩', 'ألوان مصبوغة بعد النسج أو بخيوط مصبوغة'],
+          ['100 قطعة', 'الحد الأدنى للطلب من كل منتج'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-pool-towels-rolled'),
+            alt: 'مناشف مزخرفة ملفوفة على كراسي الاستلقاء بجانب مسبح منتجع',
+          },
+          {
+            src: image('insights/hotel-pool-towel-lounger'),
+            alt: 'منشفة رملية اللون ملفوفة على كرسي استلقاء مبطّن بجانب المسبح',
+          },
+        ],
+        cta: page('ar', '/collections/towels', towels),
+      },
+      tr: {
+        title: 'Oteller ve tatil köyleri için havuz ve plaj havluları: seçim rehberi',
+        seoTitle: 'Oteller için havuz ve plaj havlusu rehberi',
+        description:
+          'Oteller ve tatil köyleri havuz ve plaj havlusunu nasıl seçer: ebat ve ağırlık, kuruma süresi, güneşe ve klora dayanan renk, miktar planı ve yıkama testi.',
+        body: [
+          'Havuz ya da plaj havlusu, dışarıda kullanılan bir banyo havlusu değildir. Daha büyüktür, saatlerce güneşte ve suda kalır, odadan uzağa taşınır ve her gün büyük miktarlarda çamaşırhaneden geçer. Banyo havlusu şartnamesini yeniden kullanmak yerine onu ayrı bir ürün olarak tanımlamak, otel ve misafirleri için daha iyi sonuç ve daha az sürpriz demektir.',
+          'İşe ortamdan başlayın. Şehir otelinin çatı havuzu, bir sahil tatil köyü, bir spa terası ve bir su parkı havludan farklı şeyler bekler. Asıl sorular bu kullanımdan doğar: ebat ne olmalı, ne kadar hızlı kurumalı, güneş kremine ve klora nasıl dayanmalı ve güçlü güneşte nasıl görünmeli.',
+          '## Ebat, ağırlık ve kuruma süresi',
+          'Havuz ve plaj havluları genellikle banyo havlularından büyüktür; bu yüzden daha fazla kumaş kullanır ve parça başına daha ağırdır. Daha ağır bir havlu daha çok emer, ancak daha yavaş kurur ve yıkaması ile taşıması daha pahalıdır. Bu nedenle ebat ve parça ağırlığı tek başına GSM’den daha fazlasını anlatır; ikisi de çamaşırhanenin kapasitesiyle birlikte değerlendirilmelidir.',
+          'HADARA Hospitality’nin listelediği seçenekler bu aralığı gösteriyor. Standart havuz havlusu 90×150 cm ve yaklaşık 600 g; dokuma (dobby) bordürlü, renkli. Diğer ebatlar yaklaşık 750 g ile 70×180 cm, yaklaşık 800 g ile 90×180 cm ve parça başına 675–800 g ile 100×150 cm; hepsi %100 pamuk, parça boyalı ya da iplik boyalı. Ebat, ağırlık, renk ve yapı her proje için ayrıca teyit edilir.',
+          '## Tasarım, renk ve miktar',
+          'Çizgiler ve canlı renkler kolay fark edilir ve havuz havlularını oda havlularından ayırır. Renk ve baskı güneşe ve klora dayanmalıdır; rengin nasıl uygulandığını sorun ve bir numune test edin. Dokuma ya da nakışlı bir logo otelin havlularını tanımayı kolaylaştırır; yeter ki yeri bordürü zayıflatmasın. Tüm tesis için tek bir tasarım mı, her alan için ayrı tasarım mı kullanılacağına da karar verin.',
+          'Miktarlar şezlong sayısına, misafir profiline, sezona ve havluların ne sıklıkla toplanıp yıkandığına bağlıdır. Havuz havluları diğer tekstillere göre tesisten daha sık ayrılır; bu yüzden planda bir yenileme payı bulunmalıdır. Otelin kendi işleyişine göre hesaplanan bir stok seviyesi, genel bir rakamdan daha güvenilirdir.',
+          '## Yıkama ve talep',
+          'Güneş kremi, yağlar ve klor, havuz havlularını oda havlularına göre daha zor yıkanır hale getirir. Siparişi onaylamadan önce bir numuneyi otelin kendi yıkama programından birkaç kez geçirin; rengi, çekmeyi, lekenin çıkıp çıkmadığını ve bordürün durumunu kontrol edin.',
+          'İyi bir talep; tesis tipini, ortamı ve şezlong ya da misafir sayısını, havlu ebadını ve miktarını, rengi, çizgiyi ya da baskıyı ve varsa logoyu, hedef tarihi ve önce numune gerekip gerekmediğini belirtir. HADARA Hospitality otel havlularını Türkiye’den tedarik eder; ürün başına minimum sipariş 100 adettir ve havlu koleksiyonunun tamamı web sitesindedir.',
+        ],
+        image: image('insights/hotel-pool-towels-striped'),
+        imageAlt: 'Otel havuzunun yanında şezlonglarda mavi-beyaz çizgili havlular',
+        imageCredit: illustration.tr,
+        facts: [
+          ['90×150 cm', 'Standart havuz havlusu, yaklaşık 600 g'],
+          ['%100 pamuk', 'Parça boyalı ya da iplik boyalı renkler'],
+          ['100 adet', 'Ürün başına minimum sipariş'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-pool-towels-rolled'),
+            alt: 'Tatil köyü havuzu kenarında şezlonglarda rulo desenli havlular',
+          },
+          {
+            src: image('insights/hotel-pool-towel-lounger'),
+            alt: 'Minderli havuz şezlongunda rulo yapılmış kum rengi havlu',
+          },
+        ],
+        cta: page('tr', '/collections/towels', towels),
       },
     },
   },

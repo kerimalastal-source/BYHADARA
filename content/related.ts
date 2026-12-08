@@ -144,6 +144,10 @@ export const relatedItems: Record<CompanyId, Record<string, RelatedItem>> = {
       name: { en: 'Hotel Slippers', ar: 'شباشب فندقية', tr: 'Otel Terliği' },
       image: 'related/luxury-hotel-slippers.jpg',
     },
+    'hotel-pool-towel': {
+      name: { en: 'Hotel Pool Towel', ar: 'منشفة مسبح فندقية', tr: 'Otel Havuz Havlusu' },
+      image: 'insights/hotel-pool-towels-rolled.jpg',
+    },
   },
 };
 /**
