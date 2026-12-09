@@ -25,6 +25,7 @@ const buyukyaliPage = (arabic: boolean) => projectPage('buyukyali', arabic);
 const referansBesiktasPage = (arabic: boolean) => projectPage('referans-besiktas', arabic);
 const vadiPanoramaPage = (arabic: boolean) => projectPage('vadi-panorama', arabic);
 const casabluVadiPage = (arabic: boolean) => projectPage('casablu-vadi', arabic);
+const lotusManzaraPage = (arabic: boolean) => projectPage('lotus-manzara-beylikduzu', arabic);
 const credit = {
   hadara: {
     en: 'Photograph: HADARA Real Estate.',
@@ -1551,6 +1552,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: casabluVadiPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'lotus-manzara-beylikduzu',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-09',
+    company: 'real-estate',
+    related: ['lotus-manzara-beylikduzu', 'lotus-manzara-guzelce', 'lotus-koru-2'],
+    translations: {
+      en: {
+        title: 'Lotus Manzara Beylikdüzü: 16 ready villas between the coast and nature',
+        seoTitle: 'Lotus Manzara Beylikdüzü: 16 sea-view villas',
+        description:
+          'Lotus Manzara Beylikdüzü: 16 detached and twin 5+2 villas on 5,600 m² by Lotus Yapı Proje, with gardens, sea-view terraces and garages, completed in 2023.',
+        body: [
+          'Lotus Manzara Beylikdüzü is an enclave of just 16 villas on 5,600 m² in [Beylikdüzü](/blog/beylikduzu-district-guide), on the western side of Istanbul, between the coast and nature. It was developed by Lotus Yapı Proje for both summer and year-round living, and HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'The developer describes it as an escape from the city today and the heart of life tomorrow. Unlike most projects presented off-plan, it is already finished: construction ran from January to December 2023, the villas are ready to move in, and some are still available for sale. For a buyer, that changes the decision: a finished villa can be seen as it stands, from the light in the living room to the view from the terrace, with no construction period to wait through before moving in.',
+          '## Two villa types, one layout',
+          'The site plan sets out two rows of eight. Eight detached type A villas offer 322.15 m² gross with gardens of 247 m², and eight twin type B villas offer 303.40 m² gross with gardens of 178 m². Together they make up around 5,500 m² of construction, a low density that keeps the enclave quiet.',
+          'Every villa is a 5+2 over three levels. Each has a sea-view terrace, a garden terrace, a private landscaped garden and a covered garage for two cars, so the outdoor space and the parking belong to the home rather than to a shared car park.',
+          '## Inside the villas',
+          'Interiors are defined by generous glazing, refined materials and ergonomic plans. Open living spaces lead to the dining area and kitchen, and the master suite has its own dressing room and bathroom. The developer’s visualisations show living rooms with large windows onto the garden and a staircase rising from the entrance through all three floors.',
+          'Residents share a fitness studio, a sauna and a Turkish bath. Security and camera systems watch over the enclave, and a backup generator keeps the villas running during power cuts. Security is on duty around the clock, and the services include interior cleaning and the care of the landscaped gardens.',
+          'Lotus Yapı Proje is also the developer of Lotus Yaşam, Lotus Koru 1 and Lotus Koru 2 in Beylikdüzü, Lotus Yalı on the Büyükçekmece coast, Lotus Manzara Güzelce and Lotus Şişli, projects that HADARA Real Estate presents as their marketing partner. Lotus Manzara Beylikdüzü is the smallest of them, and the only one made up entirely of villas in Beylikdüzü.',
+          '## Location and visiting',
+          'The address is Şenyurt Caddesi in Dereağzı, Beylikdüzü. West Istanbul Marina, the Gürpınar coastline and Beylikdüzü’s Yaşam Vadisi park are close at hand, as are MarmaraPark and Torium shopping centres, Medilife Beylikdüzü and Kolan Beylikdüzü hospitals, and the E-5 highway with its Metrobüs line. For buyers abroad, a ready villa can be seen as it is: a [private video tour](/video-tour) with HADARA Real Estate is a good first step before a visit to Istanbul. Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+        ],
+        image: image('lotus-manzara-beylikduzu-sea'),
+        imageAlt: 'Lotus Manzara Beylikdüzü villas from above, with the Sea of Marmara beyond',
+        imageCredit: credit.lotus.en,
+        facts: [
+          ['16 villas', '8 detached and 8 twin, all 5+2'],
+          ['178–247 m²', 'Private garden with every villa'],
+          ['2023', 'Completed and ready to move in'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-manzara-beylikduzu-twin-villas'),
+            alt: 'Lotus Manzara Beylikdüzü twin villas with garden terraces',
+          },
+          {
+            src: image('lotus-manzara-beylikduzu-living'),
+            alt: 'Living room in a Lotus Manzara Beylikdüzü villa',
+          },
+        ],
+        cta: {
+          title: 'Discover Lotus Manzara Beylikdüzü',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: lotusManzaraPage(false),
+        },
+      },
+      ar: {
+        title: 'لوتس مانزارا بيليكدوزو: 16 فيلا جاهزة بين الساحل والطبيعة',
+        seoTitle: 'لوتس مانزارا بيليكدوزو: 16 فيلا بإطلالة بحرية',
+        description:
+          'لوتس مانزارا بيليكدوزو: 16 فيلا مستقلة وتوأم بنظام 5+2 على 5,600 م² من تطوير لوتس يابي بروجي، بحدائق وتراسات بحرية ومرائب خاصة، اكتمل عام 2023.',
+        body: [
+          'لوتس مانزارا بيليكدوزو (Lotus Manzara Beylikdüzü) مجمّع يضم 16 فيلا فقط على مساحة 5,600 م² في [بيليكدوزو](/blog/beylikduzu-district-guide)، في الجهة الغربية من إسطنبول، بين الساحل والطبيعة. طوّرته شركة لوتس يابي بروجي ليكون مسكناً صيفياً وشتوياً على حد سواء، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'ويصفه المطوّر بأنه ملاذ من صخب المدينة اليوم وفي قلب الحياة غداً. وعلى خلاف معظم المشاريع المعروضة على المخطط، فهو مكتمل بالفعل: امتد البناء من يناير إلى ديسمبر 2023، والفلل جاهزة للسكن، ولا يزال بعضها متاحاً للبيع. وهذا يغيّر قرار المشتري: فالفيلا المكتملة تُرى كما هي، من الضوء في غرفة المعيشة إلى الإطلالة من التراس، من دون فترة بناء يُنتظر انقضاؤها قبل السكن.',
+          '## نوعان من الفلل ومخطط واحد',
+          'يوزّع مخطط الموقع الفلل على صفّين من ثماني فلل. ثماني فلل مستقلة من النوع A بمساحة إجمالية 322.15 م² وحديقة مساحتها 247 م²، وثماني فلل توأم من النوع B بمساحة إجمالية 303.40 م² وحديقة مساحتها 178 م². ويبلغ مجموع مساحة البناء نحو 5,500 م²، وهي كثافة منخفضة تحفظ هدوء المجمّع.',
+          'وكل فيلا بنظام 5+2 على ثلاثة طوابق، ولكل منها تراس بإطلالة بحرية، وتراس حديقة، وحديقة خاصة منسّقة، ومرآب مغلق لسيارتين، فتكون المساحة الخارجية ومكان السيارات جزءاً من المنزل لا من موقف مشترك.',
+          '## داخل الفلل',
+          'تتميّز التصاميم الداخلية بواجهات زجاجية واسعة وخامات راقية ومخططات عملية مريحة. وتنفتح مساحات المعيشة على منطقة الطعام والمطبخ، ولجناح النوم الرئيسي غرفة ملابس وحمّام خاص. وتُظهر تصاميم المطوّر غرف معيشة بنوافذ كبيرة على الحديقة، ودرجاً يرتفع من المدخل عبر الطوابق الثلاثة.',
+          'ويتشارك السكان صالة رياضية وساونا وحمّاماً تركياً. وتحرس المجمّعَ أنظمة أمن وكاميرات مراقبة، فيما يُبقي مولّد كهربائي احتياطي الفلل في عمل عند انقطاع التيار. والحراسة قائمة على مدار الساعة، وتشمل الخدمات النظافة الداخلية والعناية بالحدائق المنسّقة.',
+          'ولوتس يابي بروجي هي أيضاً مطوّرة لوتس ياشام ولوتس كورو 1 ولوتس كورو 2 في بيليكدوزو، ولوتس يالي على ساحل بيوكجكمجة، ولوتس مانزارا غوزلجه، ولوتس شيشلي، وهي مشاريع تقدّمها حضارة العقارية بصفتها شريكها التسويقي. ولوتس مانزارا بيليكدوزو أصغرها، والوحيد بينها في بيليكدوزو المؤلَّف من فلل بالكامل.',
+          '## الموقع والمعاينة',
+          'يقع المشروع في شارع شنيورت بحي ديرياغزي في بيليكدوزو. وعلى مقربة منه مارينا غرب إسطنبول وساحل غوربينار ومتنزّه وادي الحياة في بيليكدوزو، إلى جانب مرمرة بارك مول وتوريوم مول، ومستشفى ميديلايف بيليكدوزو ومستشفى كولان بيليكدوزو، وطريق E-5 مع خط المتروبوس. وللمشترين من خارج تركيا، يمكن رؤية الفيلا الجاهزة كما هي: [جولة فيديو خاصة](/video-tour) مع حضارة العقارية خطوة أولى مناسبة قبل زيارة إسطنبول. والمخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+        ],
+        image: image('lotus-manzara-beylikduzu-sea'),
+        imageAlt: 'فلل لوتس مانزارا بيليكدوزو من الأعلى ويظهر بحر مرمرة خلفها',
+        imageCredit: credit.lotus.ar,
+        facts: [
+          ['16 فيلا', '8 مستقلة و8 توأم، كلها بنظام 5+2'],
+          ['حتى 247 م²', 'حديقة خاصة لكل فيلا'],
+          ['2023', 'مكتمل وجاهز للسكن'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-manzara-beylikduzu-twin-villas'),
+            alt: 'فلل توأم في لوتس مانزارا بيليكدوزو مع تراسات الحديقة',
+          },
+          {
+            src: image('lotus-manzara-beylikduzu-living'),
+            alt: 'غرفة معيشة في إحدى فلل لوتس مانزارا بيليكدوزو',
+          },
+        ],
+        cta: {
+          title: 'اكتشف لوتس مانزارا بيليكدوزو',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: lotusManzaraPage(true),
+        },
+      },
+      tr: {
+        title: 'Lotus Manzara Beylikdüzü: sahil ile doğa arasında 16 hazır villa',
+        seoTitle: 'Lotus Manzara Beylikdüzü: 16 hazır villa',
+        description:
+          'Lotus Manzara Beylikdüzü: Lotus Yapı Proje imzalı, 5.600 m² üzerinde 16 müstakil ve ikiz 5+2 villa; bahçe, deniz manzaralı teras ve garajla, 2023’te tamamlandı.',
+        body: [
+          'Lotus Manzara Beylikdüzü, İstanbul’un batısında, sahil ile doğa arasında, [Beylikdüzü’nde](/blog/beylikduzu-district-guide) 5.600 m² üzerinde yalnızca 16 villadan oluşan bir yerleşke. Lotus Yapı Proje tarafından hem yazlık hem de dört mevsim yaşam için geliştirildi; pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          'Geliştirici projeyi bugün şehirden bir kaçış, yarın ise hayatın merkezi olarak tanımlıyor. Topraktan satılan projelerin çoğundan farklı olarak inşaat tamamlandı: Ocak–Aralık 2023 arasında yapıldı, villalar oturuma hazır ve bazıları hâlâ satışta. Bu, alıcının kararını değiştiriyor: tamamlanmış bir villa, oturma odasındaki ışıktan terastaki manzaraya kadar olduğu gibi görülebiliyor ve taşınmadan önce beklenecek bir inşaat süresi yok.',
+          '## İki villa tipi, tek plan',
+          'Vaziyet planı villaları sekizli iki sıraya yerleştiriyor. Sekiz müstakil A tipi villa 322,15 m² brüt alan ve 247 m² bahçe, sekiz ikiz B tipi villa ise 303,40 m² brüt alan ve 178 m² bahçe sunuyor. Toplam inşaat alanı yaklaşık 5.500 m²; bu düşük yoğunluk yerleşkeyi sakin tutuyor.',
+          'Her villa üç katlı bir 5+2. Her birinde deniz manzaralı teras, bahçe terası, peyzajlı özel bahçe ve iki araçlık kapalı garaj bulunuyor; böylece açık alan ve otopark ortak bir alana değil, eve ait oluyor.',
+          '## Villaların içi',
+          'İç mekânlarda geniş camlar, seçkin malzemeler ve ergonomik planlar öne çıkıyor. Açık yaşam alanları yemek alanına ve mutfağa açılıyor; ebeveyn süitinin kendi giyinme odası ve banyosu var. Geliştiricinin görselleri bahçeye bakan büyük pencereli oturma odalarını ve girişten üç katı birden bağlayan merdiveni gösteriyor.',
+          'Sakinler fitness salonu, sauna ve Türk hamamını ortak kullanıyor. Yerleşke güvenlik ve kamera sistemleriyle korunuyor; yedek jeneratör elektrik kesintisinde villaları çalışır tutuyor. Güvenlik 7/24 görevde; hizmetler arasında iç temizlik ve peyzajlı bahçelerin bakımı da var.',
+          'Lotus Yapı Proje, Beylikdüzü’ndeki Lotus Yaşam, Lotus Koru 1 ve Lotus Koru 2’nin, Büyükçekmece sahilindeki Lotus Yalı’nın, Lotus Manzara Güzelce’nin ve Lotus Şişli’nin de geliştiricisi; HADARA Real Estate bu projeleri pazarlama ortağı olarak sunuyor. Lotus Manzara Beylikdüzü aralarında en küçüğü ve Beylikdüzü’nde tamamen villalardan oluşan tek proje.',
+          '## Konum ve ziyaret',
+          'Adres Beylikdüzü, Dereağzı Mahallesi, Şenyurt Caddesi. Batı İstanbul Marina, Gürpınar sahili ve Beylikdüzü Yaşam Vadisi yakında; MarmaraPark ve Torium AVM, Medilife Beylikdüzü ve Kolan Beylikdüzü hastaneleri ile Metrobüs hattıyla E-5 karayolu da yakın mesafede. Yurt dışındaki alıcılar hazır bir villayı olduğu gibi görebilir: HADARA Real Estate ile [özel bir video tur](/video-tour), İstanbul ziyaretinden önce iyi bir ilk adım. Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('lotus-manzara-beylikduzu-sea'),
+        imageAlt: 'Yukarıdan Lotus Manzara Beylikdüzü villaları ve arkada Marmara Denizi',
+        imageCredit: credit.lotus.tr,
+        facts: [
+          ['16 villa', '8 müstakil ve 8 ikiz, hepsi 5+2'],
+          ['178–247 m²', 'Her villada özel bahçe'],
+          ['2023', 'Tamamlandı, oturuma hazır'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-manzara-beylikduzu-twin-villas'),
+            alt: 'Lotus Manzara Beylikdüzü’nde bahçe teraslı ikiz villalar',
+          },
+          {
+            src: image('lotus-manzara-beylikduzu-living'),
+            alt: 'Lotus Manzara Beylikdüzü villasında oturma odası',
+          },
+        ],
+        cta: {
+          title: 'Lotus Manzara Beylikdüzü’nü keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: lotusManzaraPage(false),
         },
       },
     },
