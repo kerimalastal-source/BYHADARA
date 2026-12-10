@@ -115,6 +115,8 @@ Guest room amenities guide (2026-11-24), unmodified copies from the HADARA Hospi
 | `hotel-pool-towels-rolled.jpg`  | `public/assets/photos/3510f9_976a76c5299e4bbfa7dced432b5289e0.jpg` (commit `24d8665`, 2026-12-08; the hotel pool towel product photos); also the Hotel Pool Towel card under the article                                      | Illustrative: HADARA Hospitality                        |
 | `hotel-pool-towel-lounger.jpg`  | `public/assets/photos/3510f9_bff24c63f0a2438e83cc812463bb60c0.jpg` (commit `24d8665`, 2026-12-08; the hotel pool towel product photos). The product's main photo (`3510f9_c9046897….jpg`) was not used: a branded rubber duck | Illustrative: HADARA Hospitality                        |
 
+The private label guide (2026-12-10) reuses `insights/hotel-towels-vanity.jpg`, `insights/hotel-amenity-tray.jpg` and `insights/hotel-robe-hooks.jpg`; the images of HADARA Hospitality's own branding guide were not used, as they show a redrawn HADARA logo or monogram.
+
 The curtains guide (2026-11-26) uses `hospitality/blackout-curtains.jpg` (the same Unsplash photo as that guide's hero, credited Unsplash) and reuses `insights/hotel-guest-room.jpg`. Its inline photo `how-we-work/selection-1.jpg` was not used: the sample books show third-party fabric brand names. The guide's own hero on that site (`3510f9_8adcef9e….jpg`) was not used: it shows an approximate HADARA logo on the products, not the official monogram.
 
 Articles also reuse `istanbul-bosphorus.jpg`, `hospitality/fitted-sheet.jpg` and `hospitality/hotel-bath-sheet.jpg`. The Unsplash IDs follow the mapping in the HADARA Hospitality repository's CLAUDE.md.
