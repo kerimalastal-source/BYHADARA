@@ -26,6 +26,7 @@ const referansBesiktasPage = (arabic: boolean) => projectPage('referans-besiktas
 const vadiPanoramaPage = (arabic: boolean) => projectPage('vadi-panorama', arabic);
 const casabluVadiPage = (arabic: boolean) => projectPage('casablu-vadi', arabic);
 const lotusManzaraPage = (arabic: boolean) => projectPage('lotus-manzara-beylikduzu', arabic);
+const lotusYaliPage = (arabic: boolean) => projectPage('lotus-yali', arabic);
 const credit = {
   hadara: {
     en: 'Photograph: HADARA Real Estate.',
@@ -1692,6 +1693,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: lotusManzaraPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'lotus-yali-buyukcekmece',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-11',
+    company: 'real-estate',
+    related: ['lotus-yali', 'marmara-haven-villa', 'lotus-manzara-guzelce'],
+    translations: {
+      en: {
+        title: 'Lotus Yalı: 48 seafront homes in Büyükçekmece, ready to move in',
+        seoTitle: 'Lotus Yalı, Büyükçekmece: seafront homes',
+        description:
+          'Lotus Yalı in Büyükçekmece: 48 homes in eight three-storey blocks facing the sea, 75% of the site landscaped, by Lotus Yapı Proje, completed in June 2025.',
+        body: [
+          'Lotus Yalı is a boutique community of just 48 homes on 8,600 m² in [Büyükçekmece](/blog/buyukcekmece-district-guide), right on the seafront at the western edge of Istanbul. It was developed by Lotus Yapı Proje, inspired by nature and designed for a calm, secure life away from the city’s busy pace, and HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'The developer sums it up as a fairytale life between the green of nature and the blue of the sea. It is no longer a promise on a plan: built between October 2023 and June 2025, the project is complete, the homes are ready to move in, and some are still available for sale. For a buyer, that changes the decision: a finished home can be seen as it stands, from the light in the living room to the view from the windows, with no construction period to wait through.',
+          '## Eight blocks turned to the sea',
+          'Eight three-storey blocks, lettered A to H on the site plan, are positioned to face the sea, and 75% of the site is given over to landscaping. Water features and rich planting bring green and blue to the centre of daily life, with paths and seating areas between the blocks and a children’s playground on the seaward side. Around 10,000 m² of construction is spread over the whole plot, which keeps the community low and open.',
+          'Large windows open onto uninterrupted sea views, while refined materials, modern kitchens and carefully detailed bathrooms complete a simple, elegant design.',
+          '## Three types of home',
+          'There are three types of home. The 3+1 garden-floor residences measure 146.35 m² gross and come with a private ground terrace. The 3+1 upper-floor residences measure 137.30 m² gross. The spacious 5+2 duplexes offer 247.65 m² gross. Every home is planned with a dressing room, an en-suite master bathroom and a laundry room. The garden-floor homes put outdoor space at ground level, while the duplexes give the most room for a larger family.',
+          'Residents enjoy separate indoor pools for men and women, a fitness centre, a sauna and a Turkish bath, with indoor parking, security around the clock, camera surveillance, a backup generator and interior cleaning among the shared services.',
+          'Lotus Yapı Proje is also the developer of Lotus Manzara Güzelce, a villa project in the same district, and of Lotus Yaşam, Lotus Koru 1, Lotus Koru 2 and Lotus Manzara in Beylikdüzü, all presented by HADARA Real Estate as their marketing partner. Lotus Yalı is the one built directly on the water.',
+          '## Location and visiting',
+          'The address is İnönü 2 Caddesi in Mimarsinan, Büyükçekmece. Mimar Sinan Yacht Harbour and Büyükçekmece State Hospital are nearby, as are Kıyı İstanbul Marina, West Istanbul Marina, MarmaraPark Mall and the E-5 highway with its Metrobüs line. Because the homes are finished, buyers abroad can see them as they are: a [private video tour](/video-tour) with HADARA Real Estate is a good first step before a visit to Istanbul. Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+        ],
+        image: image('lotus-yali-from-sea'),
+        imageAlt: 'Lotus Yalı seen from the sea on the Büyükçekmece coast',
+        imageCredit: credit.lotus.en,
+        facts: [
+          ['48 homes', '3+1 and 5+2 duplexes in eight blocks'],
+          ['75%', 'Of the 8,600 m² site landscaped'],
+          ['June 2025', 'Completed and ready to move in'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-yali-coast'),
+            alt: 'Aerial view of Lotus Yalı on the Büyükçekmece coast',
+          },
+          {
+            src: image('lotus-yali-site-plan'),
+            alt: 'Lotus Yalı site plan with blocks A to H beside the sea',
+          },
+        ],
+        cta: {
+          title: 'Discover Lotus Yalı',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: lotusYaliPage(false),
+        },
+      },
+      ar: {
+        title: 'لوتس يالي: 48 مسكناً على شاطئ بيوكجكمجة، جاهزة للسكن',
+        seoTitle: 'لوتس يالي في بيوكجكمجة على البحر',
+        description:
+          'لوتس يالي في بيوكجكمجة: 48 مسكناً في ثمانية مبانٍ من ثلاثة طوابق تطل على البحر، و⁦75%⁩ من الموقع حدائق، من تطوير لوتس يابي بروجي، واكتمل في يونيو 2025.',
+        body: [
+          'لوتس يالي (Lotus Yalı) مجمّع بوتيكي يضم 48 مسكناً فقط على مساحة 8,600 م² في [بيوكجكمجة](/blog/buyukcekmece-district-guide)، على شاطئ البحر مباشرة عند الطرف الغربي لإسطنبول. طوّرته شركة لوتس يابي بروجي مستوحىً من الطبيعة ومصمّماً لحياة هادئة وآمنة بعيداً عن إيقاع المدينة المتسارع، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'ويلخّصه المطوّر بأنه حياة كالحكايات بين خضرة الطبيعة وزرقة البحر. ولم يعد وعداً على مخطط: فقد شُيّد بين أكتوبر 2023 ويونيو 2025، والمشروع مكتمل، والمساكن جاهزة للسكن، ولا يزال بعضها متاحاً للبيع. وهذا يغيّر قرار المشتري: فالمسكن المكتمل يُرى كما هو، من الضوء في غرفة المعيشة إلى الإطلالة من النوافذ، من دون فترة بناء يُنتظر انقضاؤها.',
+          '## ثمانية مبانٍ تتجه إلى البحر',
+          'توزّعت ثمانية مبانٍ من ثلاثة طوابق، تحمل الأحرف من A إلى H في مخطط الموقع، لتطلّ على البحر، وخُصّص ⁦75%⁩ من مساحة المشروع للحدائق. وتجمع المسطحات المائية والنباتات المتنوعة بين الأخضر والأزرق في قلب الحياة اليومية، مع ممرات وجلسات بين المباني ومنطقة لعب للأطفال من جهة البحر. وتتوزّع نحو 10,000 م² من مساحة البناء على الأرض كلها، ما يُبقي المجمّع منخفضاً ومفتوحاً.',
+          'وتنفتح النوافذ الواسعة على إطلالات بحرية مفتوحة، فيما تكتمل البساطة الأنيقة للتصميم بخامات راقية ومطابخ عصرية وحمّامات مصمّمة بعناية.',
+          '## ثلاثة أنواع من المساكن',
+          'يضم المشروع ثلاثة أنواع من المساكن. فشقق 3+1 في الطابق الأرضي مساحتها الإجمالية 146.35 م² مع تراس أرضي خاص، وشقق 3+1 في الطوابق العليا مساحتها الإجمالية 137.30 م²، فيما تقدّم شقق الدوبلكس 5+2 الواسعة مساحة إجمالية قدرها 247.65 م². وكل مسكن مخطّط بغرفة ملابس، وحمّام خاص لغرفة النوم الرئيسية، وغرفة غسيل. وتضع مساكن الطابق الأرضي المساحة الخارجية على مستوى الحديقة، فيما تمنح شقق الدوبلكس أكبر مساحة للعائلات الكبيرة.',
+          'ويستمتع السكان بمسابح داخلية منفصلة للرجال والنساء، وصالة رياضية، وساونا، وحمّام تركي، إلى جانب مرآب داخلي، وحراسة على مدار الساعة، وكاميرات مراقبة، ومولّد كهربائي احتياطي، ونظافة داخلية ضمن الخدمات المشتركة.',
+          'ولوتس يابي بروجي هي أيضاً مطوّرة لوتس مانزارا غوزلجه، وهو مشروع فلل في المنطقة نفسها، ومطوّرة لوتس ياشام ولوتس كورو 1 ولوتس كورو 2 ولوتس مانزارا في بيليكدوزو، وكلها مشاريع تقدّمها حضارة العقارية بصفتها شريكها التسويقي. ولوتس يالي هو المشروع المبني مباشرة على الماء.',
+          '## الموقع والمعاينة',
+          'يقع المشروع في شارع إينونو 2 بحي معمار سنان في بيوكجكمجة. وعلى مقربة منه ميناء معمار سنان لليخوت ومستشفى بيوكجكمجة الحكومي، وكذلك مارينا كيي إسطنبول ومارينا غرب إسطنبول ومرمرة بارك مول وطريق E-5 مع خط المتروبوس. ولأن المساكن مكتملة، يمكن للمشترين من خارج تركيا رؤيتها كما هي: [جولة فيديو خاصة](/video-tour) مع حضارة العقارية خطوة أولى مناسبة قبل زيارة إسطنبول. والمخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+        ],
+        image: image('lotus-yali-from-sea'),
+        imageAlt: 'لوتس يالي كما يبدو من البحر على ساحل بيوكجكمجة',
+        imageCredit: credit.lotus.ar,
+        facts: [
+          ['48 مسكناً', 'شقق 3+1 ودوبلكس 5+2 في ثمانية مبانٍ'],
+          ['⁦75%⁩', 'من أرض المشروع البالغة 8,600 م² حدائق'],
+          ['يونيو 2025', 'مكتمل وجاهز للسكن'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-yali-coast'),
+            alt: 'منظر جوي للوتس يالي على ساحل بيوكجكمجة',
+          },
+          {
+            src: image('lotus-yali-site-plan'),
+            alt: 'مخطط موقع لوتس يالي بمبانيه من A إلى H بجانب البحر',
+          },
+        ],
+        cta: {
+          title: 'اكتشف لوتس يالي',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: lotusYaliPage(true),
+        },
+      },
+      tr: {
+        title: 'Lotus Yalı: Büyükçekmece’de denize sıfır 48 konut, oturuma hazır',
+        seoTitle: 'Lotus Yalı Büyükçekmece: denize sıfır konut',
+        description:
+          'Büyükçekmece’de Lotus Yalı: denize bakan üç katlı sekiz blokta 48 konut, alanın %75’i peyzaj; Lotus Yapı Proje imzalı, Haziran 2025’te tamamlandı.',
+        body: [
+          'Lotus Yalı, İstanbul’un batı ucunda, [Büyükçekmece’de](/blog/buyukcekmece-district-guide) denize sıfır, 8.600 m² üzerinde yalnızca 48 konuttan oluşan butik bir yerleşke. Lotus Yapı Proje tarafından doğadan ilham alınarak, şehrin yoğun temposundan uzak, sakin ve güvenli bir yaşam için geliştirildi; pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          'Geliştirici projeyi doğanın yeşili ile denizin mavisi arasında masalsı bir yaşam olarak özetliyor. Artık bir plan üzerindeki vaat değil: Ekim 2023 ile Haziran 2025 arasında inşa edilen proje tamamlandı, konutlar oturuma hazır ve bazıları hâlâ satışta. Bu, alıcının kararını değiştiriyor: tamamlanmış bir konut, oturma odasındaki ışıktan pencerelerdeki manzaraya kadar olduğu gibi görülebiliyor ve beklenecek bir inşaat süresi yok.',
+          '## Denize dönük sekiz blok',
+          'Vaziyet planında A’dan H’ye harflendirilen üç katlı sekiz blok denize bakacak şekilde konumlanıyor ve alanın %75’i peyzaja ayrılmış. Su öğeleri ve zengin bitki örtüsü yeşili ve maviyi gündelik hayatın merkezine taşıyor; bloklar arasında yürüyüş yolları ve oturma alanları, deniz tarafında ise bir çocuk oyun alanı bulunuyor. Yaklaşık 10.000 m² inşaat alanı tüm araziye yayılıyor; bu da yerleşkeyi alçak ve ferah tutuyor.',
+          'Geniş pencereler kesintisiz deniz manzarasına açılıyor; seçkin malzemeler, modern mutfaklar ve özenle tasarlanmış banyolar sade ve zarif tasarımı tamamlıyor.',
+          '## Üç konut tipi',
+          'Projede üç konut tipi var. Bahçe katı 3+1 daireler 146,35 m² brüt ve özel zemin terasıyla geliyor. Üst kat 3+1 daireler 137,30 m² brüt. Geniş 5+2 dubleksler ise 247,65 m² brüt alan sunuyor. Her konutta giyinme odası, ebeveyn banyosu ve çamaşır odası planlanmış. Bahçe katı konutları açık alanı zemin seviyesine taşırken dubleksler kalabalık aileler için en geniş alanı sunuyor.',
+          'Sakinler kadın ve erkekler için ayrı kapalı havuzlar, fitness merkezi, sauna ve Türk hamamından yararlanıyor; kapalı otopark, 7/24 güvenlik, kamera sistemi, yedek jeneratör ve iç temizlik de ortak hizmetler arasında.',
+          'Lotus Yapı Proje, aynı ilçedeki villa projesi Lotus Manzara Güzelce’nin ve Beylikdüzü’ndeki Lotus Yaşam, Lotus Koru 1, Lotus Koru 2 ve Lotus Manzara’nın da geliştiricisi; HADARA Real Estate tüm bu projeleri pazarlama ortağı olarak sunuyor. Lotus Yalı, aralarında doğrudan suyun kıyısında inşa edilen proje.',
+          '## Konum ve ziyaret',
+          'Adres Büyükçekmece, Mimarsinan Mahallesi, İnönü 2 Caddesi. Mimar Sinan Yat Limanı ve Büyükçekmece Devlet Hastanesi yakında; Kıyı İstanbul Marina, Batı İstanbul Marina, MarmaraPark AVM ve Metrobüs hattıyla E-5 karayolu da yakın mesafede. Konutlar tamamlandığı için yurt dışındaki alıcılar onları olduğu gibi görebilir: HADARA Real Estate ile [özel bir video tur](/video-tour), İstanbul ziyaretinden önce iyi bir ilk adım. Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('lotus-yali-from-sea'),
+        imageAlt: 'Büyükçekmece kıyısında denizden görünen Lotus Yalı',
+        imageCredit: credit.lotus.tr,
+        facts: [
+          ['48 konut', 'Sekiz blokta 3+1 daireler ve 5+2 dubleksler'],
+          ['%75', '8.600 m² arazinin peyzaj alanı'],
+          ['Haziran 2025', 'Tamamlandı, oturuma hazır'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-yali-coast'),
+            alt: 'Büyükçekmece kıyısında Lotus Yalı’nın havadan görünümü',
+          },
+          {
+            src: image('lotus-yali-site-plan'),
+            alt: 'Deniz kenarında A’dan H’ye blokları gösteren Lotus Yalı vaziyet planı',
+          },
+        ],
+        cta: {
+          title: 'Lotus Yalı’yı keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: lotusYaliPage(false),
         },
       },
     },

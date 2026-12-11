@@ -83,6 +83,9 @@ Further insights visuals (2026-09-26), unmodified unless noted:
 | `lotus-manzara-beylikduzu-sea.jpg`         | İkinci BYHADARA `lotus-manzara-beylikduzu/aerial-sea-view.jpg` (commit `6bb1fbe`, 2026-12-02; from the developer's page)                | Lotus Yapı Proje             |
 | `lotus-manzara-beylikduzu-twin-villas.jpg` | İkinci BYHADARA `lotus-manzara-beylikduzu/twin-villas.jpg` (commit `6bb1fbe`, 2026-12-02; from the developer's page)                    | Lotus Yapı Proje             |
 | `lotus-manzara-beylikduzu-living.jpg`      | İkinci BYHADARA `lotus-manzara-beylikduzu/living-room.jpg` (commit `6bb1fbe`, 2026-12-02; from the developer's page)                    | Lotus Yapı Proje             |
+| `lotus-yali-from-sea.jpg`                  | İkinci BYHADARA `lotus-yali/view-from-sea.jpg` (commit `0b8e156`, 2026-11-13; from the developer's page)                                | Lotus Yapı Proje             |
+| `lotus-yali-coast.jpg`                     | İkinci BYHADARA `lotus-yali/aerial-sea-view.jpg` (commit `0b8e156`, 2026-11-13; from the developer's page)                              | Lotus Yapı Proje             |
+| `lotus-yali-site-plan.jpg`                 | İkinci BYHADARA `lotus-yali/site-plan.jpg` (commit `0b8e156`, 2026-11-13; from the developer's page)                                    | Lotus Yapı Proje             |
 
 Hospitality guide visuals (2026-10-08), from the HADARA Hospitality repository's product photos
 (`public/assets/products/`, commit `3709ecc`). They come from the owner's Drive photo set of
