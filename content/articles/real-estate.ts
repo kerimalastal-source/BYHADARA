@@ -27,6 +27,7 @@ const vadiPanoramaPage = (arabic: boolean) => projectPage('vadi-panorama', arabi
 const casabluVadiPage = (arabic: boolean) => projectPage('casablu-vadi', arabic);
 const lotusManzaraPage = (arabic: boolean) => projectPage('lotus-manzara-beylikduzu', arabic);
 const lotusYaliPage = (arabic: boolean) => projectPage('lotus-yali', arabic);
+const projectsPage = (arabic: boolean) => `${site.realEstate}${arabic ? '/ar' : ''}/projects`;
 const credit = {
   hadara: {
     en: 'Photograph: HADARA Real Estate.',
@@ -1093,9 +1094,9 @@ export const realEstate: Article[] = [
       },
       tr: {
         title: 'Büyükyalı: Kazlıçeşme sahilinde yeni bir deniz mahallesi',
-        seoTitle: 'Büyükyalı Zeytinburnu konutları',
+        seoTitle: 'Büyükyalı Zeytinburnu: daire ve Fişekhane loft',
         description:
-          'Zeytinburnu’nda Büyükyalı: 111.000 m² sahil arazisinde 15 blokta 1.540 konut, tarihi Fişekhane’de loftlar, FENDI Casa bloğu ve sahile uzanan sakinlere özel köprü.',
+          'Zeytinburnu’nda Büyükyalı sitesi: 15 blokta 1.540 konut, satılık daireler, tarihi Fişekhane’de loftlar, FENDI Casa bloğu ve sahile uzanan sakinlere özel köprü.',
         body: [
           '[Büyükyalı](/projects/buyukyali), Zeytinburnu’nda Kazlıçeşme sahilinde, İstanbul’un tarihi surlarının denize açıldığı Boğaz girişinde yükseliyor. [Emlak Konut GYO](/blog/emlak-konut-vs-toki) güvencesiyle Özak GYO, Ziylan Gayrimenkul ve Yenigün İnşaat ortaklığı tarafından inşa edilen proje, tek bir yapı olarak değil, yeni bir deniz mahallesi olarak tasarlandı; geliştirici onu Kazlıçeşme sahilinde İstanbul’un yeni deniz mahallesi olarak tanımlıyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
           'Uluslararası mimarlık ofisi Chapman Taylor’ın imzasını taşıyan vaziyet planı trafiği yerin altına alıyor ve yüzeyi yaya meydanlarına, avlulara ve bahçelere bırakıyor; böylece sakinler mahallede arabalardan uzak, yürüyerek dolaşıyor. 100 yaşını aşkın anıt ağaçlar yerlerinde korundu. Büyükyalı’da 2019’dan bu yana yaşanıyor.',
@@ -1373,9 +1374,9 @@ export const realEstate: Article[] = [
       },
       tr: {
         title: 'Vadi Panorama: Başakşehir’de yeşil bir vadide daire ve villalar',
-        seoTitle: 'Vadi Panorama Başakşehir konutları',
+        seoTitle: 'Vadi Panorama Evleri Başakşehir: daire ve villa',
         description:
-          'Emlak Konut güvencesiyle Başakşehir’de Vadi Panorama: bahçeli 12 müstakil villa dahil 2+1’den 5+1’e 268 konut; teslim Aralık 2028’de planlanıyor.',
+          'Başakşehir’de Vadi Panorama Evleri, Emlak Konut güvencesiyle: bahçeli 12 müstakil villa dahil 2+1’den 5+1’e 268 konut; teslim Aralık 2028’de planlanıyor.',
         body: [
           'Vadi Panorama, [Başakşehir’de](/blog/basaksehir-district-guide) yeşil bir vadide, Kayaşehir Millet Bahçesi ile Şamlar Tabiat Parkı arasında, bir yanda İstanbul’un kuzey ormanları, diğer yanda şehir olacak şekilde yükseliyor. Proje Emlak Konut güvencesiyle, Binbay ve Enam iş birliğiyle inşa ediliyor. BYHADARA Group şirketlerinden HADARA Real Estate projenin pazarlama ortağıdır.',
           '[Emlak Konut](/blog/emlak-konut-vs-toki), ana hissedarı Türkiye’nin kamu konut idaresi TOKİ olan, borsada işlem gören bir gayrimenkul yatırım şirketidir. Geliştirici projeyi tek cümleyle özetliyor: Başakşehir’de, Emlak Konut güvencesiyle yeşil bir vadi.',
@@ -1833,6 +1834,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: lotusYaliPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'lotus-projects-beylikduzu',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-12',
+    company: 'real-estate',
+    related: ['beylikduzu-living', 'lotus-koru-2', 'lotus-manzara-beylikduzu'],
+    translations: {
+      en: {
+        title: 'Lotus projects in Beylikdüzü: Lotus Yaşam, Koru, Manzara and İstanbul',
+        seoTitle: 'Lotus projects in Beylikdüzü, Istanbul',
+        description:
+          'Lotus Yapı Proje’s projects in Beylikdüzü side by side: Lotus İstanbul, Koru 1 and Koru 2, Lotus Manzara, Lotus Yaşam and Diamond Marin, sold, ready or new.',
+        body: [
+          '[Beylikdüzü](/blog/beylikduzu-district-guide), on the western side of Istanbul, is home to most of the Lotus Yapı Proje projects that HADARA Real Estate presents. Its projects there range from a mixed-use landmark and two large garden communities to a small enclave of villas and two new launches, and several can still be bought, ready or off-plan. HADARA Real Estate, a BYHADARA Group company, is the marketing partner of these projects. This guide sets them side by side.',
+          '## Completed and sold out',
+          'Lotus İstanbul is a mixed-use development of 102 offices, 62 apartments and 47 shops in three blocks of 11 floors. It was built on 6,800 m² of land, with around 35,200 m² of construction, between February 2021 and December 2023, and it is complete and fully sold.',
+          'Lotus Koru 1, built between 2022 and 2024, brought 144 apartments and 27 shops in ten blocks of five floors, with about 33,000 m² of construction and 13,500 m² of green space and park. It is sold out as well.',
+          '## Ready to move in, with homes available',
+          'Lotus Koru 2 shares a name with Koru 1 but is a separate project beside it. On a 15,005 m² plot it has 10,500 m² of landscaped green space, with a 7,000 m² public park directly in front, and 204 apartments in 13 blocks of five floors, around 40,000 m² of construction in all. Completed between 2023 and 2025, it is ready to move in, with apartments still available.',
+          'Lotus Manzara Beylikdüzü is the smallest of them: just 16 villas on 5,600 m². Eight detached type A villas offer 322.15 m² gross with 247 m² gardens, and eight twin type B villas 303.40 m² with 178 m² gardens. Each is a 5+2 over three levels with a sea-view terrace and a covered garage for two cars. It was completed in 2023, and villas are still available.',
+          '## New launches',
+          'Lotus Yaşam brings together 308 homes and 82 street shops in 18 blocks on 21,000 m², around landscaped courtyards with a children’s playground, a sports court and a walking track. Homes range from 2+1 of about 100 to 109 m² to 3+1 of 134 to 167 m² and 4+1 of 194 to 197 m² gross. It sits in Beylikdüzü’s private schools district near the Yaşam Vadisi park, offers flexible instalment plans, and may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions. The developer schedules delivery for June 2028.',
+          'Diamond Marin is a joint project of Yıltaş, active in construction for more than 40 years, and Lotus Yapı: 58 homes in two blocks, all 3+1 of 117.60 to 143.08 m² gross, with an outdoor pool, a fitness centre and sea views. Delivery is scheduled for the end of 2027.',
+          'The choice comes down to timing and type: a ready apartment at Lotus Koru 2, a villa with its own garden at Lotus Manzara, or a home in Lotus Yaşam or Diamond Marin while they are being built. Floor plans, availability and viewing requests for each project are on the HADARA Real Estate website.',
+        ],
+        image: image('lotus-yasam-aerial'),
+        imageAlt: 'Lotus Yaşam blocks and courtyards in Beylikdüzü from above',
+        imageCredit: credit.lotus.en,
+        facts: [
+          ['6 projects', 'By Lotus Yapı Proje in Beylikdüzü, one with Yıltaş'],
+          ['2 ready', 'Lotus Koru 2 and Lotus Manzara, homes available'],
+          ['2 new', 'Lotus Yaşam (2028) and Diamond Marin (2027)'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-koru-2-aerial'),
+            alt: 'Lotus Koru 2 blocks and landscaped grounds from above',
+          },
+          {
+            src: image('lotus-manzara-beylikduzu-twin-villas'),
+            alt: 'Twin villas with garden terraces at Lotus Manzara Beylikdüzü',
+          },
+        ],
+        cta: {
+          title: 'See the projects',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the projects',
+          href: projectsPage(false),
+        },
+      },
+      ar: {
+        title: 'مشاريع لوتس في بيليكدوزو: لوتس ياشام وكورو ومانزارا وإسطنبول',
+        seoTitle: 'مشاريع لوتس في بيليكدوزو بإسطنبول',
+        description:
+          'مشاريع لوتس يابي بروجي في بيليكدوزو جنباً إلى جنب: لوتس إسطنبول وكورو 1 وكورو 2 ولوتس مانزارا ولوتس ياشام ودايموند مارين، المباعة والجاهزة والجديدة.',
+        body: [
+          '[بيليكدوزو](/blog/beylikduzu-district-guide)، في الجهة الغربية من إسطنبول، تضم معظم مشاريع لوتس يابي بروجي التي تقدّمها حضارة العقارية. وتتنوّع مشاريعها هناك بين مجمّع متعدد الاستخدامات، ومجمّعين سكنيين كبيرين تحيط بهما الحدائق، ومجمّع صغير من الفلل، ومشروعين جديدين، ولا يزال شراء عدد منها ممكناً، جاهزاً أو على المخطط. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي الشريك التسويقي لهذه المشاريع. ويضعها هذا الدليل جنباً إلى جنب.',
+          '## مكتملة ومباعة بالكامل',
+          'لوتس إسطنبول مجمّع متعدد الاستخدامات يضم 102 مكتب و62 شقة و47 محلاً تجارياً في ثلاثة مبانٍ من 11 طابقاً. شُيّد على أرض مساحتها 6,800 م² بمساحة بناء نحو 35,200 م² بين فبراير 2021 وديسمبر 2023، وهو مكتمل ومباع بالكامل.',
+          'أما لوتس كورو 1، الذي شُيّد بين 2022 و2024، فقدّم 144 شقة و27 محلاً تجارياً في عشرة مبانٍ من خمسة طوابق، بمساحة بناء نحو 33,000 م² و13,500 م² من المساحات الخضراء والحديقة العامة. وقد بيع بالكامل أيضاً.',
+          '## جاهزة للسكن مع وحدات متاحة',
+          'يشترك لوتس كورو 2 في الاسم مع كورو 1، لكنه مشروع مستقل بجواره. فعلى أرض مساحتها 15,005 م² يضم 10,500 م² من المساحات الخضراء المنسّقة، وأمامه مباشرة حديقة عامة مساحتها 7,000 م²، و204 شقق في 13 مبنى من خمسة طوابق، بمساحة بناء إجمالية نحو 40,000 م². اكتمل بين 2023 و2025، وهو جاهز للسكن، ولا تزال فيه شقق متاحة.',
+          'ولوتس مانزارا بيليكدوزو أصغرها: 16 فيلا فقط على مساحة 5,600 م². ثماني فلل مستقلة من النوع A بمساحة إجمالية 322.15 م² وحدائق مساحتها 247 م²، وثماني فلل توأم من النوع B بمساحة 303.40 م² وحدائق مساحتها 178 م². وكل فيلا بنظام 5+2 على ثلاثة طوابق، مع تراس بإطلالة بحرية ومرآب مغلق لسيارتين. اكتمل المشروع عام 2023، ولا تزال فيه فلل متاحة.',
+          '## مشاريع جديدة',
+          'يجمع لوتس ياشام 308 مساكن و82 محلاً على الشارع في 18 مبنى على أرض مساحتها 21,000 م²، حول ساحات منسّقة فيها منطقة لعب للأطفال وملعب رياضي ومسار للمشي. وتتراوح المساكن بين شقق 2+1 بمساحة بين 100 و109 م² تقريباً، وشقق 3+1 بين 134 و167 م²، وشقق 4+1 بين 194 و197 م² إجمالية. ويقع في حي المدارس الخاصة في بيليكدوزو قرب متنزّه وادي الحياة، ويقدّم خطط تقسيط مرنة، وقد يكون مؤهلاً للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج. ويحدّد المطوّر موعد التسليم في يونيو 2028.',
+          'ودايموند مارين مشروع مشترك بين شركة يلتاش، العاملة في البناء منذ أكثر من 40 عاماً، ولوتس يابي: 58 مسكناً في مبنيين، كلها 3+1 بمساحة إجمالية بين 117.60 و143.08 م²، مع مسبح خارجي وصالة رياضية وإطلالات بحرية. والتسليم مقرّر في نهاية 2027.',
+          'ويتوقف الاختيار على التوقيت ونوع المسكن: شقة جاهزة في لوتس كورو 2، أو فيلا بحديقتها الخاصة في لوتس مانزارا، أو مسكن في لوتس ياشام أو دايموند مارين خلال فترة البناء. والمخططات والوحدات المتاحة وطلبات المعاينة لكل مشروع على موقع حضارة العقارية.',
+        ],
+        image: image('lotus-yasam-aerial'),
+        imageAlt: 'مباني لوتس ياشام وساحاته في بيليكدوزو من الأعلى',
+        imageCredit: credit.lotus.ar,
+        facts: [
+          ['6 مشاريع', 'للوتس يابي بروجي في بيليكدوزو، أحدها مع يلتاش'],
+          ['2 جاهزان', 'لوتس كورو 2 ولوتس مانزارا، مع وحدات متاحة'],
+          ['2 جديدان', 'لوتس ياشام (2028) ودايموند مارين (2027)'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-koru-2-aerial'),
+            alt: 'مباني لوتس كورو 2 وحدائقه المنسّقة من الأعلى',
+          },
+          {
+            src: image('lotus-manzara-beylikduzu-twin-villas'),
+            alt: 'فلل توأم مع تراسات الحديقة في لوتس مانزارا بيليكدوزو',
+          },
+        ],
+        cta: {
+          title: 'تصفّح المشاريع',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشاريع',
+          href: projectsPage(true),
+        },
+      },
+      tr: {
+        title: 'Beylikdüzü’ndeki Lotus projeleri: Lotus Yaşam, Koru, Manzara ve İstanbul',
+        seoTitle: 'Lotus Beylikdüzü projeleri: Yaşam, Koru, Manzara',
+        description:
+          'Lotus Yapı Proje’nin Beylikdüzü’ndeki projeleri yan yana: Lotus İstanbul, Koru 1 ve Koru 2, Lotus Manzara, Lotus Yaşam ve Diamond Marin; satılan, hazır ve yeni.',
+        body: [
+          'İstanbul’un batısındaki [Beylikdüzü](/blog/beylikduzu-district-guide), HADARA Real Estate’in sunduğu Lotus Yapı Proje projelerinin çoğuna ev sahipliği yapıyor. Buradaki projeleri karma kullanımlı bir yapıdan, bahçeler içinde iki büyük yerleşkeye, küçük bir villa yerleşkesine ve iki yeni projeye uzanıyor; birçoğu hâlâ hazır ya da projeden satın alınabiliyor. Bu projelerin pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate. Bu rehber onları yan yana koyuyor.',
+          '## Tamamlanan ve satışı biten projeler',
+          'Lotus İstanbul, 11 katlı üç blokta 102 ofis, 62 daire ve 47 dükkândan oluşan karma kullanımlı bir proje. 6.800 m² arazi üzerinde, yaklaşık 35.200 m² inşaat alanıyla Şubat 2021 ile Aralık 2023 arasında inşa edildi; tamamlandı ve tümü satıldı.',
+          '2022–2024 arasında inşa edilen Lotus Koru 1, beş katlı on blokta 144 daire ve 27 dükkân sundu; yaklaşık 33.000 m² inşaat alanı ve 13.500 m² yeşil alan ile parkı var. Onun da satışı tamamlandı.',
+          '## Oturuma hazır, satılık konutu olanlar',
+          'Lotus Koru 2’nin adı Koru 1’e benzese de yanındaki ayrı bir proje. 15.005 m² arsada 10.500 m² peyzajlı yeşil alan, hemen önünde 7.000 m² kamu parkı ve beş katlı 13 blokta 204 daire bulunuyor; toplam inşaat alanı yaklaşık 40.000 m². 2023–2025 arasında tamamlanan proje oturuma hazır ve satılık daireleri var.',
+          'Lotus Manzara Beylikdüzü aralarında en küçüğü: 5.600 m² üzerinde yalnızca 16 villa. Sekiz müstakil A tipi villa 322,15 m² brüt alan ve 247 m² bahçe, sekiz ikiz B tipi villa ise 303,40 m² ve 178 m² bahçe sunuyor. Her biri deniz manzaralı terası ve iki araçlık kapalı garajı olan üç katlı bir 5+2. 2023’te tamamlandı ve satılık villaları var.',
+          '## Yeni projeler',
+          'Lotus Yaşam, 21.000 m² arazide 18 blokta 308 konut ve 82 cadde dükkânını; çocuk oyun alanı, spor sahası ve yürüyüş parkuru olan peyzajlı avlular çevresinde bir araya getiriyor. Konutlar yaklaşık 100–109 m² 2+1’den 134–167 m² 3+1’e ve 194–197 m² brüt 4+1’e uzanıyor. Beylikdüzü’nün özel okullar bölgesinde, Yaşam Vadisi’ne yakın; esnek taksit seçenekleri sunuyor ve program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir. Geliştiricinin planladığı teslim Haziran 2028.',
+          'Diamond Marin, inşaatta 40 yılı aşkın deneyime sahip Yıltaş ile Lotus Yapı’nın ortak projesi: iki blokta, tamamı 117,60–143,08 m² brüt 3+1 olan 58 konut; açık yüzme havuzu, fitness merkezi ve deniz manzarası. Teslim 2027 sonunda planlanıyor.',
+          'Seçim zamanlamaya ve konut tipine bağlı: Lotus Koru 2’de hazır bir daire, Lotus Manzara’da kendi bahçesi olan bir villa ya da inşaat sürerken Lotus Yaşam veya Diamond Marin’de bir konut. Her projenin kat planları, satılık birimleri ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('lotus-yasam-aerial'),
+        imageAlt: 'Yukarıdan Beylikdüzü’nde Lotus Yaşam blokları ve avluları',
+        imageCredit: credit.lotus.tr,
+        facts: [
+          ['6 proje', 'Lotus Yapı Proje’nin Beylikdüzü projeleri, biri Yıltaş ile'],
+          ['2 hazır', 'Lotus Koru 2 ve Lotus Manzara, satılık konutlarla'],
+          ['2 yeni', 'Lotus Yaşam (2028) ve Diamond Marin (2027)'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-koru-2-aerial'),
+            alt: 'Yukarıdan Lotus Koru 2 blokları ve peyzajlı alanları',
+          },
+          {
+            src: image('lotus-manzara-beylikduzu-twin-villas'),
+            alt: 'Lotus Manzara Beylikdüzü’nde bahçe teraslı ikiz villalar',
+          },
+        ],
+        cta: {
+          title: 'Projeleri inceleyin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeleri görüntüleyin',
+          href: projectsPage(false),
         },
       },
     },

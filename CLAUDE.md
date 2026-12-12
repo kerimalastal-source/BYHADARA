@@ -4,7 +4,7 @@
 
 Corporate website of BYHADARA Group (Istanbul), the parent group of HADARA Real Estate and
 HADARA Hospitality. The owner communicates in Arabic; reply to them in Arabic and keep this
-file's prose in English so it stays easy to scan. Last updated 2026-11-22 (evening).
+file's prose in English so it stays easy to scan. Last updated 2026-12-12.
 
 ## Standing instructions from the owner
 
@@ -555,6 +555,19 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
   it). Links report: Yandex Maps listings of "HADARA Real Estate" (org 77582296707) link to
   byhadara.com; the owner was advised to point them to hadararealestate.com.
 
+  **Fifth export (Performance and Generative AI features, to 10 Dec, received 2026-12-12)**:
+  2,925 impressions, 56 clicks over three months. Impressions per day 12.9 (5–24 Nov) → 68
+  (25–30 Nov) → **125 (1–10 Dec)**, 13 clicks in those 10 days, position about 9. Turkish pages
+  1,854 of 2,925 impressions and 38 of 56 clicks; Türkiye 48 clicks. The weekday articles already
+  show (tr Sea Pearl 185, Büyükyalı 156, Vadi Panorama 128 with 2 clicks). Generative AI
+  features: 332 impressions, 10 clicks (home page and the Turkish Lotus Yaşam article). Gaps:
+  "lotus koru 2" 108 at position 10 (title changed 2 Dec, wait), "vadi panorama evleri" (43),
+  "fişekhane loft" (19), and searches for the developer ("lotus inşaat/beylikdüzü/evleri", about
+  75). So the same day (owner's word): Turkish search titles of Vadi Panorama ("Vadi Panorama
+  Evleri Başakşehir") and Büyükyalı ("daire ve Fişekhane loft"), and a guide to the Lotus
+  projects in Beylikdüzü (`lotus-projects-beylikduzu`, facts from İkinci BYHADARA's
+  `projects.ts`/`projectsData`, images already on the site). Coverage export still to come.
+
 - **IndexNow** (2026-10-08, owner's request, same design as HADARA Hospitality and HADARA Real
   Estate): after every production build, new or changed pages go to Bing, Yandex and the other
   IndexNow engines (one call to `api.indexnow.org`). **Google does not use IndexNow**; for Google
@@ -726,3 +739,6 @@ file's prose in English so it stays easy to scan. Last updated 2026-11-22 (eveni
 - PR #74: search titles from the fourth Search Console export. PR #75: last Wix 404 redirected.
 - PR #76: links inside real estate articles and under HADARA Real Estate's card.
 - PR #77: the real estate site's second list of pages to link, in five more articles.
+- PRs #78–#84: weekday articles (bathrobes and slippers, Vadi Panorama, CasaBlu Vadi, pool and beach towels, Lotus
+  Manzara Beylikdüzü, private label textiles, Lotus Yalı).
+- PR #85: fifth Search Console export: Turkish titles of Vadi Panorama and Büyükyalı, Lotus guide.
