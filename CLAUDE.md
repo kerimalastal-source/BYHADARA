@@ -566,7 +566,12 @@ file's prose in English so it stays easy to scan. Last updated 2026-12-12.
   75). So the same day (owner's word): Turkish search titles of Vadi Panorama ("Vadi Panorama
   Evleri Başakşehir") and Büyükyalı ("daire ve Fişekhane loft"), and a guide to the Lotus
   projects in Beylikdüzü (`lotus-projects-beylikduzu`, facts from İkinci BYHADARA's
-  `projects.ts`/`projectsData`, images already on the site). Coverage export still to come.
+  `projects.ts`/`projectsData`, images already on the site). Coverage summary of the same day
+  (to 7 Dec, no drilldowns): indexed pages 106 (17 Nov) → 113 (24 Nov) → 128 (1 Dec) → **132**
+  (5 Dec), not indexed 138. Reasons: redirects 80 (normal), crawled-not-indexed 39 (old Wix
+  addresses, as in the 2 Dec drilldown), 404 8 and discovered-not-indexed 6 and duplicates 5
+  (validation started for all three). Next check: whether the Turkish pages and weekday articles
+  keep lifting the indexed count past 132.
 
 - **IndexNow** (2026-10-08, owner's request, same design as HADARA Hospitality and HADARA Real
   Estate): after every production build, new or changed pages go to Bing, Yandex and the other
