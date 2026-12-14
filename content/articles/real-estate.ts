@@ -27,6 +27,7 @@ const vadiPanoramaPage = (arabic: boolean) => projectPage('vadi-panorama', arabi
 const casabluVadiPage = (arabic: boolean) => projectPage('casablu-vadi', arabic);
 const lotusManzaraPage = (arabic: boolean) => projectPage('lotus-manzara-beylikduzu', arabic);
 const lotusYaliPage = (arabic: boolean) => projectPage('lotus-yali', arabic);
+const lotusGuzelcePage = (arabic: boolean) => projectPage('lotus-manzara-guzelce', arabic);
 const projectsPage = (arabic: boolean) => `${site.realEstate}${arabic ? '/ar' : ''}/projects`;
 const credit = {
   hadara: {
@@ -53,6 +54,11 @@ const credit = {
     en: 'Architectural visualisation: Kiler GYO.',
     ar: 'تصميم معماري: Kiler GYO.',
     tr: 'Mimari görselleştirme: Kiler GYO.',
+  },
+  hadaraSite: {
+    en: 'Photograph of the completed villas: HADARA Real Estate website.',
+    ar: 'صورة الفلل المكتملة: موقع حضارة العقارية.',
+    tr: 'Tamamlanan villaların fotoğrafı: HADARA Real Estate web sitesi.',
   },
   mutlu: {
     en: 'Architectural visualisation: Mutlu İnşaat.',
@@ -1974,6 +1980,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeleri görüntüleyin',
           href: projectsPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'lotus-manzara-guzelce',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-14',
+    company: 'real-estate',
+    related: ['lotus-manzara-guzelce', 'lotus-yali', 'marmara-haven-villa'],
+    translations: {
+      en: {
+        title: 'Lotus Manzara Güzelce: 32 completed villas between the forest and the sea',
+        seoTitle: 'Lotus Manzara Güzelce villas, Büyükçekmece',
+        description:
+          'Lotus Manzara Güzelce in Büyükçekmece: 32 detached 6+2 villas of 343 m² on 12,855 m², with sea-view terraces, gardens and garages, completed in December 2025.',
+        body: [
+          'Lotus Manzara Güzelce is an enclave of just 32 detached villas on 12,855 m² in Güzelce, a coastal neighbourhood of [Büyükçekmece](/blog/buyukcekmece-district-guide) on the western edge of Istanbul. It was developed by Lotus Yapı Proje for year-round living between green woodland and the Sea of Marmara, and HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'The developer describes it as an escape from the city today and the heart of life tomorrow. Built between October 2023 and December 2025, with around 12,000 m² of construction, the project is complete and ready to move in, and a selection of villas is still available for sale. For a buyer, that changes the decision: a finished villa can be seen as it stands, from the light in the living room to the view from the terrace, with no construction period to wait through.',
+          '## One villa type, planned for families',
+          'Every villa follows the same plan: a 6+2, meaning six rooms and two living rooms in Turkish listings, over three levels, with 343.15 m² gross and 298.43 m² net. Each has a sea-view terrace, a garden terrace, a private landscaped garden and a covered garage for two cars, so outdoor space and parking belong to the home itself.',
+          'Interiors are defined by generous glazing, refined materials and ergonomic plans, from open living spaces to a master suite with its own dressing room. The photographs of the finished villas show stone-clad lower floors, lawns behind low fences and paved lanes running between the rows of homes. The developer’s visualisations add a kitchen and dining area, an entrance with a staircase rising through the three levels, and a masterplan of the villas set among trees.',
+          '## Shared facilities and services',
+          'Residents share a fitness studio, a sauna and a Turkish bath. Security and camera systems cover the enclave around the clock, a backup generator keeps the villas running during power cuts, and the services include interior cleaning and the care of the landscaped gardens.',
+          'Lotus Yapı Proje also built Lotus Manzara in Beylikdüzü, a smaller enclave of 16 villas, and Lotus Yalı on the Büyükçekmece seafront, both presented by HADARA Real Estate as their marketing partner. Of the two Lotus villa projects that HADARA Real Estate presents, Lotus Manzara Güzelce is the larger, with twice as many homes as its Beylikdüzü sister. Each Güzelce villa is also bigger, at 343.15 m² gross against 303.40 to 322.15 m² in Beylikdüzü.',
+          '## Location and visiting',
+          'The address is Hukukçular Caddesi in Güzelce, Büyükçekmece. Güzelce Marina and the coastline are moments away, as are the area’s parks, with Mimar Sinan Yacht Harbour, Büyükçekmece State Hospital and the E-5 highway close by.',
+          'Because the villas are finished, buyers abroad can see them as they stand: a [private video tour](/video-tour) with HADARA Real Estate is a good first step before a visit to Istanbul, and the visit can then be planned around the villas still available. Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+        ],
+        image: image('lotus-manzara-guzelce-villas'),
+        imageAlt: 'Completed villas of Lotus Manzara Güzelce from above, with their gardens',
+        imageCredit: credit.hadaraSite.en,
+        facts: [
+          ['32 villas', 'Detached, 6+2 over three levels'],
+          ['343 m²', 'Gross per villa, 298 m² net'],
+          ['Dec 2025', 'Completed and ready to move in'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-manzara-guzelce-garden-lane'),
+            alt: 'Lotus Manzara Güzelce villas with private gardens along a paved lane',
+          },
+          {
+            src: image('lotus-manzara-guzelce-villa-row'),
+            alt: 'Row of completed villas at Lotus Manzara Güzelce',
+          },
+        ],
+        cta: {
+          title: 'Discover Lotus Manzara Güzelce',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: lotusGuzelcePage(false),
+        },
+      },
+      ar: {
+        title: 'لوتس مانزارا غوزلجه: 32 فيلا مكتملة بين الغابة والبحر',
+        seoTitle: 'فلل لوتس مانزارا غوزلجه في بيوكجكمجة',
+        description:
+          'لوتس مانزارا غوزلجه في بيوكجكمجة: 32 فيلا مستقلة بنظام 6+2 ومساحة 343 م² على أرض 12,855 م²، بتراسات بحرية وحدائق ومرائب، واكتمل في ديسمبر 2025.',
+        body: [
+          'لوتس مانزارا غوزلجه (Lotus Manzara Güzelce) مجمّع يضم 32 فيلا مستقلة فقط على مساحة 12,855 م² في غوزلجه، الحي الساحلي في [بيوكجكمجة](/blog/buyukcekmece-district-guide) عند الطرف الغربي لإسطنبول. طوّرته شركة لوتس يابي بروجي لحياة تمتد طوال العام بين الطبيعة الخضراء وبحر مرمرة، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'ويصفه المطوّر بأنه ملاذ من صخب المدينة اليوم وفي قلب الحياة غداً. شُيّد بين أكتوبر 2023 وديسمبر 2025 بمساحة بناء نحو 12,000 م²، والمشروع مكتمل وجاهز للسكن، ولا يزال عدد من فلله متاحاً للبيع. وهذا يغيّر قرار المشتري: فالفيلا المكتملة تُرى كما هي، من الضوء في غرفة المعيشة إلى الإطلالة من التراس، من دون فترة بناء يُنتظر انقضاؤها.',
+          '## نوع واحد من الفلل مخطّط للعائلات',
+          'تتبع كل الفلل مخططاً واحداً: فيلا 6+2، أي ست غرف وصالتان بحسب التسمية التركية، على ثلاثة طوابق، بمساحة إجمالية 343.15 م² وصافية 298.43 م². ولكل منها تراس بإطلالة بحرية، وتراس حديقة، وحديقة خاصة منسّقة، ومرآب مغلق لسيارتين، فتكون المساحة الخارجية ومكان السيارات جزءاً من المنزل نفسه.',
+          'وتتميّز التصاميم الداخلية بواجهات زجاجية واسعة وخامات راقية ومخططات عملية مريحة، من مساحات المعيشة المفتوحة إلى جناح النوم الرئيسي مع غرفة ملابس خاصة. وتُظهر صور الفلل المكتملة طوابق سفلية مكسوّة بالحجر، ومسطحات خضراء خلف أسوار منخفضة، وممرات مرصوفة بين صفوف المنازل. وتضيف تصاميم المطوّر مطبخاً ومنطقة طعام، ومدخلاً يرتفع منه درج عبر الطوابق الثلاثة، ومخططاً عاماً للفلل بين الأشجار.',
+          '## المرافق والخدمات المشتركة',
+          'يتشارك السكان صالة رياضية وساونا وحمّاماً تركياً. وتغطي أنظمة الأمن والكاميرات المجمّع على مدار الساعة، ويُبقي مولّد كهربائي احتياطي الفلل في عمل عند انقطاع التيار، وتشمل الخدمات النظافة الداخلية والعناية بالحدائق المنسّقة.',
+          'وشيّدت لوتس يابي بروجي أيضاً لوتس مانزارا في بيليكدوزو، وهو مجمّع أصغر من 16 فيلا، ولوتس يالي على شاطئ بيوكجكمجة، وكلاهما تقدّمه حضارة العقارية بصفتها شريكه التسويقي. ومن بين مشروعَي الفلل اللذين تقدّمهما حضارة العقارية للوتس، فإن لوتس مانزارا غوزلجه هو الأكبر، بضعف عدد مساكن شقيقه في بيليكدوزو. وكل فيلا فيه أكبر أيضاً، بمساحة إجمالية 343.15 م² مقابل مساحة بين 303.40 و322.15 م² في بيليكدوزو.',
+          '## الموقع والمعاينة',
+          'يقع المشروع في شارع حقوقجولار بحي غوزلجه في بيوكجكمجة. وتبعد مارينا غوزلجه والساحل دقائق قليلة، وكذلك حدائق المنطقة، فيما يقع ميناء معمار سنان لليخوت ومستشفى بيوكجكمجة الحكومي وطريق E-5 السريع على مقربة منه.',
+          'ولأن الفلل مكتملة، يمكن للمشترين من خارج تركيا رؤيتها كما هي: [جولة فيديو خاصة](/video-tour) مع حضارة العقارية خطوة أولى مناسبة قبل زيارة إسطنبول، ثم تُخطَّط الزيارة حول الفلل التي لا تزال متاحة. والمخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+        ],
+        image: image('lotus-manzara-guzelce-villas'),
+        imageAlt: 'فلل لوتس مانزارا غوزلجه المكتملة من الأعلى مع حدائقها',
+        imageCredit: credit.hadaraSite.ar,
+        facts: [
+          ['32 فيلا', 'مستقلة، 6+2 على ثلاثة طوابق'],
+          ['343 م²', 'إجمالية لكل فيلا، و298 م² صافية'],
+          ['ديسمبر 2025', 'مكتمل وجاهز للسكن'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-manzara-guzelce-garden-lane'),
+            alt: 'فلل لوتس مانزارا غوزلجه بحدائقها الخاصة على طول ممر مرصوف',
+          },
+          {
+            src: image('lotus-manzara-guzelce-villa-row'),
+            alt: 'صف من الفلل المكتملة في لوتس مانزارا غوزلجه',
+          },
+        ],
+        cta: {
+          title: 'اكتشف لوتس مانزارا غوزلجه',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: lotusGuzelcePage(true),
+        },
+      },
+      tr: {
+        title: 'Lotus Manzara Güzelce: orman ile deniz arasında 32 tamamlanmış villa',
+        seoTitle: 'Lotus Manzara Güzelce villaları, Büyükçekmece',
+        description:
+          'Büyükçekmece’de Lotus Manzara Güzelce: 12.855 m² üzerinde 343 m²’lik 32 müstakil 6+2 villa; deniz manzaralı teras, bahçe ve garaj; Aralık 2025’te tamamlandı.',
+        body: [
+          'Lotus Manzara Güzelce, İstanbul’un batı ucunda, [Büyükçekmece’nin](/blog/buyukcekmece-district-guide) sahil mahallesi Güzelce’de 12.855 m² üzerinde yalnızca 32 müstakil villadan oluşan bir yerleşke. Lotus Yapı Proje tarafından yeşil koruluk ile Marmara Denizi arasında dört mevsim yaşam için geliştirildi; pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          'Geliştirici projeyi bugün şehirden bir kaçış, yarın ise hayatın merkezi olarak tanımlıyor. Ekim 2023 ile Aralık 2025 arasında, yaklaşık 12.000 m² inşaat alanıyla inşa edilen proje tamamlandı ve oturuma hazır; villaların bir kısmı hâlâ satışta. Bu, alıcının kararını değiştiriyor: tamamlanmış bir villa, oturma odasındaki ışıktan terastaki manzaraya kadar olduğu gibi görülebiliyor ve beklenecek bir inşaat süresi yok.',
+          '## Aileler için tek villa tipi',
+          'Tüm villalar aynı planı izliyor: üç katlı, 343,15 m² brüt ve 298,43 m² net bir 6+2. Her birinde deniz manzaralı teras, bahçe terası, peyzajlı özel bahçe ve iki araçlık kapalı garaj var; böylece açık alan ve otopark evin kendisine ait.',
+          'İç mekânlarda geniş camlar, seçkin malzemeler ve ergonomik planlar öne çıkıyor; açık yaşam alanlarından giyinme odalı ebeveyn süitine kadar. Tamamlanan villaların fotoğrafları taş kaplı alt katları, alçak çitlerin ardındaki çimenleri ve konut sıraları arasında uzanan taş döşeli yolları gösteriyor. Geliştiricinin görselleri buna mutfak ve yemek alanını, üç katı boydan boya bağlayan merdivenli girişi ve ağaçlar arasındaki villaların vaziyet planını ekliyor.',
+          '## Ortak olanaklar ve hizmetler',
+          'Sakinler fitness salonu, sauna ve Türk hamamını ortak kullanıyor. Güvenlik ve kamera sistemleri yerleşkeyi 7/24 izliyor, yedek jeneratör elektrik kesintisinde villaları çalışır tutuyor; hizmetler arasında iç temizlik ve peyzajlı bahçelerin bakımı da var.',
+          'Lotus Yapı Proje, 16 villalık daha küçük bir yerleşke olan Beylikdüzü’ndeki Lotus Manzara’yı ve Büyükçekmece sahilindeki Lotus Yalı’yı da inşa etti; HADARA Real Estate ikisini de pazarlama ortağı olarak sunuyor. HADARA Real Estate’in sunduğu iki Lotus villa projesinden büyüğü Lotus Manzara Güzelce; Beylikdüzü’ndeki kardeşinin iki katı konutu var. Her Güzelce villası da daha büyük: Beylikdüzü’ndeki 303,40–322,15 m²’ye karşılık 343,15 m² brüt.',
+          '## Konum ve ziyaret',
+          'Adres Büyükçekmece, Güzelce, Hukukçular Caddesi. Güzelce Marina ve sahil birkaç dakika uzaklıkta, bölgenin parkları da öyle; Mimar Sinan Yat Limanı, Büyükçekmece Devlet Hastanesi ve E-5 karayolu yakın mesafede.',
+          'Villalar tamamlandığı için yurt dışındaki alıcılar onları olduğu gibi görebilir: HADARA Real Estate ile [özel bir video tur](/video-tour), İstanbul ziyaretinden önce iyi bir ilk adım; ardından ziyaret hâlâ satışta olan villalara göre planlanabilir. Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('lotus-manzara-guzelce-villas'),
+        imageAlt: 'Yukarıdan bahçeleriyle Lotus Manzara Güzelce’nin tamamlanan villaları',
+        imageCredit: credit.hadaraSite.tr,
+        facts: [
+          ['32 villa', 'Müstakil, üç katlı 6+2'],
+          ['343 m²', 'Villa başına brüt, 298 m² net'],
+          ['Aralık 2025', 'Tamamlandı, oturuma hazır'],
+        ],
+        gallery: [
+          {
+            src: image('lotus-manzara-guzelce-garden-lane'),
+            alt: 'Taş döşeli yol boyunca özel bahçeli Lotus Manzara Güzelce villaları',
+          },
+          {
+            src: image('lotus-manzara-guzelce-villa-row'),
+            alt: 'Lotus Manzara Güzelce’de tamamlanan villa sırası',
+          },
+        ],
+        cta: {
+          title: 'Lotus Manzara Güzelce’yi keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: lotusGuzelcePage(false),
         },
       },
     },
