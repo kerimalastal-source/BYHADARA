@@ -520,9 +520,9 @@ file's prose in English so it stays easy to scan. Last updated 2026-12-12.
   still brought 25 of 36 page clicks and 630 of 1,462 impressions (Lotus Yaşam 300/10, Diamond
   Marin 186/9); Türkiye 29 of 35 clicks. **Turkish re-enabled the same day** (owner's word):
   compare the next export's Turkish impressions and indexed pages with these numbers. The owner
-  was asked to resubmit the sitemap and request indexing of the main Turkish articles. Reminder
-  `trig_01SvDxgAWBumiHfuJfhxezmT` (this session, 2026-12-13 10:00 Istanbul) asks for the next
-  Performance and Coverage exports with their drilldowns.
+  was asked to resubmit the sitemap and request indexing of the main Turkish articles. The next exports came on 2026-12-12 (fifth export
+  below); reminder `trig_01UwHWkexbi2XwFf8u3eYG4J` (this session, 2027-01-04 10:00 Istanbul) asks
+  for the January ones.
   Coverage summary: validation failed for redirects (63; expected, a redirect never "passes"),
   404 (11) and crawled-not-indexed (30); the drilldowns were not sent, so those URLs are
   unknown. Lotus Koru guide: en 56 impressions at position 10, ar 1 click. `/privacy-policy`
@@ -566,7 +566,12 @@ file's prose in English so it stays easy to scan. Last updated 2026-12-12.
   75). So the same day (owner's word): Turkish search titles of Vadi Panorama ("Vadi Panorama
   Evleri Başakşehir") and Büyükyalı ("daire ve Fişekhane loft"), and a guide to the Lotus
   projects in Beylikdüzü (`lotus-projects-beylikduzu`, facts from İkinci BYHADARA's
-  `projects.ts`/`projectsData`, images already on the site). Coverage export still to come.
+  `projects.ts`/`projectsData`, images already on the site). Coverage summary of the same day
+  (to 7 Dec, no drilldowns): indexed pages 106 (17 Nov) → 113 (24 Nov) → 128 (1 Dec) → **132**
+  (5 Dec), not indexed 138. Reasons: redirects 80 (normal), crawled-not-indexed 39 (old Wix
+  addresses, as in the 2 Dec drilldown), 404 8 and discovered-not-indexed 6 and duplicates 5
+  (validation started for all three). Next check: whether the Turkish pages and weekday articles
+  keep lifting the indexed count past 132.
 
 - **IndexNow** (2026-10-08, owner's request, same design as HADARA Hospitality and HADARA Real
   Estate): after every production build, new or changed pages go to Bing, Yandex and the other
@@ -641,8 +646,9 @@ file's prose in English so it stays easy to scan. Last updated 2026-12-12.
 - `pnpm build` rewrites quotes in `next-env.d.ts`; revert it with `git checkout -- next-env.d.ts`.
 - Stop the server by process name, because `pkill -f next-server` kills the invoking shell too:
   `ps -eo pid,comm | awk '$2 ~ /next-server/ {print $1}' | xargs -r kill`.
-- The sandbox cannot reach byhadara.com, byhadara.vercel.app, static.wixstatic.com or the Resend
-  API; verify live behaviour through the owner or the Vercel preview.
+- Since 2026-12-12 the session environment allows `www.byhadara.com`, `byhadara.com` and
+  `byhadara.vercel.app` (owner's word), so check live pages with `curl` after each deploy. The
+  Resend and HubSpot APIs stay blocked: verify mail and CRM through the owner.
 - **Vercel build limit** (team `hadara1` is on the free Hobby plan, limit shared with
   `kinci-byhadara`): on 2026-09-26 from 05:35 Istanbul (02:35 UTC) every deployment was refused with
   the commit status "Deployment rate limited — retry in 24 hours", so PRs #22–#24 were merged but
