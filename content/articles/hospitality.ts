@@ -182,6 +182,23 @@ const towels: Record<Locale, Cta> = {
     label: 'Havluları inceleyin',
   },
 };
+const protectors: Record<Locale, Cta> = {
+  en: {
+    title: 'Mattress and pillow protectors at HADARA Hospitality',
+    text: 'Liquid-resistant and quilted protectors and comfort toppers for hotels, with specifications and quotations.',
+    label: 'View protectors',
+  },
+  ar: {
+    title: 'واقيات المراتب والوسائد لدى حضارة للضيافة',
+    text: 'واقيات مقاومة للسوائل وأخرى مبطّنة وطبقات راحة للمراتب للفنادق، مع المواصفات وعروض الأسعار.',
+    label: 'تصفّح الواقيات',
+  },
+  tr: {
+    title: 'HADARA Hospitality’de yatak ve yastık koruyucuları',
+    text: 'Oteller için sıvı geçirmez ve kapitoneli koruyucular ile konfor pedleri; teknik özellikler ve tekliflerle.',
+    label: 'Koruyucuları inceleyin',
+  },
+};
 const quote: Record<Locale, Cta> = {
   en: {
     title: 'Request a quotation',
@@ -1590,6 +1607,135 @@ export const hospitality: Article[] = [
           },
         ],
         cta: page('tr', '/get-a-quote', quote),
+      },
+    },
+  },
+  {
+    slug: 'hotel-mattress-protectors',
+    category: 'hospitality',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-15',
+    company: 'hospitality',
+    related: [
+      'waterproof-mattress-protector',
+      'quilted-mattress-protector',
+      'waterproof-pillow-protector',
+    ],
+    translations: {
+      en: {
+        title: 'Hotel mattress protectors: getting fit, care and performance right',
+        seoTitle: 'Hotel mattress protectors: a buyer’s guide',
+        description:
+          'How hotels choose mattress protectors: liquid-resistant or quilted, corner elastics or a fitted skirt, sizes and depth, pillows, and care that keeps them working.',
+        body: [
+          'A hotel mattress is one of the most expensive items in a guest room, and it is not easy to clean. A good protector keeps it clean and dry between guests and extends its working life. Whether a protector works or frustrates housekeeping usually comes down to three things: fit, fabric and care.',
+          '## What a protector needs to do',
+          'It should resist liquids, so spills and accidents never reach the mattress. It should stay in place, without sliding or bunching under the sheet. It should stay quiet and comfortable, with no crackling or plastic feel. And it has to survive frequent commercial washing without losing its protective layer.',
+          'Not every product on a mattress does all of this. HADARA Hospitality keeps three apart. Its Hotel Mattress Protector is the liquid-resistant one. Its Quilted Mattress Protector adds softness, with a thick brushed top, diamond quilting and fillings from 120 to 500 g/m² in grey or white, but makes no waterproof claim. Its 3D Comfort Mattress Topper is a filled comfort pad in down-proof 40S cotton, at 600 or 700 g/m², held by elastics on four sides, again without a waterproof claim.',
+          '## Fit and fabric',
+          'Fit is the most common problem. Measure the length and width of each mattress, and also its depth, including any topper. A protector stays in place only if it is deep enough. HADARA Hospitality’s liquid-resistant protector comes in eight sizes, from 80×190 to 200×200 cm, with other sizes on request, and in two fittings: elastic at the four corners, or a full 35 cm fitted skirt. The maximum mattress height is confirmed in the quotation, so confirm each bed type rather than assuming the standard sizes match.',
+          'A protector usually combines a top fabric with a liquid-resistant layer beneath. The top fabric affects comfort and noise; the layer beneath affects protection and breathability. The corner-elastic version has a cotton or polyester top, including a terry surface. The fitted-skirt version has a terry top of 80% cotton and 20% polyester, about 160 g/m², over a breathable membrane. Test a sample on a real mattress to judge how it feels and sounds.',
+          '## Care, pillows and the request',
+          'Follow the care instructions of the specific protector, since heat and some chemicals can damage the protective layer. Check protectors whenever beds are stripped, replace those with damaged edges or a worn layer, and keep spares so a bed is never made without one.',
+          'Pillows can be protected in the same way. Pillow protectors come in 50×70 and 60×80 cm, with a flap or a zip, in terry or cotton with a membrane, cotton and polyester, or jacquard; a quilted cotton version adds comfort but is not waterproof.',
+          'When comparing quotations, look at size and depth, top fabric, protective layer and care instructions, not only the price, and put a sample through your own laundry several times. HADARA Hospitality sources protectors in Türkiye, with a minimum order of 100 pieces per product; the full range is on its website.',
+        ],
+        image: image('insights/hotel-mattress-topper'),
+        imageAlt: 'Hotel bed with a quilted comfort topper held by elastic straps',
+        imageCredit: illustration.en,
+        facts: [
+          ['8 sizes', 'From 80×190 to 200×200 cm, others on request'],
+          ['35 cm', 'Fitted skirt, or elastic at the four corners'],
+          ['100 pieces', 'Minimum order per product'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-quilted-protector'),
+            alt: 'Close-up of a white diamond-quilted mattress protector',
+          },
+          {
+            src: image('hospitality/pillow-protector'),
+            alt: 'White pillow protector on a hotel pillow',
+          },
+        ],
+        cta: page('en', '/collections/protectors', protectors),
+      },
+      ar: {
+        title: 'واقيات المراتب الفندقية: المقاس الصحيح والعناية والأداء',
+        seoTitle: 'واقيات المراتب للفنادق: دليل الاختيار',
+        description:
+          'كيف تختار الفنادق واقيات المراتب: مقاومة للسوائل أم مبطّنة، أربطة زوايا أم حافة مثبّتة، المقاسات والارتفاع، الوسائد، والعناية التي تُبقيها فعّالة.',
+        body: [
+          'المرتبة الفندقية من أغلى ما في غرفة الضيف، وليس تنظيفها سهلاً. والواقي الجيد يُبقيها نظيفة وجافة بين ضيف وآخر ويطيل عمرها. والفرق بين واقٍ يؤدي عمله وآخر يرهق فريق التدبير المنزلي يعود عادةً إلى ثلاثة أمور: المقاس والقماش والعناية.',
+          '## ما المطلوب من الواقي',
+          'يجب أن يقاوم السوائل، فلا يصل أي انسكاب إلى المرتبة. وأن يبقى في مكانه دون أن ينزلق أو يتجمّع تحت الشرشف. وأن يبقى هادئاً ومريحاً، بلا صوت خشخشة ولا ملمس بلاستيكي. وأن يتحمّل الغسيل التجاري المتكرر دون أن يفقد طبقته الواقية.',
+          'ولا يؤدي كل منتج يوضع على المرتبة هذه المهام كلها. وتميّز حضارة للضيافة بين ثلاثة منتجات. فواقي المرتبة الفندقي هو المقاوم للسوائل. أما واقي المرتبة المبطّن فيضيف النعومة، بسطح سميك مُمشَّط وتبطين بنقش معيّنات وحشوات بين 120 و500 غ/م² باللون الرمادي أو الأبيض، لكنه لا يُدّعى أنه مقاوم للماء. وطبقة الراحة ثلاثية الأبعاد للمرتبة وسادة راحة محشوّة بغلاف من قطن 40S مانع لتسرّب الحشوة، بوزن 600 أو 700 غ/م²، تثبّتها أربطة مطاطية على أربعة جوانب، وهي أيضاً بلا ادعاء مقاومة الماء.',
+          '## المقاس والقماش',
+          'المقاس هو المشكلة الأكثر شيوعاً. قيسوا طول كل مرتبة وعرضها، وارتفاعها أيضاً بما في ذلك أي طبقة إضافية. فالواقي لا يبقى في مكانه إلا إذا كان عميقاً بما يكفي. ويأتي واقي حضارة للضيافة المقاوم للسوائل بثمانية مقاسات، من ⁦80×190⁩ إلى ⁦200×200⁩ سم، ومقاسات أخرى عند الطلب، وبطريقتي تثبيت: رباط مطاطي في الزوايا الأربع، أو حافة مثبّتة كاملة بعمق 35 سم. ويُؤكَّد أقصى ارتفاع للمرتبة ضمن عرض السعر، فتأكدوا من كل نوع سرير بدلاً من افتراض أن المقاسات القياسية تناسبه.',
+          'ويجمع الواقي عادةً بين قماش علوي وطبقة مقاومة للسوائل تحته. فالقماش العلوي يحدد الراحة والصوت، والطبقة السفلية تحدد الحماية والتهوية. ونسخة الأربطة في الزوايا بسطح علوي من القطن أو البوليستر، ومنه سطح تيري. أما نسخة الحافة المثبّتة فبسطح تيري من ⁦80%⁩ قطن و⁦20%⁩ بوليستر، نحو 160 غ/م²، فوق غشاء يسمح بمرور الهواء. واختبروا عينة على مرتبة حقيقية للحكم على ملمسها وصوتها.',
+          '## العناية والوسائد والطلب',
+          'اتبعوا تعليمات العناية الخاصة بكل واقٍ، لأن الحرارة وبعض المواد الكيميائية قد تتلف الطبقة الواقية. وافحصوا الواقيات كلما جُرّدت الأسرّة، واستبدلوا ما تلفت حوافه أو بليت طبقته، واحتفظوا بقطع احتياطية كي لا يُرتَّب سرير من دون واقٍ.',
+          'ويمكن حماية الوسائد بالطريقة نفسها. فواقيات الوسائد تأتي بمقاسَي ⁦50×70⁩ و⁦60×80⁩ سم، بطيّة أو سحّاب، من التيري أو القطن مع غشاء، أو من القطن والبوليستر، أو الجاكار؛ أما النسخة القطنية المبطّنة فتضيف الراحة لكنها ليست مقاومة للماء.',
+          'وعند مقارنة عروض الأسعار، انظروا إلى المقاس والارتفاع والقماش العلوي والطبقة الواقية وتعليمات العناية، لا إلى السعر وحده، ومرّروا عينة في مغسلتكم عدة مرات. وتورّد حضارة للضيافة الواقيات من تركيا، والحد الأدنى للطلب 100 قطعة من كل منتج، والمجموعة الكاملة على موقعها.',
+        ],
+        image: image('insights/hotel-mattress-topper'),
+        imageAlt: 'سرير فندقي عليه طبقة راحة مبطّنة مثبّتة بأربطة مطاطية',
+        imageCredit: illustration.ar,
+        facts: [
+          ['8 مقاسات', 'من ⁦80×190⁩ إلى ⁦200×200⁩ سم، وغيرها عند الطلب'],
+          ['35 سم', 'حافة مثبّتة، أو رباط مطاطي في الزوايا الأربع'],
+          ['100 قطعة', 'الحد الأدنى للطلب من كل منتج'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-quilted-protector'),
+            alt: 'لقطة قريبة لواقي مرتبة أبيض مبطّن بنقش معيّنات',
+          },
+          {
+            src: image('hospitality/pillow-protector'),
+            alt: 'واقي وسادة أبيض على وسادة فندقية',
+          },
+        ],
+        cta: page('ar', '/collections/protectors', protectors),
+      },
+      tr: {
+        title: 'Otel yatak koruyucuları: doğru ölçü, bakım ve performans',
+        seoTitle: 'Otel yatak koruyucusu seçme rehberi',
+        description:
+          'Oteller yatak koruyucusunu nasıl seçer: sıvı geçirmez mi kapitoneli mi, köşe lastiği mi etekli mi, ölçü ve yükseklik, yastıklar ve koruyucuyu işler tutan bakım.',
+        body: [
+          'Otel yatağı, misafir odasındaki en pahalı ürünlerden biridir ve temizlemesi kolay değildir. İyi bir koruyucu yatağı misafirler arasında temiz ve kuru tutar, kullanım ömrünü uzatır. Bir koruyucunun işe yaraması ya da kat hizmetlerini yorması genellikle üç şeye bağlıdır: ölçü, kumaş ve bakım.',
+          '## Koruyucudan beklenenler',
+          'Sıvılara karşı koymalı ki dökülen hiçbir şey yatağa ulaşmasın. Yerinde kalmalı, çarşafın altında kaymamalı ya da toplanmamalı. Sessiz ve rahat olmalı; hışırtı ya da plastik hissi vermemeli. Ve koruyucu katmanını kaybetmeden sık endüstriyel yıkamaya dayanmalı.',
+          'Yatağın üzerine konan her ürün bunların hepsini yapmaz. HADARA Hospitality üç ürünü birbirinden ayırır. Otel Yatak Koruyucusu sıvı geçirmez olandır. Kapitoneli Yatak Koruyucusu kalın şardonlu yüzeyi, baklava dikişi ve gri ya da beyaz renkte 120 ile 500 g/m² arası dolgu seçenekleriyle yumuşaklık katar, ancak su geçirmezlik iddiası taşımaz. 3D Konfor Yatak Pedi ise kuş tüyü geçirmez 40S pamuk kılıflı, 600 ya da 700 g/m² dolgulu, dört kenardan lastiklerle sabitlenen bir konfor pedidir; o da su geçirmezlik iddiası taşımaz.',
+          '## Ölçü ve kumaş',
+          'En yaygın sorun ölçüdür. Her yatağın enini ve boyunu, varsa ped dahil yüksekliğini de ölçün. Koruyucu ancak yeterince derinse yerinde kalır. HADARA Hospitality’nin sıvı geçirmez koruyucusu 80×190’dan 200×200 cm’ye sekiz ölçüde, istek üzerine başka ölçülerde ve iki sabitleme şekliyle gelir: dört köşede lastik ya da 35 cm’lik tam etek. Maksimum yatak yüksekliği teklifte teyit edilir; bu yüzden standart ölçülerin uyduğunu varsaymak yerine her yatak tipini doğrulayın.',
+          'Bir koruyucu genellikle üst kumaşı, altındaki sıvı geçirmez katmanla birleştirir. Üst kumaş konforu ve sesi, alt katman ise korumayı ve nefes alabilirliği belirler. Köşe lastikli versiyonun üstü pamuk ya da polyesterdir, havlu yüzey de dahil. Etekli versiyonun üstü ise nefes alan bir membran üzerinde %80 pamuk ve %20 polyester, yaklaşık 160 g/m² havludur. Hissini ve sesini anlamak için numuneyi gerçek bir yatakta deneyin.',
+          '## Bakım, yastıklar ve talep',
+          'Her koruyucunun kendi bakım talimatına uyun; ısı ve bazı kimyasallar koruyucu katmana zarar verebilir. Yataklar her toplandığında koruyucuları kontrol edin, kenarı hasarlı ya da katmanı aşınmış olanları değiştirin ve hiçbir yatağın koruyucusuz yapılmaması için yedek bulundurun.',
+          'Yastıklar da aynı şekilde korunabilir. Yastık koruyucuları 50×70 ve 60×80 cm ölçülerinde, kapaklı ya da fermuarlı; membranlı havlu ya da pamuk, pamuk-polyester ya da jakar olarak gelir; kapitoneli pamuk versiyonu konfor katar ama su geçirmez değildir.',
+          'Teklifleri karşılaştırırken yalnızca fiyata değil; ölçüye ve yüksekliğe, üst kumaşa, koruyucu katmana ve bakım talimatına bakın, numuneyi kendi çamaşırhanenizden birkaç kez geçirin. HADARA Hospitality koruyucuları Türkiye’den tedarik eder; ürün başına minimum sipariş 100 adettir ve tüm ürün yelpazesi web sitesindedir.',
+        ],
+        image: image('insights/hotel-mattress-topper'),
+        imageAlt: 'Lastik bantlarla sabitlenmiş kapitoneli konfor pedi olan otel yatağı',
+        imageCredit: illustration.tr,
+        facts: [
+          ['8 ölçü', '80×190’dan 200×200 cm’ye, istek üzerine diğerleri'],
+          ['35 cm', 'Etekli ya da dört köşede lastikli'],
+          ['100 adet', 'Ürün başına minimum sipariş'],
+        ],
+        gallery: [
+          {
+            src: image('insights/hotel-quilted-protector'),
+            alt: 'Beyaz baklava dikişli kapitoneli yatak koruyucusuna yakından bakış',
+          },
+          {
+            src: image('hospitality/pillow-protector'),
+            alt: 'Otel yastığında beyaz yastık koruyucu',
+          },
+        ],
+        cta: page('tr', '/collections/protectors', protectors),
       },
     },
   },
