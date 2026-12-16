@@ -32,6 +32,10 @@ export const relatedItems: Record<CompanyId, Record<string, RelatedItem>> = {
     'hayat-flora': { name: same('Hayat Flora'), image: 'related/hayat-flora.jpg' },
     'vadi-panorama': { name: same('Vadi Panorama'), image: 'related/vadi-panorama.jpg' },
     'casablu-vadi': { name: same('CasaBlu Vadi'), image: 'related/casablu-vadi.jpg' },
+    'referans-beylikduzu': {
+      name: same('Referans Beylikdüzü'),
+      image: 'insights/referans-beylikduzu-garden.jpg',
+    },
     'lotus-manzara-beylikduzu': {
       name: same('Lotus Manzara Beylikdüzü'),
       image: 'related/lotus-manzara-beylikduzu.jpg',
