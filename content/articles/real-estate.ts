@@ -28,6 +28,7 @@ const casabluVadiPage = (arabic: boolean) => projectPage('casablu-vadi', arabic)
 const lotusManzaraPage = (arabic: boolean) => projectPage('lotus-manzara-beylikduzu', arabic);
 const lotusYaliPage = (arabic: boolean) => projectPage('lotus-yali', arabic);
 const lotusGuzelcePage = (arabic: boolean) => projectPage('lotus-manzara-guzelce', arabic);
+const referansBeylikduzuPage = (arabic: boolean) => projectPage('referans-beylikduzu', arabic);
 const projectsPage = (arabic: boolean) => `${site.realEstate}${arabic ? '/ar' : ''}/projects`;
 const credit = {
   hadara: {
@@ -59,6 +60,11 @@ const credit = {
     en: 'Photograph of the completed villas: HADARA Real Estate website.',
     ar: 'صورة الفلل المكتملة: موقع حضارة العقارية.',
     tr: 'Tamamlanan villaların fotoğrafı: HADARA Real Estate web sitesi.',
+  },
+  siteImage: {
+    en: 'Images: HADARA Real Estate website.',
+    ar: 'الصور: موقع حضارة العقارية.',
+    tr: 'Görseller: HADARA Real Estate web sitesi.',
   },
   mutlu: {
     en: 'Architectural visualisation: Mutlu İnşaat.',
@@ -2120,6 +2126,148 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: lotusGuzelcePage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'referans-beylikduzu',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-16',
+    company: 'real-estate',
+    related: ['referans-beylikduzu', 'casablu-vadi', 'lotus-koru-2'],
+    translations: {
+      en: {
+        title: 'Referans Beylikdüzü: a completed garden community of 709 homes',
+        seoTitle: 'Referans Beylikdüzü: homes and gardens',
+        description:
+          'Referans Beylikdüzü by Kiler GYO: 709 completed homes from 2+1 to 5+1 in eight blocks on 31,000 m², 70% of it gardens, with pools, a hamam and a kindergarten.',
+        body: [
+          'Referans Beylikdüzü is a completed residential community in [Beylikdüzü](/blog/beylikduzu-district-guide), on Istanbul’s European side. It was built by Kiler GYO, the listed real estate investment company behind İstanbul Sapphire, with Biskon Yapı, and HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'The project is complete and ready to move in, with homes still available. For a buyer, that means the gardens, the pools and the flats themselves can be seen as they are, rather than imagined from a plan.',
+          '## Gardens at the centre',
+          'Referans Beylikdüzü stands on 31,000 m² of land, and 70% of it is given over to gardens: a lavender and olive garden, a Japanese Zen garden, a fruit garden, a garden with a pool, reflecting pools and a pond, a plaza, and walking and cycling paths. Photographs of the finished courtyard show the towers set around this landscape, with fountains, pergolas and a basketball court between them.',
+          'Residents have an outdoor and an indoor swimming pool, a Turkish bath, a sauna and a fitness centre, a basketball court, a sports ground and children’s playgrounds, a café, a lounge and a social facility. A kindergarten, a closed car park and 24-hour security complete the site, and 18 shops line the street front on Kocatepe Avenue.',
+          '## 709 homes, from 2+1 to 5+1 duplexes',
+          'Its eight blocks, A1, A2, B1, B2, C1, C2, C3 and D, hold 709 homes from 2+1 to 5+1, including garden duplexes, homes with terrace gardens and penthouse duplexes. By the developer’s plan sheets, a 2+1 measures from 94.70 to 164.45 m² gross, in seven plan types, and the 2+1 duplexes from 124.29 to 163.91 m². A 3+1 offers 182 m² gross, a 3.5+1 191 m², and a 4+1 from 199.43 to 214.74 m². Larger families can also choose 4+1 duplexes of 227.25 to 243.85 m² or 4.5+1 flats of 227.33 to 238 m². The largest homes are the 4.5+1 duplexes, up to 304 m², and a 5+1 duplex of 290.71 m² gross. Net areas, without balconies, run from 61.15 m² for the smallest 2+1 to 184.73 m² for the 5+1 duplex.',
+          'Kiler GYO applies the same payment plan to all its Referans projects: 40% down and the balance over 24 to 36 months. Prices are given on request, and the project may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions.',
+          '## Location',
+          'The Haramidere junction is 2 km away; Torium shopping centre, West Istanbul Marina, Medilife Beylikdüzü Hospital and Acıbadem’s Beylikdüzü medical centre are 4 km away. MarmaraPark, the Beylikdüzü campus of Beykent University and Istanbul University’s Avcılar campus are 5 km away, Beykent University Hospital 7 km, Beylikdüzü’s Yaşam Vadisi park 6 km, and the TÜYAP Fair and Congress Centre 8 km. The Metrobüs, the E-5 and the TEM motorway are about five minutes by car.',
+          'Kiler GYO is also building Referans Beşiktaş in central Istanbul, which HADARA Real Estate presents as well. Floor plans, availability and viewing requests for Referans Beylikdüzü are on the HADARA Real Estate website.',
+        ],
+        image: image('referans-beylikduzu-courtyard'),
+        imageAlt:
+          'The completed central courtyard of Referans Beylikdüzü, with pools, gardens and towers',
+        imageCredit: credit.siteImage.en,
+        facts: [
+          ['709 homes', 'From 2+1 to 5+1, in eight blocks'],
+          ['70%', 'Of the 31,000 m² site given over to gardens'],
+          ['Ready', 'Completed, with homes available'],
+        ],
+        gallery: [
+          {
+            src: image('referans-beylikduzu-garden'),
+            alt: 'Referans Beylikdüzü towers around the central garden',
+          },
+          {
+            src: image('referans-beylikduzu-pool'),
+            alt: 'Outdoor pool and café terrace at Referans Beylikdüzü',
+          },
+        ],
+        cta: {
+          title: 'Discover Referans Beylikdüzü',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: referansBeylikduzuPage(false),
+        },
+      },
+      ar: {
+        title: 'ريفيرانس بيليكدوزو: مجمّع مكتمل من 709 مساكن وسط الحدائق',
+        seoTitle: 'ريفيرانس بيليكدوزو: مساكن وسط الحدائق',
+        description:
+          'ريفيرانس بيليكدوزو من Kiler GYO: 709 مساكن مكتملة من 2+1 إلى 5+1 في ثمانية مبانٍ على 31,000 م²، ⁦70%⁩ منها حدائق، مع مسابح وحمّام تركي وروضة أطفال.',
+        body: [
+          'ريفيرانس بيليكدوزو (Referans Beylikdüzü) مجمّع سكني مكتمل في [بيليكدوزو](/blog/beylikduzu-district-guide) على الجانب الأوروبي من إسطنبول. شيّدته شركة Kiler GYO، شركة الاستثمار العقاري المدرجة في البورصة وصاحبة برج إسطنبول سافاير، مع شركة Biskon Yapı، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'المشروع مكتمل وجاهز للسكن، ولا تزال فيه مساكن متاحة. وهذا يعني للمشتري أن الحدائق والمسابح والشقق نفسها تُرى كما هي، بدلاً من تخيّلها من مخطط.',
+          '## الحدائق في القلب',
+          'يقوم ريفيرانس بيليكدوزو على أرض مساحتها 31,000 م²، خُصّص ⁦70%⁩ منها للحدائق: حديقة للخزامى والزيتون، وحديقة زِن يابانية، وحديقة فواكه، وحديقة بمسبح، وأحواض عاكسة وبحيرة صغيرة، وساحة، ومسارات للمشي والدراجات. وتُظهر صور الساحة المكتملة الأبراج حول هذا المشهد، مع نوافير وعرائش وملعب لكرة السلة بينها.',
+          'ويتمتع السكان بمسبح خارجي وآخر داخلي، وحمّام تركي، وساونا، ونادٍ رياضي، وملعب لكرة السلة، وساحة رياضية، ومناطق ألعاب للأطفال، ومقهى، وصالة استقبال، ومبنى للأنشطة الاجتماعية. وتكتمل المرافق بروضة أطفال ومرآب مغلق وحراسة على مدار الساعة، فيما يصطف 18 محلاً تجارياً على واجهة جادة كوجاتبه.',
+          '## 709 مساكن من 2+1 إلى دوبلكس 5+1',
+          'تضم مبانيه الثمانية، A1 وA2 وB1 وB2 وC1 وC2 وC3 وD، 709 مساكن من 2+1 إلى 5+1، منها شقق دوبلكس أرضية بحدائق، ومساكن بحدائق على التراس، وبنتهاوس دوبلكس. وبحسب مخططات المطوّر، تتراوح المساحة الإجمالية لشقة 2+1 بين 94.70 و164.45 م² بسبعة مخططات، ولشقق الدوبلكس 2+1 بين 124.29 و163.91 م². وتبلغ شقة 3+1 نحو 182 م² إجمالية، وشقة 3.5+1 نحو 191 م²، وشقة 4+1 بين 199.43 و214.74 م². ويمكن للعائلات الأكبر أيضاً اختيار دوبلكس 4+1 بين 227.25 و243.85 م² أو شقة 4.5+1 بين 227.33 و238 م². وأكبر المساكن دوبلكس 4.5+1 بمساحة تصل إلى 304 م²، ودوبلكس 5+1 بمساحة إجمالية 290.71 م². وتتراوح المساحات الصافية، من دون الشرفات، بين 61.15 م² لأصغر شقة 2+1 و184.73 م² لدوبلكس 5+1.',
+          'وتطبّق Kiler GYO خطة الدفع نفسها على كل مشاريع ريفيرانس: دفعة أولى نسبتها ⁦40%⁩ والباقي على مدى بين 24 و36 شهراً. وتُقدَّم الأسعار عند الطلب، وقد يكون المشروع مؤهلاً للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج.',
+          '## الموقع',
+          'يبعد تقاطع حراميدره 2 كم، فيما يبعد مركز توريوم التجاري ومرسى غرب إسطنبول ومستشفى ميديلايف بيليكدوزو ومركز أجيبادم الطبي في بيليكدوزو 4 كم. ويبعد مرمرة بارك وحرم جامعة بيكنت في بيليكدوزو وحرم جامعة إسطنبول في أفجلار 5 كم، ومستشفى جامعة بيكنت 7 كم، ووادي الحياة في بيليكدوزو 6 كم، ومركز توياب للمعارض والمؤتمرات 8 كم. ويقع المتروبوس وطريقا E-5 وTEM على بُعد نحو خمس دقائق بالسيارة.',
+          'وتشيّد Kiler GYO أيضاً ريفيرانس بشكتاش في وسط إسطنبول، الذي تقدّمه حضارة العقارية كذلك. والمخططات والوحدات المتاحة وطلبات المعاينة الخاصة بريفيرانس بيليكدوزو على موقع حضارة العقارية.',
+        ],
+        image: image('referans-beylikduzu-courtyard'),
+        imageAlt: 'الساحة المركزية المكتملة في ريفيرانس بيليكدوزو مع المسابح والحدائق والأبراج',
+        imageCredit: credit.siteImage.ar,
+        facts: [
+          ['709 مساكن', 'من 2+1 إلى 5+1، في ثمانية مبانٍ'],
+          ['⁦70%⁩', 'من أرض المشروع البالغة 31,000 م² حدائق'],
+          ['جاهز', 'مكتمل، وفيه مساكن متاحة'],
+        ],
+        gallery: [
+          {
+            src: image('referans-beylikduzu-garden'),
+            alt: 'أبراج ريفيرانس بيليكدوزو حول الحديقة المركزية',
+          },
+          {
+            src: image('referans-beylikduzu-pool'),
+            alt: 'المسبح الخارجي وتراس المقهى في ريفيرانس بيليكدوزو',
+          },
+        ],
+        cta: {
+          title: 'اكتشف ريفيرانس بيليكدوزو',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: referansBeylikduzuPage(true),
+        },
+      },
+      tr: {
+        title: 'Referans Beylikdüzü: bahçeler içinde tamamlanmış 709 konut',
+        seoTitle: 'Referans Beylikdüzü: satılık daireler',
+        description:
+          'Kiler GYO’dan Referans Beylikdüzü: 31.000 m² arazide, %70’i bahçe, sekiz blokta 2+1’den 5+1’e tamamlanmış 709 konut; havuzlar, hamam ve anaokulu.',
+        body: [
+          'Referans Beylikdüzü, İstanbul’un Avrupa yakasında, [Beylikdüzü’nde](/blog/beylikduzu-district-guide) tamamlanmış bir konut projesi. İstanbul Sapphire’ın sahibi, borsada işlem gören gayrimenkul yatırım ortaklığı Kiler GYO tarafından Biskon Yapı ile birlikte inşa edildi; pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          'Proje tamamlandı ve oturuma hazır; satılık konutları hâlâ var. Bu, alıcı için bahçelerin, havuzların ve dairelerin bir plandan hayal edilmek yerine olduğu gibi görülebilmesi demek.',
+          '## Merkezde bahçeler',
+          'Referans Beylikdüzü 31.000 m² arazi üzerinde yükseliyor ve bunun %70’i bahçelere ayrılmış: lavanta ve zeytin bahçesi, Japon Zen bahçesi, meyve bahçesi, havuzlu bahçe, yansıma havuzları ve gölet, bir meydan, yürüyüş ve bisiklet yolları. Tamamlanan avlunun fotoğrafları, aralarında fıskiyeler, pergolalar ve basketbol sahası bulunan bu peyzajın çevresindeki kuleleri gösteriyor.',
+          'Sakinler için açık ve kapalı yüzme havuzu, Türk hamamı, sauna ve fitness merkezi, basketbol sahası, spor alanı ve çocuk oyun alanları, kafe, lounge ve sosyal tesis var. Anaokulu, kapalı otopark ve 7/24 güvenlik projeyi tamamlıyor; Kocatepe Caddesi cephesinde 18 dükkân sıralanıyor.',
+          '## 2+1’den 5+1 dublekse 709 konut',
+          'A1, A2, B1, B2, C1, C2, C3 ve D olmak üzere sekiz blokta, bahçe dubleksleri, teras bahçeli konutlar ve çatı dubleksleri dahil 2+1’den 5+1’e 709 konut bulunuyor. Geliştiricinin plan sayfalarına göre 2+1 daireler yedi farklı planla 94,70–164,45 m² brüt, 2+1 dubleksler ise 124,29–163,91 m². 3+1 daire 182 m², 3,5+1 daire 191 m², 4+1 daireler 199,43–214,74 m² brüt. Kalabalık aileler 227,25–243,85 m² 4+1 dubleksleri ya da 227,33–238 m² 4,5+1 daireleri de seçebilir. En büyük konutlar 304 m²’ye kadar uzanan 4,5+1 dubleksler ve 290,71 m² brüt 5+1 dubleks. Balkonlar hariç net alanlar en küçük 2+1’deki 61,15 m²’den 5+1 dubleksteki 184,73 m²’ye uzanıyor.',
+          'Kiler GYO tüm Referans projelerinde aynı ödeme planını uyguluyor: %40 peşinat, kalanı 24 ila 36 ay. Fiyatlar talep üzerine veriliyor; proje, program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir.',
+          '## Konum',
+          'Haramidere kavşağı 2 km; Torium AVM, Batı İstanbul Marina, Medilife Beylikdüzü Hastanesi ve Acıbadem Beylikdüzü Tıp Merkezi 4 km uzaklıkta. MarmaraPark, Beykent Üniversitesi Beylikdüzü Kampüsü ve İstanbul Üniversitesi Avcılar Kampüsü 5 km, Beykent Üniversitesi Hastanesi 7 km, Beylikdüzü Yaşam Vadisi 6 km, TÜYAP Fuar ve Kongre Merkezi 8 km mesafede. Metrobüs, E-5 ve TEM otoyolu arabayla yaklaşık beş dakika.',
+          'Kiler GYO, HADARA Real Estate’in yine sunduğu Referans Beşiktaş’ı da İstanbul’un merkezinde inşa ediyor. Referans Beylikdüzü’nün kat planları, satılık birimleri ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('referans-beylikduzu-courtyard'),
+        imageAlt:
+          'Havuzları, bahçeleri ve kuleleriyle Referans Beylikdüzü’nün tamamlanan merkezi avlusu',
+        imageCredit: credit.siteImage.tr,
+        facts: [
+          ['709 konut', 'Sekiz blokta 2+1’den 5+1’e'],
+          ['%70', '31.000 m² arazinin bahçeye ayrılan kısmı'],
+          ['Hazır', 'Tamamlandı, satılık konutlarla'],
+        ],
+        gallery: [
+          {
+            src: image('referans-beylikduzu-garden'),
+            alt: 'Merkezi bahçenin çevresinde Referans Beylikdüzü kuleleri',
+          },
+          {
+            src: image('referans-beylikduzu-pool'),
+            alt: 'Referans Beylikdüzü’nde açık havuz ve kafe terası',
+          },
+        ],
+        cta: {
+          title: 'Referans Beylikdüzü’nü keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: referansBeylikduzuPage(false),
         },
       },
     },
