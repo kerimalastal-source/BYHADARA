@@ -112,6 +112,10 @@ export const relatedItems: Record<CompanyId, Record<string, RelatedItem>> = {
       name: { en: 'Hotel Mattress Protector', ar: 'واقي مرتبة فندقي', tr: 'Otel Yatak Koruyucu' },
       image: 'related/waterproof-mattress-protector.jpg',
     },
+    'hotel-table-napkin': {
+      name: { en: 'Hotel Table Napkin', ar: 'منديل طاولة فندقي', tr: 'Otel Masa Peçetesi' },
+      image: 'insights/hotel-table-napkin.jpg',
+    },
     'quilted-mattress-protector': {
       name: {
         en: 'Quilted Mattress Protector',
