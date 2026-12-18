@@ -29,6 +29,7 @@ const lotusManzaraPage = (arabic: boolean) => projectPage('lotus-manzara-beylikd
 const lotusYaliPage = (arabic: boolean) => projectPage('lotus-yali', arabic);
 const lotusGuzelcePage = (arabic: boolean) => projectPage('lotus-manzara-guzelce', arabic);
 const referansBeylikduzuPage = (arabic: boolean) => projectPage('referans-beylikduzu', arabic);
+const tualComfortPage = (arabic: boolean) => projectPage('tual-comfort', arabic);
 const projectsPage = (arabic: boolean) => `${site.realEstate}${arabic ? '/ar' : ''}/projects`;
 const credit = {
   hadara: {
@@ -2268,6 +2269,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: referansBeylikduzuPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'tual-comfort-ispartakule',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-18',
+    company: 'real-estate',
+    related: ['tual-comfort', 'referans-beylikduzu', 'casablu-vadi'],
+    translations: {
+      en: {
+        title: 'Tual Comfort: ready homes with title deeds in Ispartakule',
+        seoTitle: 'Tual Comfort, Ispartakule: ready homes',
+        description:
+          'Tual Comfort by Dağ Holding in Ispartakule: six blocks of up to 21 floors around a central garden, homes from 1+1 to 4+1, ready to move in with title deeds ready.',
+        body: [
+          'Tual Comfort rises in [Ispartakule](/blog/ispartakule-avcilar-district-guide), in the Avcılar district on Istanbul’s European side, at the meeting point of the TEM, the North Marmara Motorway and the roads to Istanbul Airport. It was built by Dağ Holding, and HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'The homes are ready to move in and the title deeds are ready. For a buyer, that removes two of the usual waits at once: there is no construction period, and no wait for the deed to be issued. In nearby Beylikdüzü, HADARA Real Estate also presents two other projects, Referans Beylikdüzü and CasaBlu Vadi.',
+          '## The developer and the site',
+          'Dağ Holding is a real estate group with more than 30 years in the sector. It has delivered over 30,000 homes, from residential and mixed-use projects to shopping centres, hospitals and urban renewal.',
+          'The community covers about 20,000 m² and is made up of six blocks, A1, A2, B1, B2, C and D, rising to 21 floors around a landscaped central garden, with 480 homes in all. Its modern design keeps the views open, and from many windows and balconies the homes look towards Lake Küçükçekmece. The site lies next to the Kanal Istanbul route and the Istanbul Food Wholesalers’ Site. For residents who drive often, the junction of the TEM and the North Marmara Motorway puts both the city and Istanbul Airport within easy reach.',
+          '## Homes from 1+1 to 4+1',
+          'Homes range from 1+1 to 4+1, with bright living rooms, fitted kitchens and, in many layouts, a master suite with its own bathroom. By the developer’s floor plans, a 1+1 measures about 70 m² gross and 40 m² net, a 2+1 from about 104 to 130 m² gross in three plan types, a 3+1 from about 162 to 171 m² gross and 105 to 108 m² net, and a 4+1 about 189 m² gross and 124 m² net. The gross figures are the saleable gross area used in Turkish sales contracts.',
+          'Every home has its own parking space in the open or covered car parks, with charging points for electric cars. The shops on the main avenue, including an organic market, sit apart from the homes, and a rainwater recycling system reuses water across the site.',
+          '## Facilities and buying',
+          'Residents have an indoor swimming pool, fitness and pilates halls, and a spa with a sauna, a steam room and a Turkish bath. Shared roof terraces, hobby rooms and workshops, outdoor sports areas including a sports court, indoor and outdoor children’s play areas and landscaped gardens complete the site. The developer’s visualisations show a main gate with a security entrance, the towers seen from the park, and interiors with a fitted kitchen, a master bedroom and a children’s bedroom.',
+          'The project may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions. Buyers abroad can begin with a private video tour with HADARA Real Estate to compare layouts and views, then visit Istanbul to see the homes. Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+        ],
+        image: image('tual-comfort-garden'),
+        imageAlt: 'Tual Comfort central garden and playgrounds between the blocks',
+        imageCredit: credit.siteImage.en,
+        facts: [
+          ['6 blocks', 'Up to 21 floors around a central garden'],
+          ['1+1 to 4+1', 'Many homes with a master suite'],
+          ['Ready', 'Title deeds ready, homes available'],
+        ],
+        gallery: [
+          {
+            src: image('tual-comfort-courtyard'),
+            alt: 'View from a Tual Comfort balcony over the landscaped courtyard',
+          },
+          {
+            src: image('tual-comfort-living'),
+            alt: 'Living and dining room in a Tual Comfort home',
+          },
+        ],
+        cta: {
+          title: 'Discover Tual Comfort',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: tualComfortPage(false),
+        },
+      },
+      ar: {
+        title: 'توال كومفورت: مساكن جاهزة بطابو جاهز في إسبارتاكولي',
+        seoTitle: 'توال كومفورت في إسبارتاكولي: مساكن جاهزة',
+        description:
+          'توال كومفورت من داغ القابضة في إسبارتاكولي: ستة مبانٍ يصل ارتفاعها إلى 21 طابقاً حول حديقة مركزية، ومساكن من 1+1 إلى 4+1، جاهزة للسكن والطابو جاهز.',
+        body: [
+          'يقع توال كومفورت (Tual Comfort) في [إسبارتاكولي](/blog/ispartakule-avcilar-district-guide) بمنطقة أفجلار على الجانب الأوروبي من إسطنبول، عند ملتقى طريق TEM وطريق شمال مرمرة السريع والطرق المؤدية إلى مطار إسطنبول. نفّذته داغ القابضة (Dağ Holding)، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'المساكن جاهزة للسكن والطابو جاهز. وهذا يرفع عن المشتري انتظارين معتادين دفعة واحدة: فلا فترة بناء، ولا انتظار لإصدار سند الملكية. وفي بيليكدوزو القريبة، تقدّم حضارة العقارية أيضاً مشروعين آخرين هما ريفيرانس بيليكدوزو وكازا بلو وادي.',
+          '## المطوّر والموقع',
+          'داغ القابضة مجموعة عقارية تعمل في القطاع منذ أكثر من 30 عاماً. وقد سلّمت أكثر من 30,000 مسكن، من المشاريع السكنية والمختلطة إلى مراكز التسوّق والمستشفيات ومشاريع التحوّل الحضري.',
+          'ويمتد المجمّع على نحو 20,000 م²، ويتألف من ستة مبانٍ هي A1 وA2 وB1 وB2 وC وD، يصل ارتفاعها إلى 21 طابقاً حول حديقة مركزية منسّقة، وتضم 480 مسكناً في المجموع. ويُبقي تصميمه العصري الإطلالة مفتوحة، وتُطلّ مساكن كثيرة من نوافذها وشرفاتها على بحيرة كوتشوك تشكمجه. ويقع المجمّع بجوار مسار قناة إسطنبول وسوق إسطنبول لتجّار المواد الغذائية بالجملة. ولمن يتنقّل بالسيارة كثيراً، يضع ملتقى طريق TEM وطريق شمال مرمرة السريع المدينة ومطار إسطنبول في متناول اليد.',
+          '## مساكن من 1+1 إلى 4+1',
+          'تتراوح المساكن من 1+1 إلى 4+1، بصالات مضيئة ومطابخ مجهّزة، وفي كثير من النماذج جناح نوم رئيسي بحمّام خاص. وبحسب مخططات المطوّر، تبلغ مساحة شقة 1+1 نحو 70 م² إجمالية و40 م² صافية، وشقة 2+1 بين 104 و130 م² إجمالية تقريباً بثلاثة مخططات، وشقة 3+1 بين 162 و171 م² إجمالية تقريباً وبين 105 و108 م² صافية، وشقة 4+1 نحو 189 م² إجمالية و124 م² صافية. والمساحات الإجمالية هي المساحة القابلة للبيع المعتمدة في عقود البيع التركية.',
+          'ولكل مسكن موقف سيارة خاص في المرآب المفتوح أو المغلق، مع نقاط لشحن السيارات الكهربائية. أما المحلات على الشارع الرئيسي، ومنها سوق للمنتجات العضوية، فمفصولة عن المساكن، ويُعيد نظام لتدوير مياه الأمطار استخدام المياه في المجمّع.',
+          '## المرافق والشراء',
+          'يتمتع السكان بمسبح داخلي، وصالتين للياقة البدنية والبيلاتس، وسبا مع ساونا وغرفة بخار وحمّام تركي. وتكتمل المرافق بتراسات مشتركة على الأسطح، وغرف للهوايات وورش عمل، ومناطق رياضية في الهواء الطلق منها ملعب رياضي، ومناطق لعب للأطفال داخلية وخارجية، وحدائق منسّقة. وتُظهر تصاميم المطوّر بوابة رئيسية بمدخل أمني، والأبراج كما تبدو من الحديقة، ومن الداخل مطبخاً مجهّزاً وغرفة نوم رئيسية وغرفة نوم للأطفال.',
+          'وقد يكون المشروع مؤهلاً للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية للمقارنة بين المخططات والإطلالات، ثم زيارة إسطنبول لمعاينة المساكن. والمخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+        ],
+        image: image('tual-comfort-garden'),
+        imageAlt: 'الحديقة المركزية ومناطق اللعب بين مباني توال كومفورت',
+        imageCredit: credit.siteImage.ar,
+        facts: [
+          ['6 مبانٍ', 'حتى 21 طابقاً حول حديقة مركزية'],
+          ['من 1+1 إلى 4+1', 'وكثير منها بجناح نوم رئيسي'],
+          ['جاهز', 'الطابو جاهز، ومساكن متاحة'],
+        ],
+        gallery: [
+          {
+            src: image('tual-comfort-courtyard'),
+            alt: 'منظر من شرفة في توال كومفورت على الساحة المنسّقة',
+          },
+          {
+            src: image('tual-comfort-living'),
+            alt: 'صالة المعيشة والطعام في أحد مساكن توال كومفورت',
+          },
+        ],
+        cta: {
+          title: 'اكتشف توال كومفورت',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: tualComfortPage(true),
+        },
+      },
+      tr: {
+        title: 'Tual Comfort: Ispartakule’de tapusu hazır, oturuma hazır konutlar',
+        seoTitle: 'Tual Comfort Ispartakule: tapusu hazır daireler',
+        description:
+          'Dağ Holding’den Ispartakule’de Tual Comfort: merkezi bahçe çevresinde 21 kata kadar altı blok, 1+1’den 4+1’e konutlar; oturuma hazır, tapuları hazır.',
+        body: [
+          'Tual Comfort, İstanbul’un Avrupa yakasında, Avcılar ilçesinde, TEM, Kuzey Marmara Otoyolu ve İstanbul Havalimanı yollarının buluştuğu noktada, [Ispartakule’de](/blog/ispartakule-avcilar-district-guide) yükseliyor. Dağ Holding tarafından inşa edildi; pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          'Konutlar oturuma hazır ve tapuları hazır. Bu, alıcı için alışılmış iki bekleyişi birden ortadan kaldırıyor: ne inşaat süresi var ne de tapunun çıkmasını beklemek. Yakındaki Beylikdüzü’nde HADARA Real Estate, Referans Beylikdüzü ve CasaBlu Vadi olmak üzere iki projeyi daha sunuyor.',
+          '## Geliştirici ve proje alanı',
+          'Dağ Holding, sektörde 30 yılı aşkın deneyime sahip bir gayrimenkul grubu. Konut ve karma projelerden alışveriş merkezlerine, hastanelere ve kentsel dönüşüme kadar 30.000’den fazla konut teslim etti.',
+          'Yaklaşık 20.000 m² alana yayılan proje, peyzajlı merkezi bir bahçenin çevresinde 21 kata kadar yükselen A1, A2, B1, B2, C ve D olmak üzere altı bloktan ve toplam 480 konuttan oluşuyor. Modern tasarımı manzarayı açık tutuyor; birçok konut pencere ve balkonlarından Küçükçekmece Gölü’ne bakıyor. Proje, Kanal İstanbul güzergâhı ve İstanbul Gıda Toptancıları Sitesi’nin yanında. Sık araç kullananlar için TEM ile Kuzey Marmara Otoyolu’nun kesiştiği nokta, hem şehri hem İstanbul Havalimanı’nı kolay ulaşılır kılıyor.',
+          '## 1+1’den 4+1’e konutlar',
+          'Konutlar 1+1’den 4+1’e uzanıyor; aydınlık salonlar, ankastre mutfaklar ve birçok planda banyolu ebeveyn süiti var. Geliştiricinin kat planlarına göre 1+1 yaklaşık 70 m² brüt ve 40 m² net; 2+1 üç farklı planla yaklaşık 104–130 m² brüt; 3+1 yaklaşık 162–171 m² brüt ve 105–108 m² net; 4+1 ise yaklaşık 189 m² brüt ve 124 m² net. Brüt rakamlar, satış sözleşmelerinde kullanılan satışa esas brüt alanlardır.',
+          'Her konutun açık ya da kapalı otoparkta kendi park yeri var ve elektrikli araç şarj noktaları bulunuyor. Organik pazar dahil ana caddedeki dükkânlar konutlardan ayrı konumlanıyor; bir yağmur suyu geri dönüşüm sistemi suyu proje genelinde yeniden kullanıyor.',
+          '## Olanaklar ve satın alma',
+          'Sakinler için kapalı yüzme havuzu, fitness ve pilates salonları ile sauna, buhar odası ve Türk hamamından oluşan bir spa var. Ortak çatı terasları, hobi odaları ve atölyeler, spor sahası dahil açık spor alanları, kapalı ve açık çocuk oyun alanları ve peyzajlı bahçeler projeyi tamamlıyor. Geliştiricinin görselleri güvenlik girişli ana kapıyı, parktan görünen kuleleri ve içeride ankastre mutfağı, ebeveyn yatak odasını ve çocuk odasını gösteriyor.',
+          'Proje, program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir. Yurt dışındaki alıcılar planları ve manzaraları karşılaştırmak için HADARA Real Estate ile özel bir video turla başlayabilir, ardından konutları görmek için İstanbul’a gelebilir. Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('tual-comfort-garden'),
+        imageAlt: 'Tual Comfort blokları arasındaki merkezi bahçe ve oyun alanları',
+        imageCredit: credit.siteImage.tr,
+        facts: [
+          ['6 blok', 'Merkezi bahçe çevresinde 21 kata kadar'],
+          ['1+1 – 4+1', 'Birçoğunda ebeveyn süiti'],
+          ['Hazır', 'Tapular hazır, satılık konutlarla'],
+        ],
+        gallery: [
+          {
+            src: image('tual-comfort-courtyard'),
+            alt: 'Tual Comfort’ta bir balkondan peyzajlı avluya bakış',
+          },
+          {
+            src: image('tual-comfort-living'),
+            alt: 'Tual Comfort konutunda salon ve yemek alanı',
+          },
+        ],
+        cta: {
+          title: 'Tual Comfort’u keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: tualComfortPage(false),
         },
       },
     },
