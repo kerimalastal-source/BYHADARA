@@ -30,6 +30,7 @@ const lotusYaliPage = (arabic: boolean) => projectPage('lotus-yali', arabic);
 const lotusGuzelcePage = (arabic: boolean) => projectPage('lotus-manzara-guzelce', arabic);
 const referansBeylikduzuPage = (arabic: boolean) => projectPage('referans-beylikduzu', arabic);
 const tualComfortPage = (arabic: boolean) => projectPage('tual-comfort', arabic);
+const caddePage = (arabic: boolean) => projectPage('cadde-ispartakule', arabic);
 const projectsPage = (arabic: boolean) => `${site.realEstate}${arabic ? '/ar' : ''}/projects`;
 const credit = {
   hadara: {
@@ -2409,6 +2410,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: tualComfortPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'cadde-ispartakule',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-21',
+    company: 'real-estate',
+    related: ['cadde-ispartakule', 'tual-comfort', 'referans-beylikduzu'],
+    translations: {
+      en: {
+        title: 'Cadde Ispartakule: 78 smart homes with sea and lake views',
+        seoTitle: 'Cadde Ispartakule: smart homes, ready',
+        description:
+          'Cadde Ispartakule by MH Grup İnşaat: a completed tower of 78 smart homes, 2+1 and 3+1, and 12 shops, with views of the sea, the lake and the Kanal Istanbul route.',
+        body: [
+          'Cadde Ispartakule rises in [Ispartakule](/blog/ispartakule-avcilar-district-guide), in the Avcılar district on Istanbul’s European side, one of the city’s most sought-after growth districts. It brings together 78 smart homes and 12 street-level shops in a single tower, and HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'The project was developed by MH Grup İnşaat, which brings more than 20 years of experience in residential and commercial real estate. It is complete and ready to move in, with a selection of homes still available for sale. The developer’s own line for the project is “beyond expectations”. For a buyer, a finished tower means the views, the finishes and the gardens can be seen as they stand, with no construction period to wait through.',
+          '## A tower with three views',
+          'What sets the project apart is its outlook. From the tower, homes look out over a rare combination of the sea, the lake and the route of the planned Kanal Istanbul. The developer’s visualisations show a terrace opening onto that panorama, the tower standing beside a park, and a garden with an ornamental pond, a timber footbridge and pergolas at its foot.',
+          'With 78 homes, Cadde Ispartakule is a compact address. In the same neighbourhood, HADARA Real Estate also presents Tual Comfort, a community of six blocks and 480 homes, so buyers can choose between a single boutique tower and a large site with many shared facilities.',
+          '## 2+1 and 3+1 smart homes',
+          'Homes come in two types. The 2+1 residences measure 106.30 to 108.56 m² gross and 89.66 to 91.92 m² net. The 3+1 residences measure 132.83 to 150.61 m² gross and 116.19 to 133.97 m² net. Every home is fitted with a smart home system and planned around light, comfort and security. The gap between gross and net reflects each home’s share of the tower’s common areas, so the net figure is the better guide to the space inside a home.',
+          'Residents have a fitness centre, a sauna and a Turkish bath, an indoor car park with charging points for electric cars, and landscaped gardens around the ornamental pond. Shared services include security around the clock, camera surveillance, interior cleaning and a backup generator, and the 12 shops sit at street level along the avenue, so daily errands begin at the foot of the tower. The developer’s images also show the Turkish bath, the sauna and the fitness centre.',
+          '## Location',
+          'The location offers fast access to the TEM and North Marmara motorways, Istanbul Airport and the planned Kanal Istanbul. For owners who travel often, that puts the airport and the city’s main motorways within easy reach of home. Akbatı and Mall of Istanbul shopping centres are nearby, as are the Bahçeşehir pond and Başakşehir City Hospital.',
+          'Because the homes are finished, buyers abroad can see them as they are: a [private video tour](/video-tour) with HADARA Real Estate is a good first step before a visit to Istanbul. Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+        ],
+        image: image('cadde-ispartakule-garden'),
+        imageAlt: 'Landscaped garden with an ornamental pond and footbridge at Cadde Ispartakule',
+        imageCredit: credit.mh.en,
+        facts: [
+          ['78 homes', '2+1 and 3+1, all with a smart home system'],
+          ['12 shops', 'At street level along the avenue'],
+          ['Ready', 'Completed, with homes available'],
+        ],
+        gallery: [
+          {
+            src: image('cadde-ispartakule-terrace'),
+            alt: 'Terrace at Cadde Ispartakule with views of the sea and the lake',
+          },
+          {
+            src: image('cadde-ispartakule-park'),
+            alt: 'Cadde Ispartakule tower seen from the park',
+          },
+        ],
+        cta: {
+          title: 'Discover Cadde Ispartakule',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: caddePage(false),
+        },
+      },
+      ar: {
+        title: 'جادّة إسبارتاكولي: 78 منزلاً ذكياً بإطلالة على البحر والبحيرة',
+        seoTitle: 'جادّة إسبارتاكولي: منازل ذكية جاهزة',
+        description:
+          'جادّة إسبارتاكولي من MH Grup İnşaat: برج مكتمل من 78 منزلاً ذكياً بنظامَي 2+1 و3+1 و12 محلاً تجارياً، بإطلالة على البحر والبحيرة ومسار قناة إسطنبول.',
+        body: [
+          'يرتفع مشروع جادّة إسبارتاكولي (Cadde Ispartakule) في [إسبارتاكولي](/blog/ispartakule-avcilar-district-guide) بمنطقة أفجلار على الجانب الأوروبي من إسطنبول، إحدى أكثر مناطق النمو طلباً في المدينة. ويجمع 78 منزلاً ذكياً و12 محلاً تجارياً على مستوى الشارع في برج واحد، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'طوّرت المشروع شركة MH Grup İnşaat التي تمتلك خبرة تتجاوز 20 عاماً في القطاع العقاري السكني والتجاري. وهو مكتمل وجاهز للسكن، مع توفر عدد من المساكن المتاحة للبيع. ويصف المطوّر المشروع بأنه «أبعد من التوقعات». وبالنسبة إلى المشتري، يعني البرج المكتمل أن الإطلالات والتشطيبات والحدائق تُرى كما هي، من دون فترة بناء يُنتظر انقضاؤها.',
+          '## برج بثلاث إطلالات',
+          'ما يميّز المشروع هو إطلالته. فمن البرج تُطلّ المساكن على مشهد نادر يجمع البحر والبحيرة ومسار قناة إسطنبول المخطط لها. وتُظهر تصاميم المطوّر تراساً ينفتح على هذا المشهد، والبرج قائماً بجوار حديقة عامة، وحديقة ببركة مائية وجسر خشبي صغير وعرائش عند قاعدته.',
+          'وبـ 78 مسكناً، تبقى جادّة إسبارتاكولي عنواناً هادئاً صغير الحجم. وفي الحي نفسه تقدّم حضارة العقارية أيضاً مشروع توال كومفورت، المؤلف من ستة مبانٍ و480 مسكناً، فيختار المشتري بين برج بوتيكي واحد ومجمّع كبير بمرافق مشتركة كثيرة.',
+          '## منازل ذكية بنظامَي 2+1 و3+1',
+          'تأتي المساكن بنوعين. فشقق 2+1 مساحتها الإجمالية بين 106.30 و108.56 م² والصافية بين 89.66 و91.92 م². وشقق 3+1 مساحتها الإجمالية بين 132.83 و150.61 م² والصافية بين 116.19 و133.97 م². وكل مسكن مزوّد بنظام منزل ذكي ومصمّم لتوفير الإضاءة الطبيعية والراحة والأمان. والفرق بين المساحتين الإجمالية والصافية يعكس حصة كل مسكن من المساحات المشتركة في البرج، لذا فالمساحة الصافية هي الدليل الأدق على المساحة داخل المسكن.',
+          'ويتمتع السكان بصالة رياضية وساونا وحمّام تركي، ومرآب داخلي مع نقاط لشحن السيارات الكهربائية، وحدائق منسّقة حول البركة المائية. وتشمل الخدمات المشتركة حراسة على مدار الساعة، وكاميرات مراقبة، ونظافة داخلية، ومولّداً كهربائياً احتياطياً، فيما تقع المحلات الاثنا عشر على مستوى الشارع على امتداد الجادة، فتبدأ الحاجات اليومية عند قاعدة البرج. وتُظهر صور المطوّر أيضاً الحمّام التركي والساونا والصالة الرياضية.',
+          '## الموقع',
+          'يتيح الموقع وصولاً سريعاً إلى طريقَي TEM وشمال مرمرة السريعين ومطار إسطنبول وقناة إسطنبول المخطط لها. ولمن يسافر كثيراً، يضع ذلك المطار وأهم الطرق السريعة في المدينة على مقربة من المنزل. وعلى مقربة منه مول أكباتي ومول أوف إسطنبول، وبحيرة بهتشه شهير، ومستشفى المدينة في باشاك شهير.',
+          'ولأن المساكن مكتملة، يمكن للمشترين من خارج تركيا رؤيتها كما هي: [جولة فيديو خاصة](/video-tour) مع حضارة العقارية خطوة أولى مناسبة قبل زيارة إسطنبول. والمخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+        ],
+        image: image('cadde-ispartakule-garden'),
+        imageAlt: 'حديقة منسّقة ببركة مائية وجسر خشبي في جادّة إسبارتاكولي',
+        imageCredit: credit.mh.ar,
+        facts: [
+          ['78 مسكناً', '2+1 و3+1، وكلها بنظام منزل ذكي'],
+          ['12 محلاً', 'على مستوى الشارع على امتداد الجادة'],
+          ['جاهز', 'مكتمل، مع مساكن متاحة'],
+        ],
+        gallery: [
+          {
+            src: image('cadde-ispartakule-terrace'),
+            alt: 'تراس في جادّة إسبارتاكولي بإطلالة على البحر والبحيرة',
+          },
+          {
+            src: image('cadde-ispartakule-park'),
+            alt: 'برج جادّة إسبارتاكولي كما يبدو من الحديقة',
+          },
+        ],
+        cta: {
+          title: 'اكتشف جادّة إسبارتاكولي',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: caddePage(true),
+        },
+      },
+      tr: {
+        title: 'Cadde Ispartakule: deniz ve göl manzaralı 78 akıllı konut',
+        seoTitle: 'Cadde Ispartakule: satılık akıllı daireler',
+        description:
+          'MH Grup İnşaat’tan Cadde Ispartakule: deniz, göl ve Kanal İstanbul manzaralı, 2+1 ve 3+1 78 akıllı konut ile 12 dükkândan oluşan tamamlanmış bir kule.',
+        body: [
+          'Cadde Ispartakule, İstanbul’un Avrupa yakasında, Avcılar ilçesinde, şehrin en çok talep gören gelişim bölgelerinden [Ispartakule’de](/blog/ispartakule-avcilar-district-guide) yükseliyor. Tek bir kulede 78 akıllı konut ve sokak seviyesinde 12 dükkânı bir araya getiriyor; pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          'Proje, konut ve ticari gayrimenkulde 20 yılı aşkın deneyime sahip MH Grup İnşaat tarafından geliştirildi. Tamamlandı ve oturuma hazır; konutların bir kısmı hâlâ satışta. Geliştiricinin proje için kullandığı ifade “beklentilerin ötesinde”. Alıcı için tamamlanmış bir kule, manzaranın, işçiliğin ve bahçelerin olduğu gibi görülebilmesi ve beklenecek bir inşaat süresi olmaması demek.',
+          '## Üç manzaralı bir kule',
+          'Projeyi ayıran, manzarası. Kuleden konutlar denizi, gölü ve planlanan Kanal İstanbul güzergâhını bir arada gören nadir bir panoramaya bakıyor. Geliştiricinin görselleri bu panoramaya açılan bir terası, parkın yanında yükselen kuleyi ve eteğinde süs havuzlu, ahşap köprülü ve pergolalı bir bahçeyi gösteriyor.',
+          '78 konutuyla Cadde Ispartakule kompakt bir adres. Aynı mahallede HADARA Real Estate, altı blok ve 480 konuttan oluşan Tual Comfort’u da sunuyor; böylece alıcılar tek bir butik kule ile çok sayıda ortak olanağı olan büyük bir site arasında seçim yapabiliyor.',
+          '## 2+1 ve 3+1 akıllı konutlar',
+          'Konutlar iki tipte. 2+1 daireler 106,30–108,56 m² brüt ve 89,66–91,92 m² net. 3+1 daireler ise 132,83–150,61 m² brüt ve 116,19–133,97 m² net. Her konutta akıllı ev sistemi var ve konutlar ışık, konfor ve güvenlik düşünülerek planlandı. Brüt ile net arasındaki fark, her konutun kuledeki ortak alanlardan aldığı payı yansıtır; bu yüzden konutun içindeki alanı en iyi net rakam gösterir.',
+          'Sakinler için fitness merkezi, sauna ve Türk hamamı, elektrikli araç şarj noktalı kapalı otopark ve süs havuzunun çevresinde peyzajlı bahçeler var. Ortak hizmetler arasında 7/24 güvenlik, kamera sistemi, iç temizlik ve yedek jeneratör bulunuyor; 12 dükkân cadde boyunca sokak seviyesinde yer alıyor; günlük ihtiyaçlar kulenin hemen dibinde karşılanıyor. Geliştiricinin görselleri Türk hamamını, saunayı ve fitness merkezini de gösteriyor.',
+          '## Konum',
+          'Konum; TEM ve Kuzey Marmara otoyollarına, İstanbul Havalimanı’na ve planlanan Kanal İstanbul’a hızlı erişim sunuyor. Sık seyahat edenler için bu, havalimanını ve şehrin ana otoyollarını eve yakın kılıyor. Akbatı ve Mall of Istanbul alışveriş merkezleri, Bahçeşehir Göleti ve Başakşehir Şehir Hastanesi yakında.',
+          'Konutlar tamamlandığı için yurt dışındaki alıcılar onları olduğu gibi görebilir: HADARA Real Estate ile [özel bir video tur](/video-tour), İstanbul ziyaretinden önce iyi bir ilk adım. Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('cadde-ispartakule-garden'),
+        imageAlt: 'Cadde Ispartakule’de süs havuzlu ve ahşap köprülü peyzajlı bahçe',
+        imageCredit: credit.mh.tr,
+        facts: [
+          ['78 konut', '2+1 ve 3+1, hepsi akıllı ev sistemli'],
+          ['12 dükkân', 'Cadde boyunca sokak seviyesinde'],
+          ['Hazır', 'Tamamlandı, satılık konutlarla'],
+        ],
+        gallery: [
+          {
+            src: image('cadde-ispartakule-terrace'),
+            alt: 'Cadde Ispartakule’de deniz ve göl manzaralı teras',
+          },
+          {
+            src: image('cadde-ispartakule-park'),
+            alt: 'Parktan görünen Cadde Ispartakule kulesi',
+          },
+        ],
+        cta: {
+          title: 'Cadde Ispartakule’yi keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: caddePage(false),
         },
       },
     },
