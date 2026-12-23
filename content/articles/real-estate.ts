@@ -31,6 +31,7 @@ const lotusGuzelcePage = (arabic: boolean) => projectPage('lotus-manzara-guzelce
 const referansBeylikduzuPage = (arabic: boolean) => projectPage('referans-beylikduzu', arabic);
 const tualComfortPage = (arabic: boolean) => projectPage('tual-comfort', arabic);
 const caddePage = (arabic: boolean) => projectPage('cadde-ispartakule', arabic);
+const mesaPage = (arabic: boolean) => projectPage('mesa-yenikent', arabic);
 const projectsPage = (arabic: boolean) => `${site.realEstate}${arabic ? '/ar' : ''}/projects`;
 const credit = {
   hadara: {
@@ -67,6 +68,11 @@ const credit = {
     en: 'Images: HADARA Real Estate website.',
     ar: 'الصور: موقع حضارة العقارية.',
     tr: 'Görseller: HADARA Real Estate web sitesi.',
+  },
+  mesa: {
+    en: 'Architectural visualisation: Mesa Mesken.',
+    ar: 'تصميم معماري: ميسا مسكن.',
+    tr: 'Mimari görselleştirme: Mesa Mesken.',
   },
   mutlu: {
     en: 'Architectural visualisation: Mutlu İnşaat.',
@@ -2550,6 +2556,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: caddePage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'mesa-yenikent-basaksehir',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-23',
+    company: 'real-estate',
+    related: ['mesa-yenikent', 'vadi-panorama', 'gokturk-kemer-evleri'],
+    translations: {
+      en: {
+        title: 'Mesa Yenikent: a new, fully planned town in Başakşehir',
+        seoTitle: 'Mesa Yenikent, Başakşehir: a new town',
+        description:
+          'Mesa Yenikent by Mesa Mesken: about 4,000 low-rise homes from 2+1 to 6.5+1 in a new town in Başakşehir, with one million m² of gardens; first phase due in June 2028.',
+        body: [
+          'Mesa Yenikent is a new town taking shape in [Başakşehir](/blog/basaksehir-district-guide), the planned district in the north of Istanbul’s European side. It is built by Mesa Mesken, one of Türkiye’s best-known housing developers, and HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'Mesa was founded in 1969 and has delivered more than 135,000 homes in over 500 completed projects. It hands over its buildings with an unconditional customer satisfaction guarantee and an after-sales service. For a buyer, that track record matters most in a project that is still being built.',
+          '## A town rather than a complex',
+          'Mesa Yenikent is planned as a complete town rather than a single complex: a settlement area of 2,000,000 m², 1,500,000 m² of construction, 1,000,000 m² of landscaping and a social facility of 10,000 m², with homes, shops, education and social spaces designed to work together. It is planned as about 4,000 homes in five phases, and according to the developer the first phase of 843 homes is scheduled for delivery in June 2028.',
+          'The architecture is low-rise and horizontal, so the blocks stay close to the gardens. There are garden-floor homes, roof terraces, wide balconies and large windows that bring in daylight, with smart home systems inside. The developer’s visualisations show blocks set around parks with ponds, walking paths and play areas.',
+          '## Homes from 2+1 to 6.5+1',
+          'Homes are sold in phases named Sedir, Ladin, Zeytin and Çınar, the newest, with about 300 homes and no delivery date published yet. Because the town is built in phases, buyers can weigh an earlier phase against the newest one. By the developer’s plans, a 2+1 measures from 83.54 to 118.33 m² gross in two plan types, a 3+1 from 143.10 to 264.96 m² in four, a 3.5+1 229.51 m² and a 4+1 from 230.47 to 233.17 m². The largest are two-level homes: a 4.5+2 of 305.94 m² and a 6.5+1 of 410.67 m² gross. Net areas include balconies.',
+          'Residents have parks, walking and cycling paths, children’s play areas and pet walking points, an indoor swimming pool, a fitness centre, sauna and steam rooms, and basketball, mini football and padel courts. Restaurants, cafés, shops, schools and electric car charging points are planned within the town.',
+          '## Location and buying',
+          'Kayaşehir metro station and Başakşehir Çam and Sakura City Hospital are about 6 km away, the Atatürk Olympic Stadium 8 km, Tema World 8 km, Bahçeşehir Pond 9.4 km, Mall of Istanbul 10 km, Florentia Village 25 km and Istanbul Airport 32 km, with links to the North Marmara Motorway, the TEM and the D-100. In the same district, HADARA Real Estate also presents Vadi Panorama, a project delivered with the guarantee of Emlak Konut.',
+          'The project is under construction and prices are given on request. It may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions. Buyers abroad can begin with a private video tour with HADARA Real Estate, then visit Istanbul to see the site. Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+        ],
+        image: image('mesa-yenikent-park'),
+        imageAlt: 'Mesa Yenikent landscaped park with ponds and play areas between low-rise blocks',
+        imageCredit: credit.mesa.en,
+        facts: [
+          ['About 4,000', 'Homes in five phases, 2+1 to 6.5+1'],
+          ['1,000,000 m²', 'Of landscaping in a 2,000,000 m² town'],
+          ['June 2028', 'First phase of 843 homes, per the developer'],
+        ],
+        gallery: [
+          {
+            src: image('mesa-yenikent-garden-floor'),
+            alt: 'Mesa Yenikent garden-floor home with a private lawn',
+          },
+          {
+            src: image('mesa-yenikent-balcony'),
+            alt: 'Balcony view over the Mesa Yenikent gardens at sunset',
+          },
+        ],
+        cta: {
+          title: 'Discover Mesa Yenikent',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: mesaPage(false),
+        },
+      },
+      ar: {
+        title: 'ميسا ينيكنت: مدينة جديدة متكاملة في باشاك شهير',
+        seoTitle: 'ميسا ينيكنت في باشاك شهير: مدينة جديدة',
+        description:
+          'ميسا ينيكنت من ميسا مسكن: نحو 4,000 مسكن منخفض الارتفاع من 2+1 إلى 6.5+1 في مدينة جديدة بباشاك شهير، بمليون م² من الحدائق، وتسليم المرحلة الأولى في يونيو 2028.',
+        body: [
+          'تنشأ ميسا ينيكنت (Mesa Yenikent) مدينةً جديدة في [باشاك شهير](/blog/basaksehir-district-guide)، المنطقة المخطَّطة في شمال الجانب الأوروبي من إسطنبول. وتنفّذها شركة ميسا مسكن (Mesa Mesken)، من أعرق شركات الإسكان في تركيا، وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكها التسويقي.',
+          'تأسست ميسا عام 1969، وسلّمت أكثر من 135,000 مسكن في أكثر من 500 مشروع منجز. وتسلّم مبانيها بضمان رضا العملاء غير المشروط مع خدمة ما بعد التسليم. وبالنسبة إلى المشتري، يكتسب هذا السجل أهمية خاصة في مشروع لا يزال قيد الإنشاء.',
+          '## مدينة لا مجمّع',
+          'صُمّمت ميسا ينيكنت مدينةً متكاملة لا مجمّعاً واحداً: مساحة سكنية تبلغ 2,000,000 م²، و1,500,000 م² من البناء، و1,000,000 م² من الحدائق والمساحات الخضراء، ومرفق اجتماعي بمساحة 10,000 م²، تتكامل فيها المساكن والمحلات والتعليم والمساحات الاجتماعية. ويُخطَّط أن تضم نحو 4,000 مسكن على خمس مراحل، ومن المقرر بحسب المطوّر تسليم المرحلة الأولى (843 مسكناً) في يونيو 2028.',
+          'وتعتمد العمارة على مبانٍ أفقية منخفضة الارتفاع قريبة من الحدائق، مع مساكن في الطابق الأرضي بحدائق خاصة، وتراسات على الأسطح، وشرفات واسعة، ونوافذ كبيرة تُدخل ضوء النهار، وأنظمة منزل ذكي. وتُظهر تصاميم المطوّر المباني حول حدائق ببرك مائية وممرات للمشي ومناطق للعب.',
+          '## مساكن من 2+1 إلى 6.5+1',
+          'تُطرح المساكن على مراحل تحمل أسماء سدير ولادين وزيتين وتشينار، وهي أحدثها وتضم نحو 300 مسكن من دون موعد تسليم معلن بعد. ولأن المدينة تُبنى على مراحل، يمكن للمشتري الموازنة بين مرحلة سابقة وأحدث مرحلة. وبحسب مخططات المطوّر، تتراوح المساحة الإجمالية لشقة 2+1 بين 83.54 و118.33 م² بمخططين، ولشقة 3+1 بين 143.10 و264.96 م² بأربعة مخططات، وتبلغ شقة 3.5+1 نحو 229.51 م²، وتتراوح شقة 4+1 بين 230.47 و233.17 م². وأكبر المساكن على طابقين: 4.5+2 بمساحة 305.94 م²، و6.5+1 بمساحة إجمالية 410.67 م². والمساحات الصافية تشمل الشرفات.',
+          'ويتمتع السكان بالحدائق وممرات المشي والدراجات، ومناطق لعب الأطفال، وأماكن مخصّصة للحيوانات الأليفة، ومسبح داخلي، ونادٍ رياضي، وساونا وغرف بخار، وملاعب لكرة السلة وكرة القدم المصغّرة والبادل. ويُخطَّط داخل المدينة لمطاعم ومقاهٍ ومحلات ومدارس ونقاط لشحن السيارات الكهربائية.',
+          '## الموقع والشراء',
+          'تبعد محطة مترو كايا شهير ومستشفى باشاك شهير تشام وساكورا نحو 6 كم، وملعب أتاتورك الأولمبي 8 كم، وتيما وورلد 8 كم، وبحيرة بهتشه شهير 9.4 كم، ومول أوف إسطنبول 10 كم، وفلورنتيا فيليدج 25 كم، ومطار إسطنبول 32 كم، مع اتصال بطريق شمال مرمرة السريع وطريق TEM وطريق D-100. وفي المنطقة نفسها تقدّم حضارة العقارية أيضاً مشروع وادي بانوراما، الذي يُسلَّم بضمانة إملاك كونوت.',
+          'والمشروع قيد الإنشاء، والأسعار عند الطلب. وقد يكون مؤهلاً للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية، ثم زيارة إسطنبول لمعاينة الموقع. والمخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+        ],
+        image: image('mesa-yenikent-park'),
+        imageAlt: 'حديقة منسّقة ببرك مائية ومناطق لعب بين المباني المنخفضة في ميسا ينيكنت',
+        imageCredit: credit.mesa.ar,
+        facts: [
+          ['نحو 4,000', 'مسكن على خمس مراحل، من 2+1 إلى 6.5+1'],
+          ['1,000,000 م²', 'من الحدائق في مدينة مساحتها 2,000,000 م²'],
+          ['يونيو 2028', 'المرحلة الأولى (843 مسكناً) بحسب المطوّر'],
+        ],
+        gallery: [
+          {
+            src: image('mesa-yenikent-garden-floor'),
+            alt: 'مسكن في الطابق الأرضي بحديقة خاصة في ميسا ينيكنت',
+          },
+          {
+            src: image('mesa-yenikent-balcony'),
+            alt: 'إطلالة من شرفة على حدائق ميسا ينيكنت عند الغروب',
+          },
+        ],
+        cta: {
+          title: 'اكتشف ميسا ينيكنت',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: mesaPage(true),
+        },
+      },
+      tr: {
+        title: 'Mesa Yenikent: Başakşehir’de baştan planlanmış yeni bir kent',
+        seoTitle: 'Mesa Yenikent Başakşehir: yeni bir kent',
+        description:
+          'Mesa Mesken’den Mesa Yenikent: Başakşehir’de bir milyon m² peyzajlı yeni bir kentte 2+1’den 6.5+1’e yaklaşık 4.000 az katlı konut; ilk etap teslimi Haziran 2028.',
+        body: [
+          'Mesa Yenikent, İstanbul Avrupa yakasının kuzeyindeki planlı ilçe [Başakşehir’de](/blog/basaksehir-district-guide) şekillenen yeni bir kent. Türkiye’nin en tanınmış konut geliştiricilerinden Mesa Mesken tarafından inşa ediliyor; pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          'Mesa 1969’da kuruldu ve 500’ü aşkın tamamlanmış projede 135.000’den fazla konut teslim etti. Binalarını koşulsuz müşteri memnuniyeti garantisi ve satış sonrası hizmetle teslim ediyor. Alıcı için bu geçmiş, en çok hâlâ inşa edilen bir projede önem taşır.',
+          '## Bir site değil, bir kent',
+          'Mesa Yenikent tek bir site olarak değil, eksiksiz bir kent olarak planlandı: 2.000.000 m² yerleşim alanı, 1.500.000 m² inşaat alanı, 1.000.000 m² peyzaj ve 10.000 m² sosyal tesis; konutlar, dükkânlar, eğitim ve sosyal alanlar birlikte işleyecek şekilde tasarlandı. Beş etapta yaklaşık 4.000 konut planlanıyor ve geliştiriciye göre 843 konutluk ilk etabın teslimi Haziran 2028’de.',
+          'Mimari az katlı ve yataydır; bloklar bahçelere yakın kalır. Bahçe katı konutlar, çatı terasları, geniş balkonlar ve gün ışığını içeri alan büyük pencereler var; içeride akıllı ev sistemleri bulunuyor. Geliştiricinin görselleri blokları göletli parklar, yürüyüş yolları ve oyun alanları çevresinde gösteriyor.',
+          '## 2+1’den 6.5+1’e konutlar',
+          'Konutlar Sedir, Ladin, Zeytin ve yaklaşık 300 konutlu, henüz teslim tarihi açıklanmamış en yenisi Çınar adlı etaplarda satılıyor. Kent etap etap inşa edildiği için alıcılar önceki bir etabı en yenisiyle karşılaştırabilir. Geliştiricinin planlarına göre 2+1 daireler iki planla 83,54–118,33 m² brüt, 3+1 daireler dört planla 143,10–264,96 m², 3.5+1 daire 229,51 m² ve 4+1 daireler 230,47–233,17 m². En büyükleri iki katlı konutlar: 305,94 m² 4.5+2 ve 410,67 m² brüt 6.5+1. Net alanlara balkonlar dahildir.',
+          'Sakinler için parklar, yürüyüş ve bisiklet yolları, çocuk oyun alanları ve evcil hayvan gezdirme noktaları, kapalı yüzme havuzu, fitness merkezi, sauna ve buhar odaları ile basketbol, mini futbol ve padel kortları var. Kentin içinde restoranlar, kafeler, dükkânlar, okullar ve elektrikli araç şarj noktaları planlanıyor.',
+          '## Konum ve satın alma',
+          'Kayaşehir metro istasyonu ile Başakşehir Çam ve Sakura Şehir Hastanesi yaklaşık 6 km, Atatürk Olimpiyat Stadı 8 km, Tema Dünyası 8 km, Bahçeşehir Göleti 9,4 km, Mall of Istanbul 10 km, Florentia Village 25 km ve İstanbul Havalimanı 32 km mesafede; Kuzey Marmara Otoyolu, TEM ve D-100 bağlantıları var. Aynı ilçede HADARA Real Estate, Emlak Konut güvencesiyle teslim edilen Vadi Panorama’yı da sunuyor.',
+          'Proje inşaat aşamasında ve fiyatlar talep üzerine veriliyor. Program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir. Yurt dışındaki alıcılar HADARA Real Estate ile özel bir video turla başlayabilir, ardından alanı görmek için İstanbul’a gelebilir. Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('mesa-yenikent-park'),
+        imageAlt: 'Mesa Yenikent’te az katlı bloklar arasında göletli ve oyun alanlı peyzajlı park',
+        imageCredit: credit.mesa.tr,
+        facts: [
+          ['Yaklaşık 4.000', 'Beş etapta konut, 2+1’den 6.5+1’e'],
+          ['1.000.000 m²', '2.000.000 m²’lik kentte peyzaj alanı'],
+          ['Haziran 2028', 'Geliştiriciye göre 843 konutluk ilk etap'],
+        ],
+        gallery: [
+          {
+            src: image('mesa-yenikent-garden-floor'),
+            alt: 'Mesa Yenikent’te özel çimenli bahçe katı konut',
+          },
+          {
+            src: image('mesa-yenikent-balcony'),
+            alt: 'Gün batımında Mesa Yenikent bahçelerine balkondan bakış',
+          },
+        ],
+        cta: {
+          title: 'Mesa Yenikent’i keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: mesaPage(false),
         },
       },
     },
