@@ -32,6 +32,7 @@ const referansBeylikduzuPage = (arabic: boolean) => projectPage('referans-beylik
 const tualComfortPage = (arabic: boolean) => projectPage('tual-comfort', arabic);
 const caddePage = (arabic: boolean) => projectPage('cadde-ispartakule', arabic);
 const mesaPage = (arabic: boolean) => projectPage('mesa-yenikent', arabic);
+const hayatFloraPage = (arabic: boolean) => projectPage('hayat-flora', arabic);
 const projectsPage = (arabic: boolean) => `${site.realEstate}${arabic ? '/ar' : ''}/projects`;
 const credit = {
   hadara: {
@@ -73,6 +74,11 @@ const credit = {
     en: 'Architectural visualisation: Mesa Mesken.',
     ar: 'تصميم معماري: ميسا مسكن.',
     tr: 'Mimari görselleştirme: Mesa Mesken.',
+  },
+  ozakEmlak: {
+    en: 'Architectural visualisation: Özak GYO and Emlak Konut.',
+    ar: 'تصميم معماري: أوزاك وإملاك كونوت.',
+    tr: 'Mimari görselleştirme: Özak GYO ve Emlak Konut.',
   },
   mutlu: {
     en: 'Architectural visualisation: Mutlu İnşaat.',
@@ -2696,6 +2702,146 @@ export const realEstate: Article[] = [
           text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
           label: 'Projeyi görüntüleyin',
           href: mesaPage(false),
+        },
+      },
+    },
+  },
+  {
+    slug: 'hayat-flora-halkali',
+    category: 'real-estate',
+    status: 'published',
+    approved: true,
+    publishedAt: '2026-12-25',
+    company: 'real-estate',
+    related: ['hayat-flora', 'buyukyali', 'vadi-panorama'],
+    translations: {
+      en: {
+        title: 'Hayat Flora: a new neighbourhood with sea and lake views in Halkalı',
+        seoTitle: 'Hayat Flora, Halkalı: homes by Marmaray',
+        description:
+          'Hayat Flora by Özak GYO with the Emlak Konut guarantee: 1,382 homes from 1+1 to 4+1 in Halkalı, 500 m from Marmaray, sea and lake views; handover planned for 2029.',
+        body: [
+          'Hayat Flora is rising in [Halkalı](/blog/halkali-district-guide), in the Küçükçekmece district on Istanbul’s European side, between the Sea of Marmara and Lake Küçükçekmece. It is built by Özak GYO, the developer of Büyükyalı, under the guarantee of Emlak Konut GYO, the state-backed real estate investment company, on its revenue-sharing model. HADARA Real Estate, a BYHADARA Group company, is its marketing partner.',
+          'The project is under construction, with the guarantee of Emlak Konut behind it. Sales are offered in two phases, and the developer plans to hand over the keys in February 2029.',
+          '## A neighbourhood in three parks',
+          'Hayat Flora covers about 92,440 m² and is laid out as a new neighbourhood in three sections, each with its own landscaped park. Up to 70% of the site is given to gardens, walking paths, children’s play areas, sports areas and places to sit and rest. The developer’s visualisations show long reflecting pools, a pool terrace with a café and play areas set between the blocks.',
+          'Its 21 blocks of ground plus 13 floors hold 1,382 homes from 1+1 to 4+1, including garden-floor homes and duplexes with a garden or a terrace, many of them looking out over the sea and the lake. Forty-six shops line the project’s three avenues, for 1,428 units in all. The developer has not yet published floor plans or areas for each layout, so ask HADARA Real Estate for the plans available in each phase.',
+          'Residents have outdoor swimming pools, a fitness centre, a sauna, a residents’ lounge, children’s playgrounds, sports courts and a jogging track, with a secured entrance, on-site security and indoor parking for 2,318 cars. Because the cars are kept below ground, the avenues and the three parks stay largely free of traffic, which suits families with young children.',
+          '## Built to the 2018 earthquake code',
+          'The blocks are designed to Türkiye’s 2018 earthquake code, with the structural calculations checked by Istanbul Technical University and Emlak Konut. They stand on raft foundations and 1,710 foundation piles. For buyers who weigh safety first, that is the detail to ask about in any Istanbul project.',
+          '## Location and buying',
+          'Marmaray Halkalı station and the M11 metro line to Istanbul Airport are about 500 m away. Florya is 10 minutes and Ataköy 19 minutes by Marmaray, Üsküdar 35 minutes, and the E-5 and TEM motorways are 10 minutes by car. Atatürk Park is 600 m away, Halkalı Nation’s Garden 1.4 km, Kanarya Park 3 km and Florya Atatürk Forest 7.6 km. For shopping, Marmara Armoni Park is 4.5 km away, Arena Park 5.8 km, 212 Outlet 7.4 km and Mall of Istanbul 12 km.',
+          'The payment plan asks for 30% down, with the balance over 30 months, and the project may be eligible for [Turkish citizenship](/citizenship) under the programme’s conditions. Buyers abroad can begin with a private video tour with HADARA Real Estate, then visit Istanbul to see the site. HADARA Real Estate also presents Büyükyalı in Zeytinburnu, by the same developer. Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+        ],
+        image: image('hayat-flora-gardens'),
+        imageAlt: 'Hayat Flora landscaped gardens, pool and play areas seen from above',
+        imageCredit: credit.ozakEmlak.en,
+        facts: [
+          ['1,382 homes', '1+1 to 4+1, plus 46 shops, in 21 blocks'],
+          ['500 m', 'To Marmaray Halkalı and the M11 airport line'],
+          ['Feb 2029', 'Planned handover, per the developer'],
+        ],
+        gallery: [
+          {
+            src: image('hayat-flora-garden-home'),
+            alt: 'Hayat Flora ground-floor home with a private garden',
+          },
+          {
+            src: image('hayat-flora-terrace'),
+            alt: 'Hayat Flora rooftop duplex terrace looking towards the sea',
+          },
+        ],
+        cta: {
+          title: 'Discover Hayat Flora',
+          text: 'Floor plans, availability and viewing requests are on the HADARA Real Estate website.',
+          label: 'View the project',
+          href: hayatFloraPage(false),
+        },
+      },
+      ar: {
+        title: 'حياة فلورا: حيّ جديد بإطلالة على البحر والبحيرة في هالكالي',
+        seoTitle: 'حياة فلورا في هالكالي قرب المرمراي',
+        description:
+          'حياة فلورا من أوزاك بضمان إملاك كونوت: 1,382 مسكناً من 1+1 إلى 4+1 في هالكالي، على بُعد 500 م من المرمراي، بإطلالة على البحر والبحيرة، والتسليم مخطط في 2029.',
+        body: [
+          'يرتفع مشروع حياة فلورا (Hayat Flora) في [هالكالي](/blog/halkali-district-guide) بمنطقة كوتشوك تشكمجه على الجانب الأوروبي من إسطنبول، بين بحر مرمرة وبحيرة كوتشوك تشكمجه. وتنفّذه شركة أوزاك (Özak GYO)، مطوّرة مشروع بيوك يالي، بضمان إملاك كونوت (Emlak Konut GYO)، شركة الاستثمار العقاري المدعومة من الدولة، وفق نموذج تقاسم الإيرادات. وحضارة العقارية، إحدى شركات مجموعة باي حضارة، هي شريكه التسويقي.',
+          'المشروع قيد الإنشاء بضمانة إملاك كونوت، ويُطرح البيع على مرحلتين، ويخطّط المطوّر لتسليم المفاتيح في فبراير 2029.',
+          '## حيّ في ثلاث حدائق',
+          'يمتد حياة فلورا على نحو 92,440 م²، وقد صُمّم حيّاً جديداً من ثلاثة أقسام لكلٍّ منها حديقته المنسّقة. وتشغل الحدائق وممرات المشي ومناطق لعب الأطفال والمناطق الرياضية وأماكن الجلوس والاستراحة ما يصل إلى ⁦70%⁩ من مساحته. وتُظهر تصاميم المطوّر أحواضاً مائية طويلة، وتراس مسبح بمقهى، ومناطق لعب بين المباني.',
+          'ويضم 21 مبنى من طابق أرضي و13 طابقاً، فيها 1,382 مسكناً من 1+1 إلى 4+1، منها مساكن في الطابق الأرضي بحدائق، وشقق دوبلكس بحديقة أو تراس، ويُطلّ كثير منها على البحر والبحيرة. وتصطف 46 محلاً تجارياً على الشوارع الثلاثة للمشروع، ليبلغ مجموع الوحدات 1,428 وحدة. ولم ينشر المطوّر بعد المخططات والمساحات لكل نوع من المساكن، فاطلبوا من حضارة العقارية المخططات المتاحة في كل مرحلة.',
+          'ويتمتع السكان بمسابح خارجية، ومركز للياقة البدنية، وساونا، وصالة للسكان، وملاعب للأطفال، وملاعب رياضية، ومسار للجري، مع مدخل مؤمَّن وحراسة في الموقع ومواقف داخلية تتسع لـ 2,318 سيارة. ولأن السيارات تبقى تحت الأرض، تبقى الشوارع والحدائق الثلاث بعيدة إلى حدّ كبير عن حركة السير، وهذا يناسب العائلات التي لديها أطفال صغار.',
+          '## وفق كود الزلازل لعام 2018',
+          'صُمّمت المباني وفق كود الزلازل التركي لعام 2018، وراجعت جامعة إسطنبول التقنية وإملاك كونوت حساباتها الإنشائية، وتقوم على أساسات حصيرية و1,710 من الركائز. وبالنسبة إلى المشتري الذي يضع السلامة أولاً، هذا هو التفصيل الذي يستحق السؤال عنه في أي مشروع بإسطنبول.',
+          '## الموقع والشراء',
+          'تقع محطة مرمراي هالكالي وخط المترو M11 المؤدي إلى مطار إسطنبول على بُعد نحو 500 م. وتبعد فلوريا 10 دقائق وأتاكوي 19 دقيقة بالمرمراي، وأسكدار 35 دقيقة، وطريقا E-5 وTEM السريعان 10 دقائق بالسيارة. وتبعد حديقة أتاتورك 600 م، وحديقة الأمة في هالكالي 1.4 كم، وحديقة كناريا 3 كم، وغابة أتاتورك في فلوريا 7.6 كم. وللتسوّق، يبعد مركز مرمرة أرموني بارك 4.5 كم، وأرينا بارك 5.8 كم، و212 أوتلت 7.4 كم، ومول أوف إسطنبول 12 كم.',
+          'وتقوم خطة الدفع على دفعة أولى نسبتها ⁦30%⁩ والباقي على 30 شهراً، وقد يكون المشروع مؤهلاً للحصول على [الجنسية التركية](/citizenship) وفق شروط البرنامج. ويمكن للمشترين من خارج تركيا البدء بجولة فيديو خاصة مع حضارة العقارية، ثم زيارة إسطنبول لمعاينة الموقع. وتقدّم حضارة العقارية أيضاً مشروع بيوك يالي في زيتين بورنو من المطوّر نفسه. والمخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+        ],
+        image: image('hayat-flora-gardens'),
+        imageAlt: 'حدائق حياة فلورا المنسّقة والمسبح ومناطق اللعب من الأعلى',
+        imageCredit: credit.ozakEmlak.ar,
+        facts: [
+          ['1,382 مسكناً', 'من 1+1 إلى 4+1 و46 محلاً في 21 مبنى'],
+          ['500 م', 'إلى مرمراي هالكالي وخط المترو M11 إلى المطار'],
+          ['فبراير 2029', 'التسليم المخطط بحسب المطوّر'],
+        ],
+        gallery: [
+          {
+            src: image('hayat-flora-garden-home'),
+            alt: 'مسكن في الطابق الأرضي بحديقة خاصة في حياة فلورا',
+          },
+          {
+            src: image('hayat-flora-terrace'),
+            alt: 'تراس دوبلكس على السطح في حياة فلورا يطل على البحر',
+          },
+        ],
+        cta: {
+          title: 'اكتشف حياة فلورا',
+          text: 'المخططات والوحدات المتاحة وطلبات المعاينة على موقع حضارة العقارية.',
+          label: 'عرض المشروع',
+          href: hayatFloraPage(true),
+        },
+      },
+      tr: {
+        title: 'Hayat Flora: Halkalı’da deniz ve göl manzaralı yeni bir mahalle',
+        seoTitle: 'Hayat Flora Halkalı: Marmaray’a yakın konutlar',
+        description:
+          'Emlak Konut güvencesiyle Özak GYO’dan Hayat Flora: Halkalı’da Marmaray’a 500 m, deniz ve göl manzaralı, 1+1’den 4+1’e 1.382 konut; teslim 2029’da planlanıyor.',
+        body: [
+          'Hayat Flora, İstanbul’un Avrupa yakasında, Küçükçekmece ilçesinde, Marmara Denizi ile Küçükçekmece Gölü arasında, [Halkalı’da](/blog/halkali-district-guide) yükseliyor. Büyükyalı’nın geliştiricisi Özak GYO tarafından, kamu destekli gayrimenkul yatırım ortaklığı Emlak Konut GYO güvencesiyle, hasılat paylaşımı modeliyle inşa ediliyor; pazarlama ortağı bir BYHADARA Group şirketi olan HADARA Real Estate.',
+          'Proje Emlak Konut güvencesiyle inşaat aşamasında. Satışlar iki etapta sunuluyor ve geliştirici anahtar teslimini Şubat 2029’da planlıyor.',
+          '## Üç parkta bir mahalle',
+          'Hayat Flora yaklaşık 92.440 m² alana yayılıyor ve her birinin kendi peyzajlı parkı olan üç bölümlük yeni bir mahalle olarak planlandı. Alanın %70’e kadarı bahçelere, yürüyüş yollarına, çocuk oyun alanlarına, spor alanlarına ve oturma-dinlenme yerlerine ayrılıyor. Geliştiricinin görselleri uzun yansıma havuzlarını, kafeli bir havuz terasını ve bloklar arasındaki oyun alanlarını gösteriyor.',
+          'Zemin artı 13 katlı 21 blokta, bahçe katı konutlar ile bahçeli ya da teraslı dubleksler dahil 1+1’den 4+1’e 1.382 konut bulunuyor; birçoğu denize ve göle bakıyor. Projenin üç caddesi boyunca 46 dükkân sıralanıyor; toplam 1.428 bağımsız bölüm. Geliştirici her plan tipi için kat planlarını ve alanları henüz yayımlamadı; her etapta mevcut planları HADARA Real Estate’ten isteyin.',
+          'Sakinler için açık yüzme havuzları, fitness merkezi, sauna, sakinlere özel lounge, çocuk oyun alanları, spor sahaları ve koşu parkuru var; güvenlikli giriş, site güvenliği ve 2.318 araçlık kapalı otopark da bulunuyor. Araçlar yer altında kaldığı için caddeler ve üç park büyük ölçüde trafikten uzak kalıyor; bu, küçük çocuklu aileler için uygun.',
+          '## 2018 deprem yönetmeliğine göre',
+          'Bloklar Türkiye’nin 2018 deprem yönetmeliğine göre tasarlandı; statik hesapları İstanbul Teknik Üniversitesi ve Emlak Konut tarafından kontrol edildi. Radye temel ve 1.710 fore kazık üzerinde yükseliyor. Güvenliği ilk sıraya koyan alıcılar için bu, İstanbul’daki her projede sorulması gereken ayrıntıdır.',
+          '## Konum ve satın alma',
+          'Marmaray Halkalı istasyonu ve İstanbul Havalimanı’na giden M11 metro hattı yaklaşık 500 m uzaklıkta. Marmaray ile Florya 10, Ataköy 19, Üsküdar 35 dakika; E-5 ve TEM otoyolları arabayla 10 dakika. Atatürk Parkı 600 m, Halkalı Millet Bahçesi 1,4 km, Kanarya Parkı 3 km ve Florya Atatürk Ormanı 7,6 km. Alışveriş için Marmara Armoni Park 4,5 km, Arena Park 5,8 km, 212 Outlet 7,4 km ve Mall of Istanbul 12 km mesafede.',
+          'Ödeme planı %30 peşinat ve kalanı 30 ay; proje, program koşulları çerçevesinde [Türk vatandaşlığına](/citizenship) uygun olabilir. Yurt dışındaki alıcılar HADARA Real Estate ile özel bir video turla başlayabilir, ardından alanı görmek için İstanbul’a gelebilir. HADARA Real Estate aynı geliştiricinin Zeytinburnu’ndaki Büyükyalı projesini de sunuyor. Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+        ],
+        image: image('hayat-flora-gardens'),
+        imageAlt: 'Yukarıdan Hayat Flora’nın peyzajlı bahçeleri, havuzu ve oyun alanları',
+        imageCredit: credit.ozakEmlak.tr,
+        facts: [
+          ['1.382 konut', '21 blokta 1+1’den 4+1’e ve 46 dükkân'],
+          ['500 m', 'Marmaray Halkalı ve M11 havalimanı hattına'],
+          ['Şubat 2029', 'Geliştiricinin planladığı teslim'],
+        ],
+        gallery: [
+          {
+            src: image('hayat-flora-garden-home'),
+            alt: 'Hayat Flora’da özel bahçeli zemin kat konut',
+          },
+          {
+            src: image('hayat-flora-terrace'),
+            alt: 'Hayat Flora’da denize bakan çatı dubleks terası',
+          },
+        ],
+        cta: {
+          title: 'Hayat Flora’yı keşfedin',
+          text: 'Kat planları, satılık birimler ve ziyaret talepleri HADARA Real Estate web sitesinde.',
+          label: 'Projeyi görüntüleyin',
+          href: hayatFloraPage(false),
         },
       },
     },
